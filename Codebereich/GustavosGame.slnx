@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GustavosGame.Server/GustavosGame.Server.csproj" />
+  <Project Path="GustavosGame.Shared/GustavosGame.Shared.csproj" />
+</Solution>
