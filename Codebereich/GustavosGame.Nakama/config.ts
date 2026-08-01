@@ -280,6 +280,15 @@ const CAMPAIGN: CampaignChapter[] = [
 function campaignChapterDef(idx: number): CampaignChapter | null { return idx >= 0 && idx < CAMPAIGN.length ? CAMPAIGN[idx] : null; }
 function campaignBossMight(ch: CampaignChapter): number { return Math.round(npcBaseMight(ch.bossLevel) * FACTIONS[ch.faction].statMult); }
 
+// ── S9: Fraktions-Raids auf die Basis (spielbare Verteidigung) ──
+// ADDITIV. Nach Kampagnenstart schickt eine Fraktion periodisch einen Raid MIT Vorwarnzeit – der Spieler
+// bereitet sich vor (Fallen stellen, Helden-Fähigkeit zünden). Nutzt Mauer/Fallen/Lazarett als echte Verteidigung.
+const RAID_INTERVAL = 14400;   // frühestens alle 4 h ein Raid
+const RAID_WARNING = 1800;     // 30 min Vorwarnzeit
+function raidFactionFor(s: PlayerState): string { const ch = (s.campaign && s.campaign.chapter) || 0; if (ch >= 4) return "junta"; if (ch >= 2) return "cult"; return "marauders"; }
+function raidLevelFor(s: PlayerState): number { return Math.max(1, Math.min(10, hqLevel(s) - 1)); }
+function raidMight(faction: string, level: number): number { const b = npcBaseForce(level); return Math.round(battleMight(b.offense, b.health) * FACTIONS[faction].statMult); }
+
 // ── S3: Story-Quests + NPC-Roster (Walkaround-Gespräche) ──
 // ADDITIV. Lineare Story-Kette (nur das aktuelle Kapitel ist aktiv); Bedingung live aus dem Zustand geprüft.
 interface StoryQuest { id: string; npc: string; title: string; desc: string; check: (s: PlayerState) => boolean; reward: any; text: string; }

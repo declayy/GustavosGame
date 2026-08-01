@@ -172,6 +172,7 @@ function stateView(s: PlayerState): any {
                 }),
             };
         })(),
+        incomingRaid: s.incomingRaid ? { faction: s.incomingRaid.faction, factionName: (FACTIONS[s.incomingRaid.faction] || { name: "?" }).name, level: s.incomingRaid.level, arriveUnix: s.incomingRaid.arriveUnix, might: raidMight(s.incomingRaid.faction, s.incomingRaid.level) } : null,
         story: (function () {
             const idx = s.storyQuest || 0;
             const q = storyQuestDef(idx);

@@ -62,6 +62,8 @@ interface PlayerState {
     cityEvent: { id: string; spawnedUnix: number } | null;   // S4: aktuelles Stadt-Event
     lastCityEventUnix: number;       // S4: Zeitpunkt des letzten aufgelösten Events (Kadenz)
     explored: { [spotId: string]: number };   // S5: letzter Durchsuch-Zeitpunkt je Erkundungsort
+    incomingRaid: { faction: string; level: number; arriveUnix: number } | null;   // S9: anrollender Fraktions-Raid
+    lastRaidUnix: number;            // S9: letzter aufgelöster Raid (Kadenz)
 }
 
 interface EventProgress {
@@ -123,6 +125,8 @@ function newPlayer(nowUnix: number): PlayerState {
         cityEvent: null,
         lastCityEventUnix: 0,
         explored: {},
+        incomingRaid: null,
+        lastRaidUnix: 0,
     };
 }
 
@@ -295,6 +299,43 @@ function resolvePvp(att: PlayerState, def: PlayerState, now: number): any {
     };
 }
 
+// S9: anrollenden Fraktions-Raid auflösen (NPC-Angreifer vs. eigene Truppen + Mauer + Fallen + Fortifikation).
+function resolveIncomingRaid(s: PlayerState, raid: any, now: number): void {
+    const fac = FACTIONS[raid.faction];
+    const base = npcBaseForce(raid.level);
+    let attOff = base.offense * fac.statMult, attHealth = base.health * fac.statMult;
+    // Fallen-Vorphase (verbraucht): je Falle −1% Angreiferkraft, max −50%.
+    const traps = s.traps || 0; let trapKill = 0;
+    if (traps > 0) { const f = Math.min(0.5, traps * 0.01); attOff *= (1 - f); attHealth *= (1 - f); trapKill = Math.round(traps); s.traps = 0; }
+    // Verteidiger: eigene Truppen + Mauer-Türme + Fortifikation.
+    const defArmy: { [t: string]: number } = {}; for (const tp in s.troops) if (s.troops[tp] > 0) defArmy[tp] = s.troops[tp];
+    const dt = armyForce(s, defArmy, now);
+    const wallLv = s.wallLevel || 1; const wall = wallDefenseForce(wallLv);
+    const wallBonus = 1 + researchBonus(s, "wall_def");
+    const fortify = 1 + wallFortifyPct(wallLv) * wallBonus;
+    const defOff = dt.offense + wall.offense * wallBonus;
+    const defHealth = dt.health * fortify + wall.health * wallBonus;
+    const defWin = defOff * defHealth >= attOff * attHealth;
+    const frac = defWin ? Math.min(1, (attOff * (attHealth / Math.max(1, defOff))) / Math.max(1, defHealth)) : 0.9;
+    const loss = applyBattleLossesInPlace(s, defArmy, frac);
+    const looted = emptyRes();
+    if (!defWin) {
+        // Verloren: Fraktion plündert ungeschützte Rohstoffe (Lager schützt), Moral sinkt.
+        const prot = warehouseProtect(levelOf(s, "Warehouse"));
+        const carry = attOff * 0.5;
+        const keys = ["food", "wood", "steel", "fuel"]; let totalSteal = 0; const steal: { [k: string]: number } = {};
+        for (let i = 0; i < keys.length; i++) { const k = keys[i]; const v = Math.max(0, (s.resources as any)[k] - prot); steal[k] = v; totalSteal += v; }
+        const ratio = totalSteal > 0 ? Math.min(1, carry / totalSteal) : 0;
+        for (let i = 0; i < keys.length; i++) { const k = keys[i]; const t = Math.round(steal[k] * ratio); (looted as any)[k] = t; (s.resources as any)[k] -= t; }
+        s.morale = Math.max(0, (s.morale || 50) - 8);
+    } else {
+        // Abgewehrt: kleine Belohnung + Moralschub.
+        s.tokens = (s.tokens || 0) + 5; s.morale = Math.min(100, (s.morale || 50) + 5);
+    }
+    const report = { mode: "defense", faction: raid.faction, factionName: fac.name, win: defWin, level: raid.level, dead: loss.dead, woundedTotal: loss.wounded, trapKills: trapKill, looted: looted, at: now };
+    s.lastBattle = report; pushReport(s, report);
+}
+
 // Rückkehr einer Sammel-Expedition: alle Truppen verlustfrei zurück + gesammelte Rohstoffe.
 function applyGatherReturn(s: PlayerState, e: Expedition): void {
     for (const tp in e.army) s.troops[tp] = (s.troops[tp] || 0) + e.army[tp];
@@ -402,6 +443,8 @@ function accrue(s: PlayerState, nowUnix: number): void {
     if (s.cityEvent === undefined) s.cityEvent = null;  // S4: Stadt-Events
     if (s.lastCityEventUnix === undefined) s.lastCityEventUnix = 0;
     if (!s.explored) s.explored = {};                   // S5: Erkundung
+    if (s.incomingRaid === undefined) s.incomingRaid = null;   // S9: Raids
+    if (s.lastRaidUnix === undefined) s.lastRaidUnix = 0;
     // laufenden Mauer-Ausbau abschließen
     if (s.wallFinishUnix > 0 && s.wallFinishUnix <= nowUnix) { s.wallLevel += 1; s.wallFinishUnix = 0; addEvent(s, "build", s.wallLevel, 0, nowUnix); }
     const _elapsed = nowUnix - s.lastTickUnix;   // Energie-Regeneration (vor lastTickUnix-Update)
@@ -410,6 +453,11 @@ function accrue(s: PlayerState, nowUnix: number): void {
     if (!s.cityEvent && nowUnix - (s.lastCityEventUnix || 0) >= CITY_EVENT_INTERVAL) {
         s.cityEvent = { id: pickCityEvent(Math.floor(nowUnix / CITY_EVENT_INTERVAL)), spawnedUnix: nowUnix };
     }
+    // S9: Fraktions-Raid planen (nach Kampagnenstart, mit Vorwarnzeit) + auflösen, wenn er eintrifft.
+    if (!s.incomingRaid && s.campaign && s.campaign.chapter >= 1 && nowUnix - (s.lastRaidUnix || 0) >= RAID_INTERVAL) {
+        s.incomingRaid = { faction: raidFactionFor(s), level: raidLevelFor(s), arriveUnix: nowUnix + RAID_WARNING };
+    }
+    if (s.incomingRaid && s.incomingRaid.arriveUnix <= nowUnix) { resolveIncomingRaid(s, s.incomingRaid, nowUnix); s.lastRaidUnix = nowUnix; s.incomingRaid = null; }
     if (s.expedition) {
         const e = s.expedition;
         if (e.mode === "gather") {
