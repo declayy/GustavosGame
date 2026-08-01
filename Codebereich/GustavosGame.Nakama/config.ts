@@ -257,6 +257,40 @@ const CAMPAIGN: CampaignChapter[] = [
 ];
 function campaignChapterDef(idx: number): CampaignChapter | null { return idx >= 0 && idx < CAMPAIGN.length ? CAMPAIGN[idx] : null; }
 function campaignBossMight(ch: CampaignChapter): number { return Math.round(npcBaseMight(ch.bossLevel) * FACTIONS[ch.faction].statMult); }
+
+// ── S3: Story-Quests + NPC-Roster (Walkaround-Gespräche) ──
+// ADDITIV. Lineare Story-Kette (nur das aktuelle Kapitel ist aktiv); Bedingung live aus dem Zustand geprüft.
+interface StoryQuest { id: string; npc: string; title: string; desc: string; check: (s: PlayerState) => boolean; reward: any; text: string; }
+const STORY_QUESTS: StoryQuest[] = [
+    { id: "s1", npc: "reyes", title: "Erste Befehle", desc: "Bau die Kommandozentrale auf Level 2.", check: function (s) { return hqLevel(s) >= 2; }, reward: { tokens: 10, food: 1000 }, text: "Kommandant, wenn wir überleben wollen, muss die Zentrale wachsen. Fang dort an." },
+    { id: "s2", npc: "stein", title: "Eine Streitmacht", desc: "Bilde insgesamt 20 Truppen aus.", check: function (s) { return totalTroops(s) >= 20; }, reward: { tokens: 10, speedup: 5 }, text: "Ohne Soldaten sind wir Beute. Gib mir 20 Mann, dann reden wir weiter." },
+    { id: "s3", npc: "grim", title: "Sichere die Mauer", desc: "Bring die Außenmauer auf Level 3.", check: function (s) { return (s.wallLevel || 1) >= 3; }, reward: { tokens: 12, wood: 1500 }, text: "Die Mauer hält, was draußen bleiben soll. Verstärk sie, bevor es dunkel wird." },
+    { id: "s4", npc: "reyes", title: "Vertreib die Marodeure", desc: "Schließe Kampagnen-Kapitel 1 ab.", check: function (s) { return !!(s.campaign && s.campaign.chapter >= 1); }, reward: { tokens: 20, vip: 100 }, text: "Marodeure plündern die Vororte. Zeig ihnen, dass diese Region uns gehört." },
+    { id: "s5", npc: "okonkwo", title: "Wissen ist Macht", desc: "Schließe eine Forschung ab.", check: function (s) { return researchDoneCount(s) >= 1; }, reward: { tokens: 15, steel: 2000 }, text: "Im Labor liegt unsere Zukunft. Erforsch etwas – irgendetwas – und wir wachsen schneller." },
+    { id: "s6", npc: "halden", title: "Rettet die Verwundeten", desc: "Errichte ein Lazarett (Kommandozentrale Level 4).", check: function (s) { return levelOf(s, "Hospital") >= 1; }, reward: { tokens: 15 }, text: "Jeder Gefallene ist einer zu viel. Gib mir ein Lazarett und ich hole sie zurück." },
+    { id: "s7", npc: "reyes", title: "Der Aschekult", desc: "Schließe Kampagnen-Kapitel 3 ab.", check: function (s) { return !!(s.campaign && s.campaign.chapter >= 3); }, reward: { tokens: 40, speedup: 30, vip: 200 }, text: "Der Aschekult ruft die Toten. Brich ihren Schrein, bevor sie uns überrennen." },
+    { id: "s8", npc: "reyes", title: "Freiheit", desc: "Schließe die gesamte Kampagne ab.", check: function (s) { return !!(s.campaign && s.campaign.chapter >= CAMPAIGN.length); }, reward: { tokens: 150, speedup: 60, vip: 500 }, text: "Nur noch die Junta steht zwischen uns und einer freien Region. Beende es, Kommandant." },
+];
+function storyQuestDef(idx: number): StoryQuest | null { return idx >= 0 && idx < STORY_QUESTS.length ? STORY_QUESTS[idx] : null; }
+
+// Verwalter-NPCs je Gebäude (Walkaround: ansprechen → Gebäude-UI). Statische Roster-Daten für den Client.
+interface NpcDef { id: string; name: string; building: string; role: string; greet: string; }
+const NPCS: NpcDef[] = [
+    { id: "reyes", name: "Adjutant Reyes", building: "Headquarters", role: "Deine rechte Hand", greet: "Kommandant. Die Basis erwartet deine Befehle." },
+    { id: "mara", name: "Bäuerin Mara", building: "Farm", role: "Versorgung", greet: "Die Felder tragen, solange wir sie pflegen. Was brauchst du?" },
+    { id: "kord", name: "Holzfäller Kord", building: "Sawmill", role: "Material", greet: "Holz haben wir. Sag, was gebaut werden soll." },
+    { id: "vulk", name: "Schmied Vulk", building: "SteelMill", role: "Stahl", greet: "Das Feuer brennt. Stahl gibt's, wenn du ihn willst." },
+    { id: "sol", name: "Ingenieurin Sol", building: "Refinery", role: "Treibstoff", greet: "Die Tanks laufen. Treibstoff für deine Märsche?" },
+    { id: "bux", name: "Quartiermeister Bux", building: "Warehouse", role: "Lager", greet: "Alles gezählt und gesichert. Was möchtest du einlagern?" },
+    { id: "stein", name: "Drillmeister Stein", building: "Barracks", role: "Ausbildung Miliz", greet: "Aufrecht stehen! Wie viele Rekruten soll ich schleifen?" },
+    { id: "vega_npc", name: "Ausbilderin Vega", building: "ShootingRange", role: "Ausbildung Schützen", greet: "Ruhig zielen, sauber treffen. Bereit für Schützen?" },
+    { id: "diesel_npc", name: "Mechaniker Diesel", building: "VehicleDepot", role: "Ausbildung Fahrzeuge", greet: "Öl an den Händen, Motor am Laufen. Was rollt heute vom Band?" },
+    { id: "halden", name: "Dr. Halden", building: "Hospital", role: "Heilung", greet: "Bring mir die Verwundeten, ich bring sie zurück." },
+    { id: "okonkwo", name: "Prof. Okonkwo", building: "ResearchLab", role: "Forschung", greet: "Neugier hält uns am Leben. Was erforschen wir?" },
+    { id: "yuki", name: "Gesandte Yuki", building: "Embassy", role: "Allianz", greet: "Zusammen steht man länger. Suchst du Verbündete?" },
+    { id: "toma", name: "Verwalter Toma", building: "House", role: "Bevölkerung", greet: "Die Leute haben ein Dach – dafür danken sie mit Arbeit." },
+    { id: "grim", name: "Torwache Grim", building: "Wall", role: "Verteidigung", greet: "Keiner kommt rein, den ich nicht durchlasse. Mauer, Fallen – oder raus aufs Feld?" },
+];
 const ELITE_NEST_LEVEL = 9;   // ab hier Endgame-Elite-Nester
 function isEliteNest(level: number): boolean { return level >= ELITE_NEST_LEVEL; }
 function eliteTokenMult(level: number): number { return isEliteNest(level) ? 1.5 : 1; }   // Elite: +50% Tokens

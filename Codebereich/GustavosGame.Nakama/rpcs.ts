@@ -169,6 +169,15 @@ function stateView(s: PlayerState): any {
                 }),
             };
         })(),
+        story: (function () {
+            const idx = s.storyQuest || 0;
+            const q = storyQuestDef(idx);
+            return {
+                index: idx, total: STORY_QUESTS.length, allDone: idx >= STORY_QUESTS.length,
+                current: q ? { id: q.id, npc: q.npc, title: q.title, desc: q.desc, reward: q.reward, text: q.text, done: q.check(s) } : null,
+            };
+        })(),
+        npcs: NPCS.map(function (n) { return { id: n.id, name: n.name, building: n.building, role: n.role, greet: n.greet }; }),
         expedition: s.expedition ? { level: s.expedition.level, phase: s.expedition.phase, army: s.expedition.army, arriveUnix: s.expedition.arriveUnix, returnUnix: s.expedition.returnUnix, mode: s.expedition.mode || "combat", resType: s.expedition.resType || null, gatherAmount: s.expedition.gatherAmount || 0 } : null,
         lastBattle: s.lastBattle || null,
         reports: s.reports || [],
@@ -311,6 +320,20 @@ function doSetName(s: PlayerState, name: string): string | null {
     if (n.length > 16) return "Name zu lang (max. 16 Zeichen).";
     s.name = n;
     return null;
+}
+
+// ── S3: aktuelle Story-Quest abholen (wenn erfüllt) → nächste freischalten ──
+function rpcStoryClaim(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkruntime.Nakama, payload: string): string {
+    const userId = ctx.userId; if (!userId) throw Error("Auth nötig.");
+    const s = loadState(nk, userId, nowSec());
+    const idx = s.storyQuest || 0;
+    const q = storyQuestDef(idx);
+    if (!q) return JSON.stringify({ error: "Story bereits abgeschlossen." });
+    if (!q.check(s)) return JSON.stringify({ error: "Aufgabe noch nicht erfüllt." });
+    grantQuestReward(s, q.reward);
+    s.storyQuest = idx + 1;
+    saveState(nk, userId, s);
+    return JSON.stringify(stateView(s));
 }
 
 // ── S2: Kampagnen-Boss angreifen (immer das aktuelle Kapitel) ──
