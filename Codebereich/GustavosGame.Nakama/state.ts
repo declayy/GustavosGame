@@ -57,6 +57,7 @@ interface PlayerState {
     wallFinishUnix: number;          // laufender Mauer-Ausbau (0 = fertig)
     population: number;              // S1: sichtbare Überlebenden-Bevölkerung (wächst zur Betten-Kapazität)
     morale: number;                  // S1: Kolonie-Moral 0–100 (nur Bonus, nie Malus)
+    campaign: { chapter: number };   // S2: aktueller Kampagnen-Fortschritt (Anzahl besiegter Kapitel)
 }
 
 interface EventProgress {
@@ -113,6 +114,7 @@ function newPlayer(nowUnix: number): PlayerState {
         wallFinishUnix: 0,
         population: 0,
         morale: 50,
+        campaign: { chapter: 0 },
     };
 }
 
@@ -166,9 +168,11 @@ function frontlineCasualties(army: { [t: string]: number }, frac: number): { [t:
 }
 
 // Kampf-Auflösung (deterministisch), phasenbasiert. target: "zombie" (Standard, 1 Phase) | "base" (NPC-Raid: Garnison + Befestigung).
-function resolveBattle(s: PlayerState, armyIn: { [t: string]: number }, level: number, now: number, target?: string): any {
+function resolveBattle(s: PlayerState, armyIn: { [t: string]: number }, level: number, now: number, target?: string, statMult?: number): any {
     const isBase = target === "base";
-    const phases = isBase ? [npcBaseForce(level), npcBaseFortification(level)] : [zombieForce(level)];
+    const sm = statMult && statMult > 0 ? statMult : 1;   // S2: Fraktions-Multiplikator (1 = normales PvE, unverändert)
+    let phases = isBase ? [npcBaseForce(level), npcBaseFortification(level)] : [zombieForce(level)];
+    if (sm !== 1) phases = phases.map(function (p) { return { offense: p.offense * sm, health: p.health * sm }; });
     const army: { [t: string]: number } = {}; for (const tp in armyIn) army[tp] = armyIn[tp];   // Arbeitskopie (Überlebende ziehen weiter)
     const wounded: { [t: string]: number } = {};
     let dead = 0, woundedTotal = 0, win = true;
@@ -383,6 +387,7 @@ function accrue(s: PlayerState, nowUnix: number): void {
     if (s.wallFinishUnix === undefined) s.wallFinishUnix = 0;
     if (s.population === undefined) s.population = 0;   // S1: Kolonie
     if (s.morale === undefined) s.morale = 50;
+    if (!s.campaign) s.campaign = { chapter: 0 };       // S2: Kampagne
     // laufenden Mauer-Ausbau abschließen
     if (s.wallFinishUnix > 0 && s.wallFinishUnix <= nowUnix) { s.wallLevel += 1; s.wallFinishUnix = 0; addEvent(s, "build", s.wallLevel, 0, nowUnix); }
     const _elapsed = nowUnix - s.lastTickUnix;   // Energie-Regeneration (vor lastTickUnix-Update)

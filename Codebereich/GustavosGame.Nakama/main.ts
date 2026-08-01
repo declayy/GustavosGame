@@ -43,6 +43,7 @@ function InitModule(
     initializer.registerRpc("promote_troops", rpcPromoteTroops);
     initializer.registerRpc("boss_info", rpcBossInfo);
     initializer.registerRpc("boss_attack", rpcBossAttack);
+    initializer.registerRpc("campaign_attack", rpcCampaignAttack);
     initializer.registerRpc("reinforce", rpcReinforce);
     initializer.registerRpc("recall_reinforcement", rpcRecallReinforcement);
     initializer.registerRpc("build_traps", rpcBuildTraps);

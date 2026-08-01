@@ -235,6 +235,28 @@ function npcBaseLoot(level: number): ResBundle {
     // Plündern gibt gemischte Rohstoffe + etwas Gold – moderat (Wirtschaft bleibt knapp), aber lohnender als Zombies.
     return { food: 20 * n, wood: 20 * n, steel: 8 * n, fuel: 4 * n, gold: Math.round(3 * n) };
 }
+
+// ── S2: PvE-Kampagne + Fraktionen (Solo-Motor) ──
+// ADDITIV: eigener PvE-Track über die bestehende Kampf-Auflösung (resolveBattle mit Fraktions-Multiplikator).
+// Ändert das getunte Nester-/Basis-Balancing nicht.
+const CAMPAIGN_ENERGY = 20;   // Energie je Boss-Angriff (härter als normales PvE)
+interface FactionDef { name: string; statMult: number; lootMult: number; look: string; }
+const FACTIONS: { [id: string]: FactionDef } = {
+    marauders: { name: "Marodeure", statMult: 1.0, lootMult: 1.2, look: "Schrott & Wracks, rostrot" },
+    cult: { name: "Aschekult", statMult: 1.35, lootMult: 1.4, look: "Kerzen & Symbole, giftgrün-violett" },
+    junta: { name: "Stahl-Junta", statMult: 1.8, lootMult: 1.7, look: "Panzerplatten & Stahl, warnrot" },
+};
+interface CampaignChapter { id: string; faction: string; bossLevel: number; unlockHq: number; reward: any; story: string; }
+const CAMPAIGN: CampaignChapter[] = [
+    { id: "c1", faction: "marauders", bossLevel: 2, unlockHq: 2, reward: { tokens: 15, food: 2000, items: { crate_food: 1 } }, story: "Marodeure plündern die Vororte. Vertreib ihren Anführer." },
+    { id: "c2", faction: "marauders", bossLevel: 4, unlockHq: 3, reward: { tokens: 20, speedup: 15, wood: 3000 }, story: "Ihr Lager wächst. Zerschlag den Marodeur-Konvoi." },
+    { id: "c3", faction: "cult", bossLevel: 6, unlockHq: 4, reward: { tokens: 30, steel: 3000, items: { crate_steel: 1 } }, story: "Der Aschekult sammelt sich an den Ruinen. Brich ihren Schrein." },
+    { id: "c4", faction: "cult", bossLevel: 8, unlockHq: 6, reward: { tokens: 40, speedup: 30, vip: 200 }, story: "Ihr Hohepriester hetzt Zombies auf dich. Beende es." },
+    { id: "c5", faction: "junta", bossLevel: 10, unlockHq: 8, reward: { tokens: 60, items: { sp_general: 1 }, vip: 300 }, story: "Die Stahl-Junta beansprucht die Region. Durchbrich ihre Festung." },
+    { id: "c6", faction: "junta", bossLevel: 12, unlockHq: 10, reward: { tokens: 100, speedup: 60, vip: 500 }, story: "Der General selbst. Besiege ihn – und die Region ist frei." },
+];
+function campaignChapterDef(idx: number): CampaignChapter | null { return idx >= 0 && idx < CAMPAIGN.length ? CAMPAIGN[idx] : null; }
+function campaignBossMight(ch: CampaignChapter): number { return Math.round(npcBaseMight(ch.bossLevel) * FACTIONS[ch.faction].statMult); }
 const ELITE_NEST_LEVEL = 9;   // ab hier Endgame-Elite-Nester
 function isEliteNest(level: number): boolean { return level >= ELITE_NEST_LEVEL; }
 function eliteTokenMult(level: number): number { return isEliteNest(level) ? 1.5 : 1; }   // Elite: +50% Tokens

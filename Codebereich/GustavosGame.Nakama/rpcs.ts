@@ -150,6 +150,25 @@ function stateView(s: PlayerState): any {
         buildQueueSlots: buildQueueSlots(vipLevel(s.vipPoints || 0)),
         buildQueueUsed: activeBuilds(s),
         zombies: zlist,
+        campaign: (function () {
+            const chIdx = (s.campaign && s.campaign.chapter) || 0;
+            const hq = hqLevel(s);
+            return {
+                chapter: chIdx, total: CAMPAIGN.length, allDone: chIdx >= CAMPAIGN.length,
+                energyCost: CAMPAIGN_ENERGY,
+                chapters: CAMPAIGN.map(function (c, i) {
+                    const fac = FACTIONS[c.faction];
+                    return {
+                        id: c.id, index: i, faction: c.faction, factionName: fac.name, look: fac.look,
+                        bossLevel: c.bossLevel, unlockHq: c.unlockHq, reward: c.reward, story: c.story,
+                        might: campaignBossMight(c),
+                        done: i < chIdx, current: i === chIdx,
+                        attackable: i === chIdx && hq >= c.unlockHq,
+                        lockedByHq: i === chIdx && hq < c.unlockHq,
+                    };
+                }),
+            };
+        })(),
         expedition: s.expedition ? { level: s.expedition.level, phase: s.expedition.phase, army: s.expedition.army, arriveUnix: s.expedition.arriveUnix, returnUnix: s.expedition.returnUnix, mode: s.expedition.mode || "combat", resType: s.expedition.resType || null, gatherAmount: s.expedition.gatherAmount || 0 } : null,
         lastBattle: s.lastBattle || null,
         reports: s.reports || [],
@@ -292,6 +311,46 @@ function doSetName(s: PlayerState, name: string): string | null {
     if (n.length > 16) return "Name zu lang (max. 16 Zeichen).";
     s.name = n;
     return null;
+}
+
+// ── S2: Kampagnen-Boss angreifen (immer das aktuelle Kapitel) ──
+function rpcCampaignAttack(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkruntime.Nakama, payload: string): string {
+    const userId = ctx.userId; if (!userId) throw Error("Auth nötig.");
+    const s = loadState(nk, userId, nowSec());
+    const now = s.lastTickUnix;
+    const idx = (s.campaign && s.campaign.chapter) || 0;
+    const ch = campaignChapterDef(idx);
+    if (!ch) return JSON.stringify({ error: "Kampagne bereits abgeschlossen." });
+    if (hqLevel(s) < ch.unlockHq) return JSON.stringify({ error: "Kommandozentrale Level " + ch.unlockHq + " nötig." });
+    if ((s.energy || 0) < CAMPAIGN_ENERGY) return JSON.stringify({ error: "Nicht genug Energie." });
+    let total = 0; for (const tp in s.troops) total += s.troops[tp] || 0;
+    if (total <= 0) return JSON.stringify({ error: "Keine Truppen für den Angriff." });
+
+    const fac = FACTIONS[ch.faction];
+    s.energy = (s.energy || 0) - CAMPAIGN_ENERGY;
+    const army: { [t: string]: number } = {}; for (const tp in s.troops) if (s.troops[tp] > 0) army[tp] = s.troops[tp];
+    const rep = resolveBattle(s, army, ch.bossLevel, now, "base", fac.statMult);
+
+    // Verluste: Überlebende bleiben aktiv, Verwundete ins Lazarett (bis Kapazität), Rest gefallen.
+    for (const tp in s.troops) s.troops[tp] = rep.survivors[tp] || 0;
+    const hcap = effectiveHospitalCap(s);
+    let woundedNow = 0; for (const tp in s.wounded) woundedNow += s.wounded[tp] || 0;
+    let space = Math.max(0, hcap - woundedNow);
+    for (const tp in rep.wounded) { let w = rep.wounded[tp]; if (w > space) w = space; space -= w; s.wounded[tp] = (s.wounded[tp] || 0) + w; }
+
+    let scaledLoot = emptyRes();
+    if (rep.win) {
+        const vm = fac.lootMult * (1 + vipLootBonus(vipLevel(s.vipPoints)) + researchBonus(s, "loot"));
+        scaledLoot = { food: Math.round(rep.loot.food * vm), wood: Math.round(rep.loot.wood * vm), steel: Math.round(rep.loot.steel * vm), fuel: Math.round(rep.loot.fuel * vm), gold: Math.round((rep.loot.gold || 0) * vm) };
+        s.resources.food += scaledLoot.food; s.resources.wood += scaledLoot.wood; s.resources.steel += scaledLoot.steel; s.resources.fuel += scaledLoot.fuel; s.resources.gold += scaledLoot.gold;
+        grantQuestReward(s, ch.reward);             // Tokens/Speedup/VIP/Items/Rohstoffe des Kapitels
+        s.campaign.chapter = idx + 1;               // nächstes Kapitel freischalten
+        addEvent(s, "raid", ch.bossLevel, 0, now);  // Event-/Tages-Challenge-Fortschritt
+    }
+    const report = { mode: "campaign", chapter: ch.id, faction: ch.faction, factionName: fac.name, win: rep.win, level: ch.bossLevel, dead: rep.dead, woundedTotal: rep.woundedTotal, loot: scaledLoot, reward: rep.win ? ch.reward : null, at: now };
+    s.lastBattle = report; pushReport(s, report);
+    saveState(nk, userId, s);
+    return JSON.stringify(stateView(s));
 }
 
 function rpcLeaderboard(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkruntime.Nakama, payload: string): string {
