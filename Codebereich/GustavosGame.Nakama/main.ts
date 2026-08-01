@@ -46,6 +46,7 @@ function InitModule(
     initializer.registerRpc("campaign_attack", rpcCampaignAttack);
     initializer.registerRpc("story_claim", rpcStoryClaim);
     initializer.registerRpc("city_event_choose", rpcCityEventChoose);
+    initializer.registerRpc("explore_claim", rpcExploreClaim);
     initializer.registerRpc("reinforce", rpcReinforce);
     initializer.registerRpc("recall_reinforcement", rpcRecallReinforcement);
     initializer.registerRpc("build_traps", rpcBuildTraps);

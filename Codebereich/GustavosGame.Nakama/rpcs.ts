@@ -184,6 +184,11 @@ function stateView(s: PlayerState): any {
             if (!def) return null;
             return { id: def.id, title: def.title, prompt: def.prompt, spawnedUnix: s.cityEvent.spawnedUnix, choices: def.choices.map(function (c, i) { return { index: i, label: c.label }; }) };
         })(),
+        explore: EXPLORE_SPOTS.map(function (sp) {
+            const last = (s.explored && s.explored[sp.id]) || 0;
+            const ready = (s.lastTickUnix - last) >= sp.cooldown;
+            return { id: sp.id, name: sp.name, prompt: sp.prompt, cooldown: sp.cooldown, reward: sp.reward, unlockHq: sp.unlockHq, unlocked: hqLevel(s) >= sp.unlockHq, ready: ready, readyUnix: ready ? 0 : last + sp.cooldown };
+        }),
         expedition: s.expedition ? { level: s.expedition.level, phase: s.expedition.phase, army: s.expedition.army, arriveUnix: s.expedition.arriveUnix, returnUnix: s.expedition.returnUnix, mode: s.expedition.mode || "combat", resType: s.expedition.resType || null, gatherAmount: s.expedition.gatherAmount || 0 } : null,
         lastBattle: s.lastBattle || null,
         reports: s.reports || [],
@@ -326,6 +331,26 @@ function doSetName(s: PlayerState, name: string): string | null {
     if (n.length > 16) return "Name zu lang (max. 16 Zeichen).";
     s.name = n;
     return null;
+}
+
+// ── S5: Erkundungsort durchsuchen (Cooldown- + HQ-geprüft) → Belohnung ──
+function rpcExploreClaim(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkruntime.Nakama, payload: string): string {
+    const userId = ctx.userId; if (!userId) throw Error("Auth nötig.");
+    const req = JSON.parse(payload || "{}");
+    const s = loadState(nk, userId, nowSec());
+    const spot = exploreSpotDef(req.spot);
+    if (!spot) return JSON.stringify({ error: "Unbekannter Ort." });
+    if (hqLevel(s) < spot.unlockHq) return JSON.stringify({ error: "Kommandozentrale Level " + spot.unlockHq + " nötig." });
+    const now = s.lastTickUnix;
+    const last = (s.explored && s.explored[spot.id]) || 0;
+    if (now - last < spot.cooldown) return JSON.stringify({ error: "Ort erst kürzlich durchsucht." });
+    grantQuestReward(s, spot.reward);
+    if (!s.explored) s.explored = {};
+    s.explored[spot.id] = now;
+    s.lastBattle = { mode: "explore", spot: spot.id, name: spot.name, reward: spot.reward, at: now };
+    pushReport(s, s.lastBattle);
+    saveState(nk, userId, s);
+    return JSON.stringify(stateView(s));
 }
 
 // ── S4: Stadt-Event-Option wählen → Outcome anwenden, Event auflösen ──

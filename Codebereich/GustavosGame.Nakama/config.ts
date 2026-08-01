@@ -88,6 +88,7 @@ function grantQuestReward(s: PlayerState, r: any): void {
     if (r.wood) s.resources.wood += r.wood;
     if (r.steel) s.resources.steel += r.steel;
     if (r.fuel) s.resources.fuel += r.fuel;
+    if (r.gold) s.resources.gold += r.gold;
     if (r.items) for (const id in r.items) grantItem(s, id, r.items[id]);
 }
 
@@ -344,6 +345,18 @@ function applyCityOutcome(s: PlayerState, o: any): string | null {
     if (o.troops) for (const tp in o.troops) s.troops[tp] = Math.max(0, (s.troops[tp] || 0) + o.troops[tp]);
     return null;
 }
+
+// ── S5: Erkundungs-Loot (Walkaround-Belohnung) ──
+// ADDITIV. Ruinen-Hotspots in/um die Stadt; je Ort ein Cooldown + Belohnung. HQ-gestaffelt.
+interface ExploreSpot { id: string; name: string; prompt: string; cooldown: number; unlockHq: number; reward: any; }
+const EXPLORE_SPOTS: ExploreSpot[] = [
+    { id: "collapsed_mall", name: "Eingestürztes Kaufhaus", prompt: "Zwischen den Trümmern liegt vielleicht noch Verwertbares.", cooldown: 3600, unlockHq: 1, reward: { food: 800, wood: 800 } },
+    { id: "hospital_ruin", name: "Klinik-Ruine", prompt: "Medizin und Vorräte zwischen den Betten.", cooldown: 7200, unlockHq: 4, reward: { food: 1000, items: { crate_food: 1 } } },
+    { id: "gas_station", name: "Alte Tankstelle", prompt: "In den Tanks könnte ein Rest Treibstoff sein.", cooldown: 5400, unlockHq: 3, reward: { fuel: 500, tokens: 2 } },
+    { id: "army_depot", name: "Verlassenes Militärdepot", prompt: "Ein altes Depot – Stahl und Ausrüstung.", cooldown: 7200, unlockHq: 5, reward: { steel: 1200, tokens: 4 } },
+    { id: "bank_vault", name: "Verschütteter Tresorraum", prompt: "Ein Banktresor – vielleicht noch Gold darin.", cooldown: 14400, unlockHq: 6, reward: { gold: 200, tokens: 6 } },
+];
+function exploreSpotDef(id: string): ExploreSpot | null { for (let i = 0; i < EXPLORE_SPOTS.length; i++) if (EXPLORE_SPOTS[i].id === id) return EXPLORE_SPOTS[i]; return null; }
 const ELITE_NEST_LEVEL = 9;   // ab hier Endgame-Elite-Nester
 function isEliteNest(level: number): boolean { return level >= ELITE_NEST_LEVEL; }
 function eliteTokenMult(level: number): number { return isEliteNest(level) ? 1.5 : 1; }   // Elite: +50% Tokens

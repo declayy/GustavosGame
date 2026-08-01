@@ -61,6 +61,7 @@ interface PlayerState {
     storyQuest: number;              // S3: Index der aktuellen Story-Quest (lineare Kette)
     cityEvent: { id: string; spawnedUnix: number } | null;   // S4: aktuelles Stadt-Event
     lastCityEventUnix: number;       // S4: Zeitpunkt des letzten aufgelösten Events (Kadenz)
+    explored: { [spotId: string]: number };   // S5: letzter Durchsuch-Zeitpunkt je Erkundungsort
 }
 
 interface EventProgress {
@@ -121,6 +122,7 @@ function newPlayer(nowUnix: number): PlayerState {
         storyQuest: 0,
         cityEvent: null,
         lastCityEventUnix: 0,
+        explored: {},
     };
 }
 
@@ -397,6 +399,7 @@ function accrue(s: PlayerState, nowUnix: number): void {
     if (s.storyQuest === undefined) s.storyQuest = 0;   // S3: Story
     if (s.cityEvent === undefined) s.cityEvent = null;  // S4: Stadt-Events
     if (s.lastCityEventUnix === undefined) s.lastCityEventUnix = 0;
+    if (!s.explored) s.explored = {};                   // S5: Erkundung
     // laufenden Mauer-Ausbau abschließen
     if (s.wallFinishUnix > 0 && s.wallFinishUnix <= nowUnix) { s.wallLevel += 1; s.wallFinishUnix = 0; addEvent(s, "build", s.wallLevel, 0, nowUnix); }
     const _elapsed = nowUnix - s.lastTickUnix;   // Energie-Regeneration (vor lastTickUnix-Update)
