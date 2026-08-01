@@ -530,6 +530,14 @@ District-Dresser (bestehendes 34×22-Plot + Ödland bestreuen) → (4) Voll-Stad
 > Balancing NICHT). Alle server-seitig in `config.ts`/`state.ts`/`rpcs.ts`, je node-testbar. Reihenfolge =
 > Umsetzungsreihenfolge. Danach bleibt nur noch die **Optik**.
 
+> **✅ STATUS — Server komplett „maxed out".** S1–S9 sind **implementiert, node-getestet und auf GitHub
+> gepusht** (Commits S1 8acea17 … S9 c3aee15). tsc-Build grün, alle 9 Test-Suites bestehen. **Offen bleibt
+> nur noch die optische/Client-Umsetzung** (Avatar-Walkaround, UIs für die neuen Systeme, Tripo-Assets).
+> Neue RPCs: `campaign_attack`, `story_claim`, `city_event_choose`, `explore_claim`, `hero_equip`.
+> Neue `get_state`-Felder: `population`/`morale`/`colonyCap`, `campaign`, `story`, `npcs`, `cityEvent`,
+> `explore`, `zombieMatchup`/`counterTriangle`, `heroGear` (+ `gear` je Held), `incomingRaid`, Doktrin-Flags
+> (`doctrine`/`locked`). Alle additiv — das getunte LEWZ-Baseline-Balancing (Timer/Kosten/Energie) ist unverändert.
+
 **S1 — Kolonie / Bevölkerung / Moral (die Seele).** *Additiv, kein Balance-Risiko.*
 - State: `population`, `morale` (0–100).
 - Formel: `popCap = Σ Wohnhaus-Level · 10`; `popUpkeep = population · 2 Nahrung/h`; Moral steigt bei
