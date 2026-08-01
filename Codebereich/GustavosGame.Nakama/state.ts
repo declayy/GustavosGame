@@ -55,6 +55,8 @@ interface PlayerState {
     reports: any[];                  // Berichte-Historie (Kämpfe/Raids/Sammeln/Verteidigung), neueste zuerst
     wallLevel: number;               // Außenmauer-Level (kein Gebäude – der Perimeter der Basis)
     wallFinishUnix: number;          // laufender Mauer-Ausbau (0 = fertig)
+    population: number;              // S1: sichtbare Überlebenden-Bevölkerung (wächst zur Betten-Kapazität)
+    morale: number;                  // S1: Kolonie-Moral 0–100 (nur Bonus, nie Malus)
 }
 
 interface EventProgress {
@@ -109,6 +111,8 @@ function newPlayer(nowUnix: number): PlayerState {
         reports: [],
         wallLevel: 1,
         wallFinishUnix: 0,
+        population: 0,
+        morale: 50,
     };
 }
 
@@ -377,6 +381,8 @@ function accrue(s: PlayerState, nowUnix: number): void {
         s.buildings = keep; s.wallLevel = lvl; s.wallFinishUnix = 0;
     }
     if (s.wallFinishUnix === undefined) s.wallFinishUnix = 0;
+    if (s.population === undefined) s.population = 0;   // S1: Kolonie
+    if (s.morale === undefined) s.morale = 50;
     // laufenden Mauer-Ausbau abschließen
     if (s.wallFinishUnix > 0 && s.wallFinishUnix <= nowUnix) { s.wallLevel += 1; s.wallFinishUnix = 0; addEvent(s, "build", s.wallLevel, 0, nowUnix); }
     const _elapsed = nowUnix - s.lastTickUnix;   // Energie-Regeneration (vor lastTickUnix-Update)
@@ -411,8 +417,13 @@ function accrue(s: PlayerState, nowUnix: number): void {
     }
     const hours = (nowUnix - s.lastTickUnix) / 3600;
     if (hours > 0) {
+        // S1: Kolonie fortschreiben – Bevölkerung wächst zur Betten-Kapazität, Moral folgt der Versorgung.
+        const _colCap = colonyCap(s);
+        s.population = Math.max(0, Math.min(_colCap, s.population + (_colCap - s.population) * Math.min(1, hours * 0.1)));
+        const _mTgt = moraleTarget(s, s.population);
+        s.morale = Math.max(0, Math.min(100, s.morale + (_mTgt - s.morale) * Math.min(1, hours * 0.2)));
         const cap = storageCap(warehouseLevel(s));
-        const mulAll = 1 + researchBonus(s, "prod_all") + vipProdBonus(vipLevel(s.vipPoints)) + allianceProdBonus(s) + allianceTechBonus(s.allianceLevel || 0) + rookieProdBonus(s, nowUnix);
+        const mulAll = (1 + researchBonus(s, "prod_all") + vipProdBonus(vipLevel(s.vipPoints)) + allianceProdBonus(s) + allianceTechBonus(s.allianceLevel || 0) + rookieProdBonus(s, nowUnix)) * moraleProdMult(s.morale);
         const mulFood = 1 + researchBonus(s, "prod_food");
         for (let i = 0; i < s.buildings.length; i++) {
             const b = s.buildings[i];

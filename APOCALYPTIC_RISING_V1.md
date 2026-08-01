@@ -524,5 +524,76 @@ District-Dresser (bestehendes 34×22-Plot + Ödland bestreuen) → (4) Voll-Stad
 
 ---
 
+## 19. MAX-OUT — implementierungsfertige System-Spezifikation
+
+> Der 4X-Kern ist ~90 % fertig. Diese Systeme heben es auf „maxed" — **additiv** (verändern das getunte
+> Balancing NICHT). Alle server-seitig in `config.ts`/`state.ts`/`rpcs.ts`, je node-testbar. Reihenfolge =
+> Umsetzungsreihenfolge. Danach bleibt nur noch die **Optik**.
+
+**S1 — Kolonie / Bevölkerung / Moral (die Seele).** *Additiv, kein Balance-Risiko.*
+- State: `population`, `morale` (0–100).
+- Formel: `popCap = Σ Wohnhaus-Level · 10`; `popUpkeep = population · 2 Nahrung/h`; Moral steigt bei
+  Nahrungsüberschuss + niedriger Auslastung, sinkt bei Hunger/Überbelegung. `moraleProdMult = 0.8 … 1.15`.
+- Wirkt: leichter Produktions-/Ausbildungs-Modifikator (kappt bei ±15 %). Sichtbar als laufende Überlebende.
+- RPC: erweitert `get_state` (readonly Anzeige). Node-Test: Moral-Kurve über Zeit.
+
+**S2 — PvE-Kampagne + Fraktionen (der Solo-Motor).** *Additiv, neuer PvE-Track.*
+- Config: `FACTIONS = { marauders, cult, junta }` je mit `statMult`, `lootMult`, `look`; `CAMPAIGN = [chapter…]`
+  je `{ id, faction, targetLevel, bossLevel, unlock: prevChapterDone, reward }`. Boss-Basis = `npcBaseForce
+  ·statMult`.
+- State: `campaign: { chapter, bossesDone[] }`.
+- RPCs: `campaign_state`, `campaign_attack(chapterId)` (nutzt bestehende `resolveBattle` mit Fraktions-Mult).
+- Node-Test: Kapitel-Freischaltkette + Boss-Macht vs Spielerarmee.
+
+**S3 — Quest- & Dialog-System (NPC-Gespräche).** *Additiv.*
+- Config: `DIALOGUES` je NPC (Baum: Knoten → Optionen → Folgeknoten/Aktion); `QUEST_LINE` (Story-Quests mit
+  `trigger`, `condition`, `reward`, `nextQuest`).
+- State: `story: { activeQuests[], doneQuests[], dialogueFlags{} }`.
+- RPCs: `dialogue_get(npcId)`, `dialogue_choose(npcId,nodeId,optionId)`, `quest_claim(id)`.
+- Node-Test: Quest-Zustandsmaschine (trigger→condition→reward→next).
+
+**S4 — Stadt-Events (belebte Welt).** *Additiv.*
+- Config: `CITY_EVENTS` (Pool: `{ id, weight, prompt, choices:[{label,outcome}] }` — Überlebender/Saboteur/
+  Händler/Feuer).
+- State: `cityEvent: { id, spawnedUnix } | null`; Spawn-Kadenz (deterministisch aus Zeit, ~alle 20–40 min bei Aktivität).
+- RPCs: `city_event_get`, `city_event_choose(id,choiceId)` → Outcome (Loot/Moral/Truppen/Risiko).
+- Node-Test: Spawn-Kadenz + Outcome-Anwendung.
+
+**S5 — Erkundungs-Loot (Walkaround-Belohnung).** *Additiv.*
+- Config: `EXPLORE_SPOTS` (Ruinen-Hotspots, Reward-Tabelle, Cooldown).
+- State: `explored: { [spotId]: lastUnix }`.
+- RPC: `explore_claim(spotId)` (Cooldown-geprüft) → Rohstoffe/Items/Baupläne.
+- Node-Test: Cooldown + Reward-Roll.
+
+**S6 — Kampf-Konter-Dreieck (taktische Tiefe).** *Balance-Änderung — vorsichtig, gut testen.*
+- Regel: Schützen > Miliz > Fahrzeug > Schützen. Enemy-Klassenprofil: Zombie = „Miliz-artig" (Tank),
+  NPC-Basis-Garnison = gemischt, Befestigung = neutral.
+- Formel: in `armyForce`/`resolveBattle` je Phase ein `matchupMult` (z. B. ×1.15 im Vorteil, ×0.87 im
+  Nachteil) auf die Offense der jeweiligen Klasse. Vorhersage (`battleMight`) muss den Mult mitrechnen,
+  damit ✓/✗ stimmt.
+- Node-Test: alle 3 Matchups + gemischte Armeen; sicherstellen, dass die bestehende Tier-Progression intakt bleibt.
+
+**S7 — Helden-Tiefe.** *Additiv (Helden haben schon Level 1–10).*
+- Config: pro Held `skillTree` (Freischaltung je Stern) + `equipSlots` (Waffe/Rüstung/Relikt aus Splittern
+  craftbar); `HERO_SHARDS` (aus Kampagne/Events).
+- State: `heroes[id].skills[]`, `heroes[id].equip{}`, `s.heroShards{}`.
+- RPCs: `hero_unlock_skill`, `hero_equip`. Node-Test: Bonus-Stacking bleibt gedeckelt.
+
+**S8 — Forschungs-Verzweigung.** *Additiv (erweitert die 12 Techs).*
+- Config: neue Techs + `RESEARCH_SCHOOLS` mit gegenseitig ausschließenden Endknoten (Angriff- vs Verteidigungs-
+  Doktrin) → Build-Identität.
+- State: nutzt bestehendes `research{}`. RPC: bestehendes `research`. Node-Test: Exklusiv-Sperren.
+
+**S9 — Spielbare Basis-Verteidigung.** *Server additiv, Rest = Optik/Client.*
+- Server: geskriptete Fraktions-Raids auf die Spielerbasis (`incomingRaid: { faction, level, arriveUnix }`),
+  Auflösung über bestehende `resolvePvp` gegen die NPC-Fraktion. Vorwarnzeit → der Spieler kann Fallen/Buffs
+  setzen (mitspielen). RPC: `raid_status`, `raid_prepare`. Node-Test: Raid-Auflösung + Mauer/Fallen-Wirkung.
+
+**Umsetzungsreihenfolge:** S1 → S2 → S3 → S4 → S5 (die sicheren additiven zuerst, geben sofort Walkaround-
+Inhalt) → dann S6/S7/S8 (Tiefe) → S9 (bindet alles zusammen). Jedes System: implementieren → node-testen →
+committen+pushen → als erledigt markieren.
+
+---
+
 *Quelle aller Zahlen: `Codebereich/GustavosGame.Nakama/config.ts` (+ `state.ts`, `rpcs.ts`) — der
 deployte, server-autoritative Stand. Ändert sich die Balance im Server, ist der Server maßgeblich.*

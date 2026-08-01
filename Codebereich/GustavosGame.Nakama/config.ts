@@ -178,6 +178,22 @@ function houseTrainCap(s: PlayerState): number { return houseLevelSum(s) * 3; } 
 function houseTrainSpeed(s: PlayerState): number { return Math.min(0.4, houseLevelSum(s) * 0.015); }  // −1,5% Ausbildungszeit je Haus-Level, max −40%
 // Effektive Ausbildungskapazität eines Truppengebäudes inkl. Wohnhaus-Bonus.
 function effectiveTrainCap(s: PlayerState, buildingLevel: number): number { return trainingCapacity(buildingLevel) + houseTrainCap(s); }
+
+// ── S1: Kolonie / Bevölkerung / Moral (lebende Basis) ──
+// ADDITIV & nur-Bonus: Moral senkt NIE unter die Baseline (keine LEWZ-Aufweichung). Man VERDIENT den Bonus,
+// indem man die Kolonie ernährt. Bevölkerung = sichtbare Überlebende, wächst zur Betten-Kapazität (Wohnhäuser).
+const COLONY_PER_HOUSE_LEVEL = 10;   // Betten je Wohnhaus-Level (Summe aller Haus-Level × 10)
+function colonyCap(s: PlayerState): number { return houseLevelSum(s) * COLONY_PER_HOUSE_LEVEL; }
+// Moral-Ziel folgt der Versorgung: gut genährt (Nahrungsvorrat ≥ Bevölkerung×50) → hoch, hungernd → niedrig.
+function moraleTarget(s: PlayerState, population: number): number {
+    if (population <= 0) return 50;                 // keine Kolonie → neutral
+    const need = population * 50;
+    if (s.resources.food >= need) return 90;
+    if (s.resources.food <= 0) return 25;
+    return 25 + Math.round(65 * (s.resources.food / need));
+}
+// Nur-Bonus: Moral > 50 gibt bis +15% Produktion/Ausbildung; Moral ≤ 50 = ×1.0 (kein Malus).
+function moraleProdMult(morale: number): number { return 1 + Math.max(0, morale - 50) / 100 * 0.30; }
 function carryCapacity(type: string): number { const d = troopDef(type); return d ? d.carry : 0; }
 const GATHER_RATE = 8;   // Rohstoffe je Sekunde Sammelzeit → große Ladungen dauern proportional lange (Raten-Deckel)
 function gatherSeconds(amount: number): number { return Math.max(60, Math.round(amount / GATHER_RATE)); }
