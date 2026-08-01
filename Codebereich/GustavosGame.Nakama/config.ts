@@ -213,6 +213,27 @@ function zombieForce(level: number): { offense: number; health: number } {
 function battleMight(offense: number, health: number): number { return Math.round(Math.sqrt(Math.max(0, offense * health))); }
 function zombieMight(level: number): number { const z = zombieForce(level); return battleMight(z.offense, z.health); }
 
+// ── S6: Konter-Dreieck (taktische Tiefe) ──
+// Schützen > Miliz > Fahrzeug > Schützen. Wirkt als Offense-Multiplikator gegen ein Gegner-Klassenprofil.
+// Zombie-Horde = "Infantry"-Profil (Tank) → Schützen im Vorteil, Fahrzeuge im Nachteil.
+// NPC-Basen/Kampagne = "mixed" → neutral (Balance dort unverändert).
+const COUNTER: { [cls: string]: string } = { Shooter: "Infantry", Infantry: "Vehicle", Vehicle: "Shooter" };
+const MATCH_ADV = 1.15, MATCH_DIS = 0.87;
+function matchupMult(army: { [t: string]: number }, enemyClass: string): number {
+    if (!enemyClass || enemyClass === "mixed") return 1;
+    let totalOff = 0; const byCls: { [c: string]: number } = {};
+    for (const tp in army) { const d = troopDef(tp); if (!d) continue; const o = d.atk * army[tp]; byCls[d.cls] = (byCls[d.cls] || 0) + o; totalOff += o; }
+    if (totalOff <= 0) return 1;
+    let mult = 0;
+    for (const cls in byCls) {
+        let m = 1;
+        if (COUNTER[cls] === enemyClass) m = MATCH_ADV;          // ich kontere den Gegner
+        else if (COUNTER[enemyClass] === cls) m = MATCH_DIS;     // der Gegner kontert mich
+        mult += (byCls[cls] / totalOff) * m;
+    }
+    return mult;
+}
+
 // ── NPC-Überlebenden-Basen (Raid-Ziele auf der Weltkarte) ──
 // Echte Basis mit Garnison: stärker als ein Zombie-Nest gleicher Stufe, dafür lohnendere Plünder-Beute (Anreiz).
 function npcBaseGarrison(level: number): number { return Math.round(8 * Math.pow(1.4, level - 1)); }

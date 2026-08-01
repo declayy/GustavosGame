@@ -181,14 +181,16 @@ function resolveBattle(s: PlayerState, armyIn: { [t: string]: number }, level: n
     const sm = statMult && statMult > 0 ? statMult : 1;   // S2: Fraktions-Multiplikator (1 = normales PvE, unverändert)
     let phases = isBase ? [npcBaseForce(level), npcBaseFortification(level)] : [zombieForce(level)];
     if (sm !== 1) phases = phases.map(function (p) { return { offense: p.offense * sm, health: p.health * sm }; });
+    const phaseClasses = isBase ? ["mixed", "mixed"] : ["Infantry"];   // S6: Zombie-Horde = Tank-Profil; Basen neutral
     const army: { [t: string]: number } = {}; for (const tp in armyIn) army[tp] = armyIn[tp];   // Arbeitskopie (Überlebende ziehen weiter)
     const wounded: { [t: string]: number } = {};
     let dead = 0, woundedTotal = 0, win = true;
     for (let p = 0; p < phases.length; p++) {
         const f = armyForce(s, army, now);   // Kraft der ÜBERLEBENDEN je Phase neu berechnen
         const enemy = phases[p];
-        const phWin = f.offense * f.health >= enemy.offense * enemy.health;
-        let dmg = phWin ? enemy.offense * (enemy.health / Math.max(1, f.offense)) : f.health;
+        const effOff = f.offense * matchupMult(army, phaseClasses[p]);   // S6: Konter-Dreieck (nur vs Zombie-Horde wirksam)
+        const phWin = effOff * f.health >= enemy.offense * enemy.health;
+        let dmg = phWin ? enemy.offense * (enemy.health / Math.max(1, effOff)) : f.health;
         let frac = Math.min(1, dmg / Math.max(1, f.health));
         if (!phWin) frac = Math.max(frac, 0.9);
         const woundedFrac = phWin ? 0.6 : 0.5;   // PvE-freundlich: mehr (heilbare) Verwundete statt Dauerverluste; Lazarett-Cap deckelt die Rettung
