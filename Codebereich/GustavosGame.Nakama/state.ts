@@ -59,6 +59,8 @@ interface PlayerState {
     morale: number;                  // S1: Kolonie-Moral 0–100 (nur Bonus, nie Malus)
     campaign: { chapter: number };   // S2: aktueller Kampagnen-Fortschritt (Anzahl besiegter Kapitel)
     storyQuest: number;              // S3: Index der aktuellen Story-Quest (lineare Kette)
+    cityEvent: { id: string; spawnedUnix: number } | null;   // S4: aktuelles Stadt-Event
+    lastCityEventUnix: number;       // S4: Zeitpunkt des letzten aufgelösten Events (Kadenz)
 }
 
 interface EventProgress {
@@ -117,6 +119,8 @@ function newPlayer(nowUnix: number): PlayerState {
         morale: 50,
         campaign: { chapter: 0 },
         storyQuest: 0,
+        cityEvent: null,
+        lastCityEventUnix: 0,
     };
 }
 
@@ -391,10 +395,16 @@ function accrue(s: PlayerState, nowUnix: number): void {
     if (s.morale === undefined) s.morale = 50;
     if (!s.campaign) s.campaign = { chapter: 0 };       // S2: Kampagne
     if (s.storyQuest === undefined) s.storyQuest = 0;   // S3: Story
+    if (s.cityEvent === undefined) s.cityEvent = null;  // S4: Stadt-Events
+    if (s.lastCityEventUnix === undefined) s.lastCityEventUnix = 0;
     // laufenden Mauer-Ausbau abschließen
     if (s.wallFinishUnix > 0 && s.wallFinishUnix <= nowUnix) { s.wallLevel += 1; s.wallFinishUnix = 0; addEvent(s, "build", s.wallLevel, 0, nowUnix); }
     const _elapsed = nowUnix - s.lastTickUnix;   // Energie-Regeneration (vor lastTickUnix-Update)
     if (_elapsed > 0) s.energy = Math.min(maxEnergy(vipLevel(s.vipPoints)), s.energy + _elapsed / ENERGY_REGEN_SECONDS * (1 + researchBonus(s, "energy_regen")));
+    // S4: Stadt-Event spawnen (max 1 aktiv; frühestens CITY_EVENT_INTERVAL nach dem letzten aufgelösten).
+    if (!s.cityEvent && nowUnix - (s.lastCityEventUnix || 0) >= CITY_EVENT_INTERVAL) {
+        s.cityEvent = { id: pickCityEvent(Math.floor(nowUnix / CITY_EVENT_INTERVAL)), spawnedUnix: nowUnix };
+    }
     if (s.expedition) {
         const e = s.expedition;
         if (e.mode === "gather") {

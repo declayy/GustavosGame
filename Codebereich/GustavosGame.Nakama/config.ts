@@ -291,6 +291,59 @@ const NPCS: NpcDef[] = [
     { id: "toma", name: "Verwalter Toma", building: "House", role: "Bevölkerung", greet: "Die Leute haben ein Dach – dafür danken sie mit Arbeit." },
     { id: "grim", name: "Torwache Grim", building: "Wall", role: "Verteidigung", greet: "Keiner kommt rein, den ich nicht durchlasse. Mauer, Fallen – oder raus aufs Feld?" },
 ];
+
+// ── S4: Stadt-Events (belebte Welt) ──
+// ADDITIV. Ein Ereignis spawnt periodisch; der Spieler wählt eine Option → Outcome (Loot/Moral/Truppen/Handel).
+const CITY_EVENT_INTERVAL = 1800;   // frühestens alle 30 min ein neues Ereignis
+interface CityChoice { label: string; outcome: any; }
+interface CityEventDef { id: string; weight: number; title: string; prompt: string; choices: CityChoice[]; }
+const CITY_EVENTS: CityEventDef[] = [
+    { id: "survivor", weight: 3, title: "Überlebender am Tor", prompt: "Ein erschöpfter Überlebender bittet um Einlass.", choices: [
+        { label: "Aufnehmen (+5 Bevölkerung, +5 Moral)", outcome: { population: 5, morale: 5 } },
+        { label: "Wegschicken", outcome: {} },
+    ] },
+    { id: "trader", weight: 3, title: "Wandernder Händler", prompt: "Ein Händler tauscht Stahl gegen Nahrung.", choices: [
+        { label: "Handeln (−1000 Nahrung → +600 Stahl)", outcome: { cost: { food: 1000 }, steel: 600 } },
+        { label: "Ablehnen", outcome: {} },
+    ] },
+    { id: "cache", weight: 2, title: "Verstecktes Depot", prompt: "Späher melden ein Depot in den Ruinen.", choices: [
+        { label: "Plündern (+1500 Material, +400 Treibstoff, +3 Token)", outcome: { wood: 1500, fuel: 400, tokens: 3 } },
+        { label: "Zu riskant", outcome: {} },
+    ] },
+    { id: "saboteur", weight: 2, title: "Saboteur", prompt: "Jemand wollte das Lager anzünden.", choices: [
+        { label: "Jagen (−3 Miliz, +8 Token, +3 Moral)", outcome: { troops: { Infantry: -3 }, tokens: 8, morale: 3 } },
+        { label: "Wachen verstärken", outcome: { morale: -2 } },
+    ] },
+    { id: "recruits", weight: 2, title: "Freiwillige", prompt: "Eine Gruppe will für dich kämpfen.", choices: [
+        { label: "Einziehen (+10 Miliz)", outcome: { troops: { Infantry: 10 } } },
+        { label: "Abweisen", outcome: {} },
+    ] },
+    { id: "festival", weight: 1, title: "Lagerfeuer-Abend", prompt: "Die Leute wollen feiern.", choices: [
+        { label: "Erlauben (−500 Nahrung, +10 Moral)", outcome: { cost: { food: 500 }, morale: 10 } },
+        { label: "Keine Zeit", outcome: {} },
+    ] },
+];
+function cityEventDef(id: string): CityEventDef | null { for (let i = 0; i < CITY_EVENTS.length; i++) if (CITY_EVENTS[i].id === id) return CITY_EVENTS[i]; return null; }
+// Deterministische, gewichtete Auswahl aus dem Zeit-Slot (jeder Aufruf im selben Slot → gleiches Ereignis).
+function pickCityEvent(slot: number): string {
+    let total = 0; for (let i = 0; i < CITY_EVENTS.length; i++) total += CITY_EVENTS[i].weight;
+    let h = ((slot * 2654435761) >>> 0) % total;
+    for (let i = 0; i < CITY_EVENTS.length; i++) { if (h < CITY_EVENTS[i].weight) return CITY_EVENTS[i].id; h -= CITY_EVENTS[i].weight; }
+    return CITY_EVENTS[0].id;
+}
+// Outcome eines gewählten Stadt-Events anwenden. Gibt Fehlertext zurück, wenn Kosten nicht gedeckt sind.
+function applyCityOutcome(s: PlayerState, o: any): string | null {
+    if (o.cost) { for (const k in o.cost) if (((s.resources as any)[k] || 0) < o.cost[k]) return "Nicht genug Rohstoffe."; for (const k in o.cost) (s.resources as any)[k] -= o.cost[k]; }
+    const keys = ["food", "wood", "steel", "fuel", "gold"];
+    for (let i = 0; i < keys.length; i++) if (o[keys[i]]) (s.resources as any)[keys[i]] += o[keys[i]];
+    if (o.tokens) s.tokens = (s.tokens || 0) + o.tokens;
+    if (o.speedup) s.speedupMinutes = (s.speedupMinutes || 0) + o.speedup;
+    if (o.vip) s.vipPoints = (s.vipPoints || 0) + o.vip;
+    if (o.morale) s.morale = Math.max(0, Math.min(100, (s.morale || 50) + o.morale));
+    if (o.population) s.population = Math.max(0, (s.population || 0) + o.population);
+    if (o.troops) for (const tp in o.troops) s.troops[tp] = Math.max(0, (s.troops[tp] || 0) + o.troops[tp]);
+    return null;
+}
 const ELITE_NEST_LEVEL = 9;   // ab hier Endgame-Elite-Nester
 function isEliteNest(level: number): boolean { return level >= ELITE_NEST_LEVEL; }
 function eliteTokenMult(level: number): number { return isEliteNest(level) ? 1.5 : 1; }   // Elite: +50% Tokens

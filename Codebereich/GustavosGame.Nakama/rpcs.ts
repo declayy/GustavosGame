@@ -178,6 +178,12 @@ function stateView(s: PlayerState): any {
             };
         })(),
         npcs: NPCS.map(function (n) { return { id: n.id, name: n.name, building: n.building, role: n.role, greet: n.greet }; }),
+        cityEvent: (function () {
+            if (!s.cityEvent) return null;
+            const def = cityEventDef(s.cityEvent.id);
+            if (!def) return null;
+            return { id: def.id, title: def.title, prompt: def.prompt, spawnedUnix: s.cityEvent.spawnedUnix, choices: def.choices.map(function (c, i) { return { index: i, label: c.label }; }) };
+        })(),
         expedition: s.expedition ? { level: s.expedition.level, phase: s.expedition.phase, army: s.expedition.army, arriveUnix: s.expedition.arriveUnix, returnUnix: s.expedition.returnUnix, mode: s.expedition.mode || "combat", resType: s.expedition.resType || null, gatherAmount: s.expedition.gatherAmount || 0 } : null,
         lastBattle: s.lastBattle || null,
         reports: s.reports || [],
@@ -320,6 +326,23 @@ function doSetName(s: PlayerState, name: string): string | null {
     if (n.length > 16) return "Name zu lang (max. 16 Zeichen).";
     s.name = n;
     return null;
+}
+
+// ── S4: Stadt-Event-Option wählen → Outcome anwenden, Event auflösen ──
+function rpcCityEventChoose(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkruntime.Nakama, payload: string): string {
+    const userId = ctx.userId; if (!userId) throw Error("Auth nötig.");
+    const req = JSON.parse(payload || "{}");
+    const s = loadState(nk, userId, nowSec());
+    if (!s.cityEvent) return JSON.stringify({ error: "Kein aktives Ereignis." });
+    const def = cityEventDef(s.cityEvent.id);
+    if (!def) { s.cityEvent = null; s.lastCityEventUnix = s.lastTickUnix; saveState(nk, userId, s); return JSON.stringify(stateView(s)); }
+    const ci = parseInt(req.choice, 10);
+    if (isNaN(ci) || ci < 0 || ci >= def.choices.length) return JSON.stringify({ error: "Ungültige Wahl." });
+    const err = applyCityOutcome(s, def.choices[ci].outcome);
+    if (err) return JSON.stringify({ error: err });
+    s.cityEvent = null; s.lastCityEventUnix = s.lastTickUnix;
+    saveState(nk, userId, s);
+    return JSON.stringify(stateView(s));
 }
 
 // ── S3: aktuelle Story-Quest abholen (wenn erfüllt) → nächste freischalten ──
