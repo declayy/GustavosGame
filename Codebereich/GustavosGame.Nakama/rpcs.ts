@@ -238,8 +238,9 @@ function stateView(s: PlayerState): any {
             const h = HEROES[id]; const st = (s.heroes && s.heroes[id]) || { owned: false, buffUntil: 0, cooldownUntil: 0 };
             const lv = st.level || 1;
             const atMax = lv >= HERO_MAX_LEVEL;
-            return { id: id, name: h.name, classes: h.classes, cost: h.cost, desc: h.desc, abilityName: h.abilityName, abilityDesc: h.abilityDesc, owned: st.owned, buffUntil: st.buffUntil, cooldownUntil: st.cooldownUntil, level: lv, maxLevel: HERO_MAX_LEVEL, upgradeCost: atMax ? 0 : heroUpgradeCost(id, lv + 1), levelBonus: heroLevelMult(lv) };
+            return { id: id, name: h.name, classes: h.classes, cost: h.cost, desc: h.desc, abilityName: h.abilityName, abilityDesc: h.abilityDesc, owned: st.owned, buffUntil: st.buffUntil, cooldownUntil: st.cooldownUntil, level: lv, maxLevel: HERO_MAX_LEVEL, upgradeCost: atMax ? 0 : heroUpgradeCost(id, lv + 1), levelBonus: heroLevelMult(lv), gear: st.equip || {} };
         }),
+        heroGear: Object.keys(HERO_GEAR).map(function (gid) { const g = HERO_GEAR[gid]; return { id: gid, name: g.name, slot: g.slot, atk: g.atk, tough: g.tough, cost: g.cost }; }),
         bazaar: (function () {
             const today = Math.floor(s.lastTickUnix / 86400);
             const bb = (s.bazaarDay === today && s.bazaarBought) ? s.bazaarBought : {};
@@ -382,6 +383,23 @@ function rpcStoryClaim(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkr
     if (!q.check(s)) return JSON.stringify({ error: "Aufgabe noch nicht erfüllt." });
     grantQuestReward(s, q.reward);
     s.storyQuest = idx + 1;
+    saveState(nk, userId, s);
+    return JSON.stringify(stateView(s));
+}
+
+// ── S7: Helden-Ausrüstung craften/anlegen (kostet Tokens) ──
+function rpcHeroEquip(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkruntime.Nakama, payload: string): string {
+    const userId = ctx.userId; if (!userId) throw Error("Auth nötig.");
+    const req = JSON.parse(payload || "{}");
+    const s = loadState(nk, userId, nowSec());
+    const h = HEROES[req.hero]; if (!h) return JSON.stringify({ error: "Unbekannter Held." });
+    const st = s.heroes && s.heroes[req.hero];
+    if (!st || !st.owned) return JSON.stringify({ error: "Held noch nicht rekrutiert." });
+    const g = HERO_GEAR[req.gear]; if (!g) return JSON.stringify({ error: "Unbekannte Ausrüstung." });
+    if ((s.tokens || 0) < g.cost) return JSON.stringify({ error: "Nicht genug Tokens." });
+    s.tokens = (s.tokens || 0) - g.cost;
+    if (!st.equip) st.equip = {};
+    st.equip[g.slot] = req.gear;   // ersetzt evtl. vorhandenes Teil desselben Slots
     saveState(nk, userId, s);
     return JSON.stringify(stateView(s));
 }

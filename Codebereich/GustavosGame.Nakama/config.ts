@@ -553,6 +553,25 @@ function addHeroEffect(atk: any, tough: any, src: any, mult?: number): void {
     if (src.tough) for (const k in src.tough) tough[k] = (tough[k] || 0) + src.tough[k] * m;
 }
 
+// ── S7: Helden-Ausrüstung (dauerhafte Klassen-Boni, mit Tokens craftbar) ──
+// ADDITIV. 3 Slots je Held (weapon/armor/relic); Bonus wirkt auf die Klassen, die der Held ohnehin verstärkt.
+interface HeroGearDef { name: string; slot: string; atk: number; tough: number; cost: number; }
+const HERO_GEAR: { [id: string]: HeroGearDef } = {
+    scope: { name: "Zielfernrohr", slot: "weapon", atk: 0.04, tough: 0, cost: 100 },
+    barrel: { name: "Verstärkter Lauf", slot: "weapon", atk: 0.06, tough: 0, cost: 220 },
+    vest: { name: "Schutzweste", slot: "armor", atk: 0, tough: 0.04, cost: 100 },
+    plating: { name: "Schwere Panzerung", slot: "armor", atk: 0, tough: 0.06, cost: 220 },
+    relic_edge: { name: "Relikt: Klinge", slot: "relic", atk: 0.05, tough: 0.02, cost: 320 },
+    relic_ward: { name: "Relikt: Bollwerk", slot: "relic", atk: 0.02, tough: 0.05, cost: 320 },
+};
+// Die Klassen, die ein Held beeinflusst (Schnittmenge aus seinen atk/tough-Boni) – dorthin wirkt die Ausrüstung.
+function heroClassKeys(h: any): string[] {
+    const set: { [k: string]: boolean } = {};
+    if (h.atk) for (const k in h.atk) set[k] = true;
+    if (h.tough) for (const k in h.tough) set[k] = true;
+    const out: string[] = []; for (const k in set) out.push(k); return out;
+}
+
 function heroCombatBonus(s: PlayerState, now: number): any {
     const atk: any = { Infantry: 0, Shooter: 0, Vehicle: 0 };
     const tough: any = { Infantry: 0, Shooter: 0, Vehicle: 0 };
@@ -568,6 +587,13 @@ function heroCombatBonus(s: PlayerState, now: number): any {
         if (st.buffUntil && st.buffUntil > now && h.ability) {   // Fähigkeit bleibt fix (Burst)
             addHeroEffect(atk, tough, h.ability);
             vsZombie += h.ability.vsZombie || 0;
+        }
+        // S7: ausgerüstete Gegenstände → dauerhafte Boni auf die Klassen des Helden
+        const eq = st.equip || {};
+        const ks = heroClassKeys(h);
+        for (const slot in eq) {
+            const g = HERO_GEAR[eq[slot]]; if (!g) continue;
+            for (let ci = 0; ci < ks.length; ci++) { atk[ks[ci]] = (atk[ks[ci]] || 0) + g.atk; tough[ks[ci]] = (tough[ks[ci]] || 0) + g.tough; }
         }
     }
     return { atk: atk, tough: tough, vsZombie: vsZombie };
