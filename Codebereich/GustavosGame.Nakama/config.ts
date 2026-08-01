@@ -789,7 +789,18 @@ const RESEARCH: { [id: string]: ResearchDef } = {
     mil_loot: { name: "Plünderung", category: "Militär", maxLevel: 10, baseCost: { food: 450, steel: 300 }, baseSeconds: 220, unlockLab: 3, effect: "loot", perLevel: 0.05, desc: "+5% Beute aus Kämpfen (PvE & PvP) je Stufe" },
     def_wall: { name: "Festungsbau", category: "Verteidigung", maxLevel: 10, baseCost: { wood: 500, steel: 400 }, baseSeconds: 240, unlockLab: 5, effect: "wall_def", perLevel: 0.06, desc: "+6% Mauer-Verteidigung je Stufe" },
     econ_energy: { name: "Ausdauertraining", category: "Wirtschaft", maxLevel: 10, baseCost: { food: 400, wood: 300 }, baseSeconds: 200, unlockLab: 4, effect: "energy_regen", perLevel: 0.04, desc: "+4% Energie-Regeneration je Stufe" },
+    // ── S8: Doktrinen – EINE unwiderrufliche Wahl (Build-Identität). Nutzen bestehende Effekt-Keys. ──
+    doctrine_offense: { name: "Doktrin: Offensive", category: "Doktrin", maxLevel: 1, baseCost: { food: 6000, steel: 4000 }, baseSeconds: 3600, unlockLab: 5, effect: "atk", perLevel: 0.15, desc: "Endgültige Wahl: +15% Truppen-Angriff (schließt die anderen Doktrinen aus)" },
+    doctrine_defense: { name: "Doktrin: Verteidigung", category: "Doktrin", maxLevel: 1, baseCost: { wood: 6000, steel: 4000 }, baseSeconds: 3600, unlockLab: 5, effect: "def", perLevel: 0.15, desc: "Endgültige Wahl: +15% Truppen-Zähigkeit (schließt die anderen Doktrinen aus)" },
+    doctrine_logistics: { name: "Doktrin: Logistik", category: "Doktrin", maxLevel: 1, baseCost: { food: 5000, wood: 5000 }, baseSeconds: 3600, unlockLab: 5, effect: "prod_all", perLevel: 0.12, desc: "Endgültige Wahl: +12% gesamte Produktion (schließt die anderen Doktrinen aus)" },
 };
+// S8: Doktrin-Gruppe – ist eine gewählt, sind die anderen gesperrt (unwiderruflich).
+const DOCTRINES = ["doctrine_offense", "doctrine_defense", "doctrine_logistics"];
+function otherDoctrineChosen(s: PlayerState, id: string): boolean {
+    if (DOCTRINES.indexOf(id) < 0) return false;
+    for (let i = 0; i < DOCTRINES.length; i++) { const d = DOCTRINES[i]; if (d !== id && ((s.research && s.research[d]) || 0) > 0) return true; }
+    return false;
+}
 
 function researchCost(id: string, targetLevel: number): ResBundle {
     const b = RESEARCH[id].baseCost;

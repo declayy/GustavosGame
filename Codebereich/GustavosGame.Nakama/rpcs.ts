@@ -106,6 +106,7 @@ function stateView(s: PlayerState): any {
             level: cur, maxLevel: d.maxLevel, unlockLab: d.unlockLab, unlocked: lab2 >= d.unlockLab,
             nextCost: maxed ? emptyRes() : researchCost(id, cur + 1),
             nextSeconds: maxed ? 0 : researchSeconds(id, cur + 1),
+            doctrine: DOCTRINES.indexOf(id) >= 0, locked: otherDoctrineChosen(s, id),   // S8: Doktrin-Exklusivität
         };
     });
     let researchView: any = null;
@@ -854,6 +855,7 @@ function doResearch(s: PlayerState, id: string): string | null {
     if (s.researching) return "Labor forscht bereits.";
     const cur = (s.research && s.research[id]) || 0;
     if (cur >= def.maxLevel) return "Maximale Stufe erreicht.";
+    if (otherDoctrineChosen(s, id)) return "Du hast bereits eine andere Doktrin gewählt (unwiderruflich).";   // S8
     const target = cur + 1;
     const cost = researchCost(id, target);
     if (!covers(s.resources, cost)) return "Nicht genug Rohstoffe.";
