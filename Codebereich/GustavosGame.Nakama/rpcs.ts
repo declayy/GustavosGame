@@ -151,7 +151,8 @@ function stateView(s: PlayerState): any {
         buildQueueSlots: buildQueueSlots(vipLevel(s.vipPoints || 0)),
         buildQueueUsed: activeBuilds(s),
         zombies: zlist,
-        zombieMatchup: matchupMult(s.troops || {}, "Infantry"),   // S6: Offense-Faktor der aktuellen Armee gegen Zombie-Horden
+        zombieMatchup: matchupMultDist(s.troops || {}, DIST_ZOMBIE),           // D1: Konter-Faktor gegen Zombie-Horden
+        campaignMatchup: matchupMultDist(s.troops || {}, DIST_BASE_GARRISON),  // D1: Konter-Faktor gegen NPC-Basen/Kampagne
         counterTriangle: { Shooter: "Infantry", Infantry: "Vehicle", Vehicle: "Shooter", adv: MATCH_ADV - 1, dis: 1 - MATCH_DIS },
         campaign: (function () {
             const chIdx = (s.campaign && s.campaign.chapter) || 0;

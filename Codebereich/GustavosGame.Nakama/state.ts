@@ -185,14 +185,14 @@ function resolveBattle(s: PlayerState, armyIn: { [t: string]: number }, level: n
     const sm = statMult && statMult > 0 ? statMult : 1;   // S2: Fraktions-Multiplikator (1 = normales PvE, unverändert)
     let phases = isBase ? [npcBaseForce(level), npcBaseFortification(level)] : [zombieForce(level)];
     if (sm !== 1) phases = phases.map(function (p) { return { offense: p.offense * sm, health: p.health * sm }; });
-    const phaseClasses = isBase ? ["mixed", "mixed"] : ["Infantry"];   // S6: Zombie-Horde = Tank-Profil; Basen neutral
+    const phaseDists = isBase ? [DIST_BASE_GARRISON, DIST_NEUTRAL] : [DIST_ZOMBIE];   // D1: Konter je Phase (Garnison gemischt, Befestigung neutral, Horde = Tank)
     const army: { [t: string]: number } = {}; for (const tp in armyIn) army[tp] = armyIn[tp];   // Arbeitskopie (Überlebende ziehen weiter)
     const wounded: { [t: string]: number } = {};
     let dead = 0, woundedTotal = 0, win = true;
     for (let p = 0; p < phases.length; p++) {
         const f = armyForce(s, army, now);   // Kraft der ÜBERLEBENDEN je Phase neu berechnen
         const enemy = phases[p];
-        const effOff = f.offense * matchupMult(army, phaseClasses[p]);   // S6: Konter-Dreieck (nur vs Zombie-Horde wirksam)
+        const effOff = f.offense * matchupMultDist(army, phaseDists[p]);   // D1: Konter-Dreieck (alle PvE-Kampfarten)
         const phWin = effOff * f.health >= enemy.offense * enemy.health;
         let dmg = phWin ? enemy.offense * (enemy.health / Math.max(1, effOff)) : f.health;
         let frac = Math.min(1, dmg / Math.max(1, f.health));
@@ -250,6 +250,10 @@ function resolvePvp(att: PlayerState, def: PlayerState, now: number): any {
 
     const attF = armyForce(att, attArmy, now);
     const defTroop = armyForce(def, defArmy, now);
+    // D1: Konter-Dreieck im PvP – Offense jeder Seite gegen die Truppen-Komposition der Gegenseite skaliert.
+    const attMatch = matchupMultDist(attArmy, armyClassDist(defArmy));
+    const defMatch = matchupMultDist(defArmy, armyClassDist(attArmy));
+    const attF2 = { offense: attF.offense * attMatch, health: attF.health };
     const wallLv = def.wallLevel || 1;
     const wall = wallDefenseForce(wallLv);
     const wallBonus = 1 + researchBonus(def, "wall_def");   // Festungsbau-Forschung stärkt die Mauer
@@ -261,10 +265,10 @@ function resolvePvp(att: PlayerState, def: PlayerState, now: number): any {
     // Festungsbau-Forschung (wallBonus) verstärkt auch diese Prozentschicht.
     const fortify = 1 + wallFortifyPct(wallLv) * wallBonus;
     const defF = {
-        offense: defTroop.offense + reinfOff + wall.offense * wallBonus,
+        offense: defTroop.offense * defMatch + reinfOff + wall.offense * wallBonus,
         health: (defTroop.health + reinfHealth) * fortify + wall.health * wallBonus,
     };
-    const attWin = attF.offense * attF.health >= defF.offense * defF.health;
+    const attWin = attF2.offense * attF2.health >= defF.offense * defF.health;
 
     function fracFor(myF: { offense: number; health: number }, enemyF: { offense: number; health: number }, iWon: boolean): number {
         let dmg = iWon ? enemyF.offense * (enemyF.health / Math.max(1, myF.offense)) : myF.health;
@@ -272,8 +276,8 @@ function resolvePvp(att: PlayerState, def: PlayerState, now: number): any {
         if (!iWon) frac = Math.max(frac, 0.9);
         return frac;
     }
-    const attLoss = applyBattleLossesInPlace(att, attArmy, fracFor(attF, defF, attWin));
-    const defFrac = fracFor(defF, attF, !attWin);
+    const attLoss = applyBattleLossesInPlace(att, attArmy, fracFor(attF2, defF, attWin));
+    const defFrac = fracFor(defF, attF2, !attWin);
     const defLoss = applyBattleLossesInPlace(def, defArmy, defFrac);
     // Verstärkungen tragen dieselbe Verlustquote (reine Verluste, kein Lazarett; Survivor bleiben stationiert/rückrufbar).
     for (const fid in reinf) {
@@ -294,7 +298,7 @@ function resolvePvp(att: PlayerState, def: PlayerState, now: number): any {
     }
     return {
         attWin: attWin, loot: loot, wallLevel: wallLv, trapKills: trapKills,
-        attMight: battleMight(attF.offense, attF.health), defMight: battleMight(defF.offense, defF.health),
+        attMight: battleMight(attF2.offense, attF2.health), defMight: battleMight(defF.offense, defF.health),
         attDead: attLoss.dead, attWounded: attLoss.wounded, defDead: defLoss.dead, defWounded: defLoss.wounded,
     };
 }
@@ -313,7 +317,11 @@ function resolveIncomingRaid(s: PlayerState, raid: any, now: number): void {
     const wallLv = s.wallLevel || 1; const wall = wallDefenseForce(wallLv);
     const wallBonus = 1 + researchBonus(s, "wall_def");
     const fortify = 1 + wallFortifyPct(wallLv) * wallBonus;
-    const defOff = dt.offense + wall.offense * wallBonus;
+    // D1: Konter-Dreieck – Spielertruppen gegen Garnisons-Profil und Angreifer gegen Spieler-Komposition.
+    const defMatch = matchupMultDist(defArmy, DIST_BASE_GARRISON);
+    const attMatch = distMatchup(DIST_BASE_GARRISON, armyClassDist(defArmy));
+    attOff *= attMatch;
+    const defOff = dt.offense * defMatch + wall.offense * wallBonus;
     const defHealth = dt.health * fortify + wall.health * wallBonus;
     const defWin = defOff * defHealth >= attOff * attHealth;
     const frac = defWin ? Math.min(1, (attOff * (attHealth / Math.max(1, defOff))) / Math.max(1, defHealth)) : 0.9;

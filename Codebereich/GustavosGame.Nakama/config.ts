@@ -219,19 +219,44 @@ function zombieMight(level: number): number { const z = zombieForce(level); retu
 // NPC-Basen/Kampagne = "mixed" → neutral (Balance dort unverändert).
 const COUNTER: { [cls: string]: string } = { Shooter: "Infantry", Infantry: "Vehicle", Vehicle: "Shooter" };
 const MATCH_ADV = 1.15, MATCH_DIS = 0.87;
-function matchupMult(army: { [t: string]: number }, enemyClass: string): number {
-    if (!enemyClass || enemyClass === "mixed") return 1;
-    let totalOff = 0; const byCls: { [c: string]: number } = {};
-    for (const tp in army) { const d = troopDef(tp); if (!d) continue; const o = d.atk * army[tp]; byCls[d.cls] = (byCls[d.cls] || 0) + o; totalOff += o; }
-    if (totalOff <= 0) return 1;
+// D1: Gegner-Klassenverteilungen (Offense-Anteile) – gelten für JEDE Kampfart, damit das Dreieck überall greift.
+const DIST_ZOMBIE: { [c: string]: number } = { Infantry: 1 };                                          // Horde = Tank-Profil
+const DIST_BASE_GARRISON: { [c: string]: number } = { Infantry: 0.4, Shooter: 0.35, Vehicle: 0.25 };   // gemischte Garnison
+const DIST_NEUTRAL: { [c: string]: number } = {};                                                      // Strukturen/Befestigung → neutral (mult 1)
+// Klassen-Verteilung (nach Offense) aus echten Truppenzahlen – für PvP-/Verteidiger-Kompositionen.
+function armyClassDist(army: { [t: string]: number }): { [c: string]: number } {
+    const d: { [c: string]: number } = {};
+    for (const tp in army) { const def = troopDef(tp); if (!def) continue; d[def.cls] = (d[def.cls] || 0) + def.atk * army[tp]; }
+    return d;
+}
+// Kern: Konter-Multiplikator aus ZWEI Klassenverteilungen (meine gegen gegnerische).
+function distMatchup(myDist: { [c: string]: number }, enemyDist: { [c: string]: number }): number {
+    let mw = 0; for (const c in myDist) mw += myDist[c] || 0;
+    let ew = 0; for (const e in enemyDist) ew += enemyDist[e] || 0;
+    if (mw <= 0 || ew <= 0) return 1;
     let mult = 0;
-    for (const cls in byCls) {
-        let m = 1;
-        if (COUNTER[cls] === enemyClass) m = MATCH_ADV;          // ich kontere den Gegner
-        else if (COUNTER[enemyClass] === cls) m = MATCH_DIS;     // der Gegner kontert mich
-        mult += (byCls[cls] / totalOff) * m;
+    for (const c in myDist) {
+        let f = 0;
+        for (const e in enemyDist) {
+            const w = (enemyDist[e] || 0) / ew;
+            let m = 1;
+            if (COUNTER[c] === e) m = MATCH_ADV;          // meine Klasse c kontert Gegnerklasse e
+            else if (COUNTER[e] === c) m = MATCH_DIS;     // Gegnerklasse e kontert meine Klasse c
+            f += w * m;
+        }
+        mult += ((myDist[c] || 0) / mw) * f;
     }
     return mult;
+}
+// Armee (Truppenzahlen) gegen Gegner-Verteilung – Offense-gewichtet.
+function matchupMultDist(army: { [t: string]: number }, enemyDist: { [c: string]: number }): number {
+    return distMatchup(armyClassDist(army), enemyDist);
+}
+// Rückwärtskompatibler Einzelklassen-Helfer.
+function matchupMult(army: { [t: string]: number }, enemyClass: string): number {
+    if (!enemyClass || enemyClass === "mixed") return 1;
+    const d: { [c: string]: number } = {}; d[enemyClass] = 1;
+    return matchupMultDist(army, d);
 }
 
 // ── NPC-Überlebenden-Basen (Raid-Ziele auf der Weltkarte) ──
