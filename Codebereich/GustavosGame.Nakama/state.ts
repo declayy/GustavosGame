@@ -64,6 +64,7 @@ interface PlayerState {
     explored: { [spotId: string]: number };   // S5: letzter Durchsuch-Zeitpunkt je Erkundungsort
     incomingRaid: { faction: string; level: number; arriveUnix: number } | null;   // S9: anrollender Fraktions-Raid
     lastRaidUnix: number;            // S9: letzter aufgelöster Raid (Kadenz)
+    heroShards: number;              // D2: Helden-Splitter (Skill-Währung, aus Kampagne + Elite-Nestern)
 }
 
 interface EventProgress {
@@ -127,6 +128,7 @@ function newPlayer(nowUnix: number): PlayerState {
         explored: {},
         incomingRaid: null,
         lastRaidUnix: 0,
+        heroShards: 0,
     };
 }
 
@@ -375,6 +377,7 @@ function applyExpeditionReturn(s: PlayerState, e: Expedition): void {
         r.vipGained = vipPointsForKill(e.level);
         r.speedupGained = speedGain;
         r.tokenGained = tokenGain;
+        if (r.target !== "base") { const sh = shardsForKill(e.level); if (sh > 0) { s.heroShards = (s.heroShards || 0) + sh; r.shardsGained = sh; } }   // D2: Elite-Splitter
         if (r.target !== "base") {                   // NPC-Raids zählen nicht als Zombie-Kill
             s.zombieKills = (s.zombieKills || 0) + 1;   // für Quests
             if (s.daily) s.daily.kills++;               // Tagesmission
@@ -453,6 +456,8 @@ function accrue(s: PlayerState, nowUnix: number): void {
     if (!s.explored) s.explored = {};                   // S5: Erkundung
     if (s.incomingRaid === undefined) s.incomingRaid = null;   // S9: Raids
     if (s.lastRaidUnix === undefined) s.lastRaidUnix = 0;
+    if (s.heroShards === undefined) s.heroShards = 0;   // D2: Splitter
+    for (const hid in s.heroes) if (s.heroes[hid] && s.heroes[hid].skillTier === undefined) s.heroes[hid].skillTier = 0;
     // laufenden Mauer-Ausbau abschließen
     if (s.wallFinishUnix > 0 && s.wallFinishUnix <= nowUnix) { s.wallLevel += 1; s.wallFinishUnix = 0; addEvent(s, "build", s.wallLevel, 0, nowUnix); }
     const _elapsed = nowUnix - s.lastTickUnix;   // Energie-Regeneration (vor lastTickUnix-Update)

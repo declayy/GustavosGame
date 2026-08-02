@@ -48,6 +48,7 @@ function InitModule(
     initializer.registerRpc("city_event_choose", rpcCityEventChoose);
     initializer.registerRpc("explore_claim", rpcExploreClaim);
     initializer.registerRpc("hero_equip", rpcHeroEquip);
+    initializer.registerRpc("hero_skill", rpcHeroSkill);
     initializer.registerRpc("reinforce", rpcReinforce);
     initializer.registerRpc("recall_reinforcement", rpcRecallReinforcement);
     initializer.registerRpc("build_traps", rpcBuildTraps);

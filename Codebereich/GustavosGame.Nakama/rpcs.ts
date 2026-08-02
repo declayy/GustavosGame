@@ -241,8 +241,9 @@ function stateView(s: PlayerState): any {
             const h = HEROES[id]; const st = (s.heroes && s.heroes[id]) || { owned: false, buffUntil: 0, cooldownUntil: 0 };
             const lv = st.level || 1;
             const atMax = lv >= HERO_MAX_LEVEL;
-            return { id: id, name: h.name, classes: h.classes, cost: h.cost, desc: h.desc, abilityName: h.abilityName, abilityDesc: h.abilityDesc, owned: st.owned, buffUntil: st.buffUntil, cooldownUntil: st.cooldownUntil, level: lv, maxLevel: HERO_MAX_LEVEL, upgradeCost: atMax ? 0 : heroUpgradeCost(id, lv + 1), levelBonus: heroLevelMult(lv), gear: st.equip || {} };
+            return { id: id, name: h.name, classes: h.classes, cost: h.cost, desc: h.desc, abilityName: h.abilityName, abilityDesc: h.abilityDesc, owned: st.owned, buffUntil: st.buffUntil, cooldownUntil: st.cooldownUntil, level: lv, maxLevel: HERO_MAX_LEVEL, upgradeCost: atMax ? 0 : heroUpgradeCost(id, lv + 1), levelBonus: heroLevelMult(lv), gear: st.equip || {}, skillTier: st.skillTier || 0, skills: heroSkillDefs(id).map(function (sk) { return { id: sk.id, tier: sk.tier, name: sk.name, reqLevel: sk.reqLevel, cost: sk.cost, unlocked: (st.skillTier || 0) >= sk.tier }; }) };
         }),
+        heroShards: s.heroShards || 0,
         heroGear: Object.keys(HERO_GEAR).map(function (gid) { const g = HERO_GEAR[gid]; return { id: gid, name: g.name, slot: g.slot, atk: g.atk, tough: g.tough, cost: g.cost }; }),
         bazaar: (function () {
             const today = Math.floor(s.lastTickUnix / 86400);
@@ -386,6 +387,26 @@ function rpcStoryClaim(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkr
     if (!q.check(s)) return JSON.stringify({ error: "Aufgabe noch nicht erfüllt." });
     grantQuestReward(s, q.reward);
     s.storyQuest = idx + 1;
+    saveState(nk, userId, s);
+    return JSON.stringify(stateView(s));
+}
+
+// ── D2: nächsten Helden-Skill freischalten (kostet Splitter, braucht Helden-Level) ──
+function rpcHeroSkill(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkruntime.Nakama, payload: string): string {
+    const userId = ctx.userId; if (!userId) throw Error("Auth nötig.");
+    const req = JSON.parse(payload || "{}");
+    const s = loadState(nk, userId, nowSec());
+    const h = HEROES[req.hero]; if (!h) return JSON.stringify({ error: "Unbekannter Held." });
+    const st = s.heroes && s.heroes[req.hero];
+    if (!st || !st.owned) return JSON.stringify({ error: "Held noch nicht rekrutiert." });
+    const cur = st.skillTier || 0;
+    const defs = heroSkillDefs(req.hero);
+    if (cur >= defs.length) return JSON.stringify({ error: "Alle Fähigkeiten bereits freigeschaltet." });
+    const next = defs[cur];
+    if ((st.level || 1) < next.reqLevel) return JSON.stringify({ error: "Held muss Stufe " + next.reqLevel + " erreichen." });
+    if ((s.heroShards || 0) < next.cost) return JSON.stringify({ error: "Nicht genug Helden-Splitter." });
+    s.heroShards = (s.heroShards || 0) - next.cost;
+    st.skillTier = cur + 1;
     saveState(nk, userId, s);
     return JSON.stringify(stateView(s));
 }

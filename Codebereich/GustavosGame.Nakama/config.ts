@@ -89,6 +89,7 @@ function grantQuestReward(s: PlayerState, r: any): void {
     if (r.steel) s.resources.steel += r.steel;
     if (r.fuel) s.resources.fuel += r.fuel;
     if (r.gold) s.resources.gold += r.gold;
+    if (r.shards) s.heroShards = (s.heroShards || 0) + r.shards;   // D2: Helden-Splitter
     if (r.items) for (const id in r.items) grantItem(s, id, r.items[id]);
 }
 
@@ -295,12 +296,12 @@ const FACTIONS: { [id: string]: FactionDef } = {
 };
 interface CampaignChapter { id: string; faction: string; bossLevel: number; unlockHq: number; reward: any; story: string; }
 const CAMPAIGN: CampaignChapter[] = [
-    { id: "c1", faction: "marauders", bossLevel: 2, unlockHq: 2, reward: { tokens: 15, food: 2000, items: { crate_food: 1 } }, story: "Marodeure plündern die Vororte. Vertreib ihren Anführer." },
-    { id: "c2", faction: "marauders", bossLevel: 4, unlockHq: 3, reward: { tokens: 20, speedup: 15, wood: 3000 }, story: "Ihr Lager wächst. Zerschlag den Marodeur-Konvoi." },
-    { id: "c3", faction: "cult", bossLevel: 6, unlockHq: 4, reward: { tokens: 30, steel: 3000, items: { crate_steel: 1 } }, story: "Der Aschekult sammelt sich an den Ruinen. Brich ihren Schrein." },
-    { id: "c4", faction: "cult", bossLevel: 8, unlockHq: 6, reward: { tokens: 40, speedup: 30, vip: 200 }, story: "Ihr Hohepriester hetzt Zombies auf dich. Beende es." },
-    { id: "c5", faction: "junta", bossLevel: 10, unlockHq: 8, reward: { tokens: 60, items: { sp_general: 1 }, vip: 300 }, story: "Die Stahl-Junta beansprucht die Region. Durchbrich ihre Festung." },
-    { id: "c6", faction: "junta", bossLevel: 12, unlockHq: 10, reward: { tokens: 100, speedup: 60, vip: 500 }, story: "Der General selbst. Besiege ihn – und die Region ist frei." },
+    { id: "c1", faction: "marauders", bossLevel: 2, unlockHq: 2, reward: { tokens: 15, food: 2000, shards: 10, items: { crate_food: 1 } }, story: "Marodeure plündern die Vororte. Vertreib ihren Anführer." },
+    { id: "c2", faction: "marauders", bossLevel: 4, unlockHq: 3, reward: { tokens: 20, speedup: 15, wood: 3000, shards: 15 }, story: "Ihr Lager wächst. Zerschlag den Marodeur-Konvoi." },
+    { id: "c3", faction: "cult", bossLevel: 6, unlockHq: 4, reward: { tokens: 30, steel: 3000, shards: 20, items: { crate_steel: 1 } }, story: "Der Aschekult sammelt sich an den Ruinen. Brich ihren Schrein." },
+    { id: "c4", faction: "cult", bossLevel: 8, unlockHq: 6, reward: { tokens: 40, speedup: 30, vip: 200, shards: 30 }, story: "Ihr Hohepriester hetzt Zombies auf dich. Beende es." },
+    { id: "c5", faction: "junta", bossLevel: 10, unlockHq: 8, reward: { tokens: 60, items: { sp_general: 1 }, vip: 300, shards: 45 }, story: "Die Stahl-Junta beansprucht die Region. Durchbrich ihre Festung." },
+    { id: "c6", faction: "junta", bossLevel: 12, unlockHq: 10, reward: { tokens: 100, speedup: 60, vip: 500, shards: 70 }, story: "Der General selbst. Besiege ihn – und die Region ist frei." },
 ];
 function campaignChapterDef(idx: number): CampaignChapter | null { return idx >= 0 && idx < CAMPAIGN.length ? CAMPAIGN[idx] : null; }
 function campaignBossMight(ch: CampaignChapter): number { return Math.round(npcBaseMight(ch.bossLevel) * FACTIONS[ch.faction].statMult); }
@@ -510,6 +511,7 @@ function allianceTechBonus(level: number): number { return level * 0.015; }   //
 // Zombie-Kill-Belohnungen (abhängig vom Nest-Level).
 function vipPointsForKill(level: number): number { return level * 6; }                          // VIP-Fortschritt aus Kills etwas gestreckt
 function speedupMinutesForKill(level: number): number { return Math.max(1, Math.round(level * 0.5)); }   // Speedups aus Kills stark reduziert (kein Timer-Aushebeln)
+function shardsForKill(level: number): number { return isEliteNest(level) ? Math.round(2 + (level - ELITE_NEST_LEVEL)) : 0; }   // D2: Splitter nur aus Elite-Nestern
 
 // ── Weltboss (geteiltes Community-Ziel; Schadens-Rennen, skaliert mit Boss-Level) ──
 const WORLD_BOSS_ENERGY = 15;
@@ -606,6 +608,25 @@ function heroClassKeys(h: any): string[] {
     const out: string[] = []; for (const k in set) out.push(k); return out;
 }
 
+// ── D2: Helden-Skill-Bäume (mit Helden-Splittern freischaltbar) ──
+// Je Held 3 Fähigkeiten in fester Reihenfolge; verstärken seine eigenen Klassen-Boni (datengetrieben abgeleitet).
+const HERO_SKILL_TIERS = [
+    { n: "I", reqLevel: 2, cost: 20, f: 0.5 },
+    { n: "II", reqLevel: 5, cost: 55, f: 0.8 },
+    { n: "III", reqLevel: 8, cost: 130, f: 1.25 },
+];
+function heroSkillDefs(id: string): any[] {
+    const h = HEROES[id]; if (!h) return [];
+    return HERO_SKILL_TIERS.map(function (t, i) {
+        const eff: any = { atk: {}, tough: {}, vsZombie: 0, march: 0 };
+        if (h.atk) for (const k in h.atk) eff.atk[k] = h.atk[k] * t.f;
+        if (h.tough) for (const k in h.tough) eff.tough[k] = h.tough[k] * t.f;
+        if (h.vsZombie) eff.vsZombie = h.vsZombie * t.f;
+        if (h.march) eff.march = h.march * t.f;
+        return { id: id + "_s" + (i + 1), tier: i + 1, name: h.name + " – Fähigkeit " + t.n, reqLevel: t.reqLevel, cost: t.cost, effect: eff };
+    });
+}
+
 function heroCombatBonus(s: PlayerState, now: number): any {
     const atk: any = { Infantry: 0, Shooter: 0, Vehicle: 0 };
     const tough: any = { Infantry: 0, Shooter: 0, Vehicle: 0 };
@@ -629,6 +650,17 @@ function heroCombatBonus(s: PlayerState, now: number): any {
             const g = HERO_GEAR[eq[slot]]; if (!g) continue;
             for (let ci = 0; ci < ks.length; ci++) { atk[ks[ci]] = (atk[ks[ci]] || 0) + g.atk; tough[ks[ci]] = (tough[ks[ci]] || 0) + g.tough; }
         }
+        // D2: freigeschaltete Skills (verstärken die Klassen-Boni des Helden)
+        const stTier = st.skillTier || 0;
+        if (stTier > 0) {
+            const sk = heroSkillDefs(id);
+            for (let si = 0; si < stTier && si < sk.length; si++) {
+                const e = sk[si].effect;
+                for (const k in e.atk) atk[k] = (atk[k] || 0) + e.atk[k];
+                for (const k in e.tough) tough[k] = (tough[k] || 0) + e.tough[k];
+                vsZombie += e.vsZombie || 0;
+            }
+        }
     }
     return { atk: atk, tough: tough, vsZombie: vsZombie };
 }
@@ -642,6 +674,8 @@ function heroMarchBonus(s: PlayerState, now: number): number {
         const h = HEROES[id];
         m += (h.march || 0) * heroLevelMult(st.level || 1);
         if (st.buffUntil && st.buffUntil > now && h.ability) m += h.ability.march || 0;
+        const stTier = st.skillTier || 0;   // D2: Skill-Marschboni
+        if (stTier > 0) { const sk = heroSkillDefs(id); for (let si = 0; si < stTier && si < sk.length; si++) m += sk[si].effect.march || 0; }
     }
     return Math.min(0.6, m);
 }
