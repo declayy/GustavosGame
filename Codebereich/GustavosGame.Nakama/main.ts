@@ -49,6 +49,8 @@ function InitModule(
     initializer.registerRpc("explore_claim", rpcExploreClaim);
     initializer.registerRpc("hero_equip", rpcHeroEquip);
     initializer.registerRpc("hero_skill", rpcHeroSkill);
+    initializer.registerRpc("dialogue_get", rpcDialogueGet);
+    initializer.registerRpc("dialogue_choose", rpcDialogueChoose);
     initializer.registerRpc("reinforce", rpcReinforce);
     initializer.registerRpc("recall_reinforcement", rpcRecallReinforcement);
     initializer.registerRpc("build_traps", rpcBuildTraps);

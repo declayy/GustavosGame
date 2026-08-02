@@ -349,6 +349,108 @@ const NPCS: NpcDef[] = [
     { id: "grim", name: "Torwache Grim", building: "Wall", role: "Verteidigung", greet: "Keiner kommt rein, den ich nicht durchlasse. Mauer, Fallen – oder raus aufs Feld?" },
 ];
 
+// ── D3: NPC-Dialogbäume (mehrstufige Gespräche) ──
+// ADDITIV & datengetrieben. Jeder NPC hat Knoten; Optionen führen zu Folgeknoten oder lösen eine AKTION aus
+// (öffnet UI im Client / gibt einmalige Belohnung). Bedingungen blenden Optionen server-autoritativ aus.
+// Aktionen: open:<panel> (Client öffnet UI) | reward:<einmal-id> (Server vergibt 1×) | end (Gespräch zu).
+interface DialogueOption { label: string; next?: string; action?: string; cond?: (s: PlayerState) => boolean; }
+interface DialogueNode { id: string; text: string; options: DialogueOption[]; }
+const DIALOGUES: { [npc: string]: DialogueNode[] } = {
+    reyes: [
+        { id: "start", text: "Kommandant. Die Basis erwartet deine Befehle.", options: [
+            { label: "Lagebericht?", next: "report" },
+            { label: "Zentrale ausbauen", action: "open:building" },
+            { label: "Zur Kampagne", action: "open:campaign", cond: function (s) { return hqLevel(s) >= 2; } },
+            { label: "Bis später.", action: "end" },
+        ] },
+        { id: "report", text: "Die Mauern halten. Aber die Fraktionen da draußen werden dreister – die Kampagne wartet.", options: [
+            { label: "Was empfiehlst du?", next: "advice" },
+            { label: "Verstanden.", action: "end" },
+        ] },
+        { id: "advice", text: "Erst die Wirtschaft, dann die Armee, dann schlag zu. Und vergiss die Forschung nicht.", options: [
+            { label: "Danke.", action: "end" },
+        ] },
+    ],
+    stein: [
+        { id: "start", text: "Aufrecht stehen! Was brauchst du?", options: [
+            { label: "Truppen ausbilden", action: "open:train" },
+            { label: "Wie kämpfe ich richtig?", next: "tactics" },
+            { label: "Weitermachen!", action: "end" },
+        ] },
+        { id: "tactics", text: "Merk dir das Dreieck: Schützen zerlegen Horden. Miliz stoppt Fahrzeuge. Fahrzeuge überrollen Schützen.", options: [
+            { label: "Und gegen Basen?", next: "bases" },
+            { label: "Verstanden.", action: "end" },
+        ] },
+        { id: "bases", text: "Basen haben gemischte Garnisonen und Mauern dahinter. Nimm Tanks für die Front und genug Feuerkraft – und rechne mit zwei Wellen.", options: [
+            { label: "Danke, Drillmeister.", action: "end" },
+        ] },
+    ],
+    halden: [
+        { id: "start", text: "Bring mir die Verwundeten, ich bring sie zurück.", options: [
+            { label: "Verwundete heilen", action: "open:heal" },
+            { label: "Wie steht es um die Leute?", next: "colony" },
+            { label: "Bis später.", action: "end" },
+        ] },
+        { id: "colony", text: "Die Moral hängt am Essen. Volle Vorräte, volle Herzen – dann arbeiten alle schneller.", options: [
+            { label: "Ich kümmere mich.", action: "end" },
+        ] },
+    ],
+    grim: [
+        { id: "start", text: "Keiner kommt rein, den ich nicht durchlasse.", options: [
+            { label: "Mauer verstärken", action: "open:wall" },
+            { label: "Fallen stellen", action: "open:traps" },
+            { label: "Droht ein Angriff?", next: "threat" },
+            { label: "Weiter so.", action: "end" },
+        ] },
+        { id: "threat", text: "Sobald du dich mit den Fraktionen anlegst, kommen sie. Du kriegst eine Vorwarnung – nutz sie: Fallen, Truppen, Heldenfähigkeit.", options: [
+            { label: "Verstanden.", action: "end" },
+        ] },
+    ],
+    okonkwo: [
+        { id: "start", text: "Neugier hält uns am Leben. Was erforschen wir?", options: [
+            { label: "Forschung öffnen", action: "open:research" },
+            { label: "Was ist eine Doktrin?", next: "doctrine" },
+            { label: "Bis später.", action: "end" },
+        ] },
+        { id: "doctrine", text: "Eine unwiderrufliche Spezialisierung: Offensive, Verteidigung oder Logistik. Wähl weise – es gibt kein Zurück.", options: [
+            { label: "Verstanden.", action: "end" },
+        ] },
+    ],
+    toma: [
+        { id: "start", text: "Die Leute haben ein Dach – dafür danken sie mit Arbeit.", options: [
+            { label: "Wie geht es allen?", next: "mood" },
+            { label: "Bis später.", action: "end" },
+        ] },
+        { id: "mood", text: "Bau Wohnhäuser, halt die Vorräte voll – dann wächst die Gemeinschaft und alles läuft schneller.", options: [
+            { label: "Eine Kleinigkeit für die Kinder.", next: "gift", cond: function (s) { return !(s.dialogueFlags && s.dialogueFlags["toma_gift"]); } },
+            { label: "Gut zu wissen.", action: "end" },
+        ] },
+        { id: "gift", text: "Das… bedeutet ihnen viel, Kommandant. Die Leute werden davon erzählen.", options: [
+            { label: "[Geschenk übergeben]", action: "reward:toma_gift" },
+        ] },
+    ],
+};
+// Einmalige Dialog-Belohnungen (per Flag gesperrt).
+const DIALOGUE_REWARDS: { [id: string]: any } = {
+    toma_gift: { morale: 8, tokens: 3 },
+};
+function dialogueNode(npc: string, nodeId: string): DialogueNode | null {
+    const nodes = DIALOGUES[npc]; if (!nodes) return null;
+    for (let i = 0; i < nodes.length; i++) if (nodes[i].id === nodeId) return nodes[i];
+    return null;
+}
+// Sichtbare Optionen eines Knotens (Bedingungen server-seitig geprüft).
+function dialogueView(s: PlayerState, npc: string, nodeId: string): any {
+    const node = dialogueNode(npc, nodeId); if (!node) return null;
+    const opts: any[] = [];
+    for (let i = 0; i < node.options.length; i++) {
+        const o = node.options[i];
+        if (o.cond && !o.cond(s)) continue;
+        opts.push({ index: i, label: o.label, action: o.action || null });
+    }
+    return { npc: npc, node: node.id, text: node.text, options: opts };
+}
+
 // ── S4: Stadt-Events (belebte Welt) ──
 // ADDITIV. Ein Ereignis spawnt periodisch; der Spieler wählt eine Option → Outcome (Loot/Moral/Truppen/Handel).
 const CITY_EVENT_INTERVAL = 1800;   // frühestens alle 30 min ein neues Ereignis

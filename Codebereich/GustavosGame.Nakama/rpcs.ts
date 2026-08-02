@@ -182,7 +182,7 @@ function stateView(s: PlayerState): any {
                 current: q ? { id: q.id, npc: q.npc, title: q.title, desc: q.desc, reward: q.reward, text: q.text, done: q.check(s) } : null,
             };
         })(),
-        npcs: NPCS.map(function (n) { return { id: n.id, name: n.name, building: n.building, role: n.role, greet: n.greet }; }),
+        npcs: NPCS.map(function (n) { return { id: n.id, name: n.name, building: n.building, role: n.role, greet: n.greet, hasDialogue: !!DIALOGUES[n.id] }; }),
         cityEvent: (function () {
             if (!s.cityEvent) return null;
             const def = cityEventDef(s.cityEvent.id);
@@ -389,6 +389,49 @@ function rpcStoryClaim(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkr
     s.storyQuest = idx + 1;
     saveState(nk, userId, s);
     return JSON.stringify(stateView(s));
+}
+
+// ── D3: Dialog starten (Startknoten des NPCs, Bedingungen server-seitig gefiltert) ──
+function rpcDialogueGet(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkruntime.Nakama, payload: string): string {
+    const userId = ctx.userId; if (!userId) throw Error("Auth nötig.");
+    const req = JSON.parse(payload || "{}");
+    const s = loadState(nk, userId, nowSec());
+    saveState(nk, userId, s);   // accrue-Fortschritt sichern
+    const v = dialogueView(s, req.npc, "start");
+    if (!v) return JSON.stringify({ error: "Dieser NPC hat nichts zu besprechen." });
+    return JSON.stringify(v);
+}
+
+// ── D3: Dialog-Option wählen → Folgeknoten ODER Aktion (open:*/reward:*/end) ──
+function rpcDialogueChoose(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkruntime.Nakama, payload: string): string {
+    const userId = ctx.userId; if (!userId) throw Error("Auth nötig.");
+    const req = JSON.parse(payload || "{}");
+    const s = loadState(nk, userId, nowSec());
+    const node = dialogueNode(req.npc, req.node);
+    if (!node) return JSON.stringify({ error: "Unbekannter Dialogknoten." });
+    const oi = parseInt(req.option, 10);
+    if (isNaN(oi) || oi < 0 || oi >= node.options.length) return JSON.stringify({ error: "Ungültige Option." });
+    const opt = node.options[oi];
+    if (opt.cond && !opt.cond(s)) return JSON.stringify({ error: "Option nicht verfügbar." });
+    if (opt.action) {
+        if (opt.action.indexOf("reward:") === 0) {
+            const rid = opt.action.substring(7);
+            const rdef = DIALOGUE_REWARDS[rid];
+            if (!rdef) return JSON.stringify({ error: "Unbekannte Belohnung." });
+            if (s.dialogueFlags[rid]) return JSON.stringify({ error: "Bereits erhalten." });
+            s.dialogueFlags[rid] = true;
+            if (rdef.morale) s.morale = Math.max(0, Math.min(100, (s.morale || 50) + rdef.morale));
+            grantQuestReward(s, rdef);
+            saveState(nk, userId, s);
+            return JSON.stringify({ action: "end", rewarded: rid, state: stateView(s) });
+        }
+        saveState(nk, userId, s);
+        return JSON.stringify({ action: opt.action });   // open:<panel> | end → Client handhabt
+    }
+    saveState(nk, userId, s);
+    const v = dialogueView(s, req.npc, opt.next || "start");
+    if (!v) return JSON.stringify({ error: "Dialog-Ende." });
+    return JSON.stringify(v);
 }
 
 // ── D2: nächsten Helden-Skill freischalten (kostet Splitter, braucht Helden-Level) ──

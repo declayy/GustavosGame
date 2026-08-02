@@ -65,6 +65,7 @@ interface PlayerState {
     incomingRaid: { faction: string; level: number; arriveUnix: number } | null;   // S9: anrollender Fraktions-Raid
     lastRaidUnix: number;            // S9: letzter aufgelöster Raid (Kadenz)
     heroShards: number;              // D2: Helden-Splitter (Skill-Währung, aus Kampagne + Elite-Nestern)
+    dialogueFlags: { [id: string]: boolean };   // D3: verbrauchte Einmal-Dialogbelohnungen
 }
 
 interface EventProgress {
@@ -129,6 +130,7 @@ function newPlayer(nowUnix: number): PlayerState {
         incomingRaid: null,
         lastRaidUnix: 0,
         heroShards: 0,
+        dialogueFlags: {},
     };
 }
 
@@ -457,6 +459,7 @@ function accrue(s: PlayerState, nowUnix: number): void {
     if (s.incomingRaid === undefined) s.incomingRaid = null;   // S9: Raids
     if (s.lastRaidUnix === undefined) s.lastRaidUnix = 0;
     if (s.heroShards === undefined) s.heroShards = 0;   // D2: Splitter
+    if (!s.dialogueFlags) s.dialogueFlags = {};         // D3: Dialoge
     for (const hid in s.heroes) if (s.heroes[hid] && s.heroes[hid].skillTier === undefined) s.heroes[hid].skillTier = 0;
     // laufenden Mauer-Ausbau abschließen
     if (s.wallFinishUnix > 0 && s.wallFinishUnix <= nowUnix) { s.wallLevel += 1; s.wallFinishUnix = 0; addEvent(s, "build", s.wallLevel, 0, nowUnix); }
