@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27f8684da224ba1479b37ad9f249abf0, type: 3}
+  m_Name: DefaultStyle
+  m_EditorClassIdentifier: Gustavos.AssetForge.Editor::Gustavos.AssetForge.StyleConfig
+  Palette:
+  - Role: Concrete
+    Color: {r: 0.41960785, g: 0.44705883, b: 0.53333336, a: 1}
+  - Role: Metal
+    Color: {r: 0.3137255, g: 0.3529412, b: 0.41568628, a: 1}
+  - Role: Rust
+    Color: {r: 0.49411765, g: 0.38431373, b: 0.23529412, a: 1}
+  - Role: Wood
+    Color: {r: 0.45490196, g: 0.3372549, b: 0.22745098, a: 1}
+  - Role: Glass
+    Color: {r: 1, g: 0.8117647, b: 0.50980395, a: 1}
+  - Role: Fabric
+    Color: {r: 0.69803923, g: 0.22745098, b: 0.20392157, a: 1}
+  - Role: Trim
+    Color: {r: 0.7882353, g: 0.6431373, b: 0.3529412, a: 1}
+  - Role: Dark
+    Color: {r: 0.13725491, g: 0.13725491, b: 0.11764706, a: 1}
+  Key:
+    Euler: {x: 48, y: -35, z: 0}
+    Color: {r: 1, g: 0.93, b: 0.82, a: 1}
+    Intensity: 1.55
+  Fill:
+    Euler: {x: 28, y: 145, z: 0}
+    Color: {r: 0.55, g: 0.66, b: 0.86, a: 1}
+    Intensity: 0.55
+  Rim:
+    Euler: {x: 14, y: 205, z: 0}
+    Color: {r: 0.86, g: 0.9, b: 1, a: 1}
+    Intensity: 1.15
+  AmbientTint: {r: 0.3, g: 0.33, b: 0.38, a: 1}
+  AmbientMix: 0.08
+  RoughnessBias: 0.72
+  WeatheringDefault: 0.4
+  PixelsPerUnit: 256
+  Supersample: 2
+  FramePadding: 0.12
+  OutputRoot: Assets/Resources/
+  OutlineInk: 0

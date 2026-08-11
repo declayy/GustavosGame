@@ -1,0 +1,35 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Unity meta files that only matter when no version control
+sysinfo.txt
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj.user
+*.sln.DotSettings.user
+
+# .NET build output
+bin/
+obj/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Local test/debug output (regenerable via BatchTest)
+*.log
+batchtest_result.txt
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>GustavosGame.Shared</RootNamespace>
+    <!-- LangVersion pinned so the same source can be consumed by Unity (C# 9+) later. -->
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+</Project>
