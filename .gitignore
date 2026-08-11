@@ -26,6 +26,10 @@ obj/
 node_modules/
 npm-debug.log*
 
+# Local test/debug output (regenerable via BatchTest)
+*.log
+batchtest_result.txt
+
 # OS
 .DS_Store
 Thumbs.db
