@@ -16,6 +16,7 @@ interface Training {
 }
 
 interface PlayerState {
+    revision?: number;
     resources: ResBundle;
     lastTickUnix: number;
     buildings: Building[];
@@ -66,6 +67,8 @@ interface PlayerState {
     lastRaidUnix: number;            // S9: letzter aufgelöster Raid (Kadenz)
     heroShards: number;              // D2: Helden-Splitter (Skill-Währung, aus Kampagne + Elite-Nestern)
     dialogueFlags: { [id: string]: boolean };   // D3: verbrauchte Einmal-Dialogbelohnungen
+    // Persisted sample for the current UTC minute. Expected values detect RPC changes between accruals.
+    colonyStep?: { untilUnix: number; target: number; food: number; population: number; morale: number; capacity: number };
 }
 
 interface EventProgress {
@@ -78,6 +81,7 @@ interface EventProgress {
 }
 
 interface Expedition {
+    nodeId?: string;       // optional shared-world reservation; legacy expeditions remain valid
     level: number;
     army: { [type: string]: number };
     departUnix: number;
@@ -143,16 +147,19 @@ function pushReport(s: PlayerState, rep: any): void {
 
 // Effektive Kampfkraft einer Armee INKL. aller Boni (Helden/Forschung/VIP).
 // Gemeinsame Quelle für Kampf-Auflösung UND Anzeige – so können Vorhersage und Ergebnis nie auseinanderlaufen.
-function armyForce(s: PlayerState, army: { [t: string]: number }, now: number): { offense: number; health: number } {
+type CombatTarget = "zombie" | "base" | "pvp" | "boss";
+function armyForce(s: PlayerState, army: { [t: string]: number }, now: number, target: CombatTarget = "zombie"): { offense: number; health: number } {
     const hb = heroCombatBonus(s, now);
+    const zombie = target === "zombie" || target === "boss";
+    const heroVsZombie = zombie ? hb.vsZombie : 0;
     let ao = 0, ah = 0;
     for (const tp in army) {
         const d = troopDef(tp); if (!d) continue; const n = army[tp]; const cls = d.cls;   // Held-Boni gelten je Klasse
-        ao += d.atk * n * (1 + (hb.atk[cls] || 0) + hb.vsZombie);
-        ah += (d.hp + 2 * d.def) * n * (1 + (hb.tough[cls] || 0) + hb.vsZombie);
+        ao += d.atk * n * (1 + (hb.atk[cls] || 0) + heroVsZombie);
+        ah += (d.hp + 2 * d.def) * n * (1 + (hb.tough[cls] || 0) + heroVsZombie);
     }
     const vip = vipLevel(s.vipPoints);
-    const vsZ = researchBonus(s, "vs_zombie");   // Zombie-Taktik: wirkt auf Angriff UND Zähigkeit
+    const vsZ = zombie ? researchBonus(s, "vs_zombie") : 0;
     ao *= 1 + researchBonus(s, "atk") + vsZ + vipTroopBonus(vip);
     ah *= 1 + researchBonus(s, "def") + vsZ + vipTroopBonus(vip);
     return { offense: ao, health: ah };
@@ -194,7 +201,7 @@ function resolveBattle(s: PlayerState, armyIn: { [t: string]: number }, level: n
     const wounded: { [t: string]: number } = {};
     let dead = 0, woundedTotal = 0, win = true;
     for (let p = 0; p < phases.length; p++) {
-        const f = armyForce(s, army, now);   // Kraft der ÜBERLEBENDEN je Phase neu berechnen
+        const f = armyForce(s, army, now, isBase ? "base" : "zombie");   // Kraft der ÜBERLEBENDEN je Phase neu berechnen
         const enemy = phases[p];
         const effOff = f.offense * matchupMultDist(army, phaseDists[p]);   // D1: Konter-Dreieck (alle PvE-Kampfarten)
         const phWin = effOff * f.health >= enemy.offense * enemy.health;
@@ -252,8 +259,8 @@ function resolvePvp(att: PlayerState, def: PlayerState, now: number): any {
         def.traps = traps - used;   // verbraucht
     }
 
-    const attF = armyForce(att, attArmy, now);
-    const defTroop = armyForce(def, defArmy, now);
+    const attF = armyForce(att, attArmy, now, "pvp");
+    const defTroop = armyForce(def, defArmy, now, "pvp");
     // D1: Konter-Dreieck im PvP – Offense jeder Seite gegen die Truppen-Komposition der Gegenseite skaliert.
     const attMatch = matchupMultDist(attArmy, armyClassDist(defArmy));
     const defMatch = matchupMultDist(defArmy, armyClassDist(attArmy));
@@ -264,7 +271,7 @@ function resolvePvp(att: PlayerState, def: PlayerState, now: number): any {
     // Verbündeten-Verstärkungen verteidigen mit (unter dem Kommando des Verteidigers).
     const reinf = def.reinforcements || {};
     let reinfOff = 0, reinfHealth = 0;
-    for (const fid in reinf) { const rf = armyForce(def, reinf[fid].troops || {}, now); reinfOff += rf.offense; reinfHealth += rf.health; }
+    for (const fid in reinf) { const rf = armyForce(def, reinf[fid].troops || {}, now, "pvp"); reinfOff += rf.offense; reinfHealth += rf.health; }
     // Fortifikation: die Mauer macht die verteidigenden Truppen zäher (skaliert mit der Garnison, nicht flach).
     // Festungsbau-Forschung (wallBonus) verstärkt auch diese Prozentschicht.
     const fortify = 1 + wallFortifyPct(wallLv) * wallBonus;
@@ -317,7 +324,7 @@ function resolveIncomingRaid(s: PlayerState, raid: any, now: number): void {
     if (traps > 0) { const f = Math.min(0.5, traps * 0.01); attOff *= (1 - f); attHealth *= (1 - f); trapKill = Math.round(traps); s.traps = 0; }
     // Verteidiger: eigene Truppen + Mauer-Türme + Fortifikation.
     const defArmy: { [t: string]: number } = {}; for (const tp in s.troops) if (s.troops[tp] > 0) defArmy[tp] = s.troops[tp];
-    const dt = armyForce(s, defArmy, now);
+    const dt = armyForce(s, defArmy, now, "base");
     const wallLv = s.wallLevel || 1; const wall = wallDefenseForce(wallLv);
     const wallBonus = 1 + researchBonus(s, "wall_def");
     const fortify = 1 + wallFortifyPct(wallLv) * wallBonus;
@@ -339,10 +346,10 @@ function resolveIncomingRaid(s: PlayerState, raid: any, now: number): void {
         for (let i = 0; i < keys.length; i++) { const k = keys[i]; const v = Math.max(0, (s.resources as any)[k] - prot); steal[k] = v; totalSteal += v; }
         const ratio = totalSteal > 0 ? Math.min(1, carry / totalSteal) : 0;
         for (let i = 0; i < keys.length; i++) { const k = keys[i]; const t = Math.round(steal[k] * ratio); (looted as any)[k] = t; (s.resources as any)[k] -= t; }
-        s.morale = Math.max(0, (s.morale || 50) - 8);
+        s.morale = Math.max(0, (s.morale === undefined ? 50 : s.morale) - 8);
     } else {
         // Abgewehrt: kleine Belohnung + Moralschub.
-        s.tokens = (s.tokens || 0) + 5; s.morale = Math.min(100, (s.morale || 50) + 5);
+        s.tokens = (s.tokens || 0) + 5; s.morale = Math.min(100, (s.morale === undefined ? 50 : s.morale) + 5);
     }
     const report = { mode: "defense", faction: raid.faction, factionName: fac.name, win: defWin, level: raid.level, dead: loss.dead, woundedTotal: loss.wounded, trapKills: trapKill, looted: looted, at: now };
     s.lastBattle = report; pushReport(s, report);
@@ -403,8 +410,8 @@ function activeBuilds(s: PlayerState): number { let c = 0; for (let k = 0; k < s
 function effectiveHospitalCap(s: PlayerState): number { return Math.round(hospitalCapacity(levelOf(s, "Hospital")) * (1 + researchBonus(s, "hospital"))); }
 function warehouseLevel(s: PlayerState): number { return levelOf(s, "Warehouse"); }
 
-// Rechnet den Zustand auf "jetzt" hoch: fertige Bauten + Produktion + fertige Ausbildung.
-function accrue(s: PlayerState, nowUnix: number): void {
+// Schema migration does not grant elapsed-time rewards or move calendar windows.
+function migratePlayerState(s: PlayerState): void {
     if (!s.troops) s.troops = { Infantry: 0, Shooter: 0, Vehicle: 0 };   // Migration alter Stände
     if (!s.wounded) s.wounded = { Infantry: 0, Shooter: 0, Vehicle: 0 };
     if (s.training === undefined) s.training = null;
@@ -429,12 +436,9 @@ function accrue(s: PlayerState, nowUnix: number): void {
     if (!s.questsClaimed) s.questsClaimed = [];
     if (!s.bazaarBought) s.bazaarBought = {};
     if (s.bazaarDay === undefined) s.bazaarDay = 0;
-    const _todayD = Math.floor(nowUnix / 86400);
-    if (!s.daily || s.daily.day !== _todayD) s.daily = { day: _todayD, kills: 0, gathers: 0, trains: 0, claimed: [] };   // täglicher Reset
     if (s.inAlliance === undefined) s.inAlliance = false;
     if (s.allianceLevel === undefined) s.allianceLevel = 0;
     if (s.name === undefined) s.name = "";
-    ensureEvent(s, nowUnix);   // Fokus-Event (3h) + Tages-Challenge aktuell halten (Migration inklusive)
     if (!s.items) s.items = {};
     if (s.shieldUntil === undefined) s.shieldUntil = 0;   // Bestandsspieler: kein rückwirkender Schild
     if (!s.reinforcements) s.reinforcements = {};
@@ -444,9 +448,15 @@ function accrue(s: PlayerState, nowUnix: number): void {
     if (!s.reports) s.reports = [];
     // Migration: Mauer ist jetzt ein Level-Feld (Perimeter), KEIN Gebäude. Altes Wall-Gebäude → wallLevel, dann entfernen.
     if (s.wallLevel === undefined) {
-        let lvl = 1; const keep: Building[] = [];
-        for (let i = 0; i < s.buildings.length; i++) { if (s.buildings[i].type === "Wall") lvl = Math.max(lvl, s.buildings[i].level); else keep.push(s.buildings[i]); }
-        s.buildings = keep; s.wallLevel = lvl; s.wallFinishUnix = 0;
+        let lvl = 1, finish = s.wallFinishUnix || 0; const keep: Building[] = [];
+        for (let i = 0; i < s.buildings.length; i++) {
+            const b = s.buildings[i];
+            if (b.type === "Wall") {
+                lvl = Math.max(lvl, b.level);
+                if (b.finishUnix > 0 && (!finish || b.finishUnix < finish)) finish = b.finishUnix;
+            } else keep.push(b);
+        }
+        s.buildings = keep; s.wallLevel = lvl; s.wallFinishUnix = finish;
     }
     if (s.wallFinishUnix === undefined) s.wallFinishUnix = 0;
     if (s.population === undefined) s.population = 0;   // S1: Kolonie
@@ -461,69 +471,146 @@ function accrue(s: PlayerState, nowUnix: number): void {
     if (s.heroShards === undefined) s.heroShards = 0;   // D2: Splitter
     if (!s.dialogueFlags) s.dialogueFlags = {};         // D3: Dialoge
     for (const hid in s.heroes) if (s.heroes[hid] && s.heroes[hid].skillTier === undefined) s.heroes[hid].skillTier = 0;
-    // laufenden Mauer-Ausbau abschließen
-    if (s.wallFinishUnix > 0 && s.wallFinishUnix <= nowUnix) { s.wallLevel += 1; s.wallFinishUnix = 0; addEvent(s, "build", s.wallLevel, 0, nowUnix); }
-    const _elapsed = nowUnix - s.lastTickUnix;   // Energie-Regeneration (vor lastTickUnix-Update)
-    if (_elapsed > 0) s.energy = Math.min(maxEnergy(vipLevel(s.vipPoints)), s.energy + _elapsed / ENERGY_REGEN_SECONDS * (1 + researchBonus(s, "energy_regen")));
-    // S4: Stadt-Event spawnen (max 1 aktiv; frühestens CITY_EVENT_INTERVAL nach dem letzten aufgelösten).
-    if (!s.cityEvent && nowUnix - (s.lastCityEventUnix || 0) >= CITY_EVENT_INTERVAL) {
-        s.cityEvent = { id: pickCityEvent(Math.floor(nowUnix / CITY_EVENT_INTERVAL)), spawnedUnix: nowUnix };
-    }
-    // S9: Fraktions-Raid planen (nach Kampagnenstart, mit Vorwarnzeit) + auflösen, wenn er eintrifft.
-    if (!s.incomingRaid && s.campaign && s.campaign.chapter >= 1 && nowUnix - (s.lastRaidUnix || 0) >= RAID_INTERVAL) {
-        s.incomingRaid = { faction: raidFactionFor(s), level: raidLevelFor(s), arriveUnix: nowUnix + RAID_WARNING };
-    }
-    if (s.incomingRaid && s.incomingRaid.arriveUnix <= nowUnix) { resolveIncomingRaid(s, s.incomingRaid, nowUnix); s.lastRaidUnix = nowUnix; s.incomingRaid = null; }
-    if (s.expedition) {
-        const e = s.expedition;
-        if (e.mode === "gather") {
-            if (e.phase === "outbound" && e.arriveUnix <= nowUnix) e.phase = "returning";
-            if (e.phase === "returning" && e.returnUnix <= nowUnix) { applyGatherReturn(s, e); s.expedition = null; }
-        } else {
-            if (e.phase === "outbound" && e.arriveUnix <= nowUnix) { e.report = resolveBattle(s, e.army, e.level, nowUnix, e.target); e.phase = "returning"; }
-            if (e.phase === "returning" && e.returnUnix <= nowUnix) { applyExpeditionReturn(s, e); s.expedition = null; }
-        }
+}
+
+function ensureAccrualCalendar(s: PlayerState, nowUnix: number): void {
+    const day = Math.floor(nowUnix / 86400);
+    if (!s.daily || s.daily.day !== day) s.daily = { day: day, kills: 0, gathers: 0, trains: 0, claimed: [] };
+    ensureEvent(s, nowUnix);
+}
+
+// Same-timestamp order: completions, expedition arrival/return, raid, then future scheduling.
+// Legacy overdue jobs are completed at the saved cursor; previously credited history is never replayed.
+function applyDueEvents(s: PlayerState, nowUnix: number): void {
+    ensureAccrualCalendar(s, nowUnix);
+    let changed = false;
+    if (s.wallFinishUnix > 0 && s.wallFinishUnix <= nowUnix) {
+        s.wallLevel += 1; s.wallFinishUnix = 0; addEvent(s, "build", s.wallLevel, 0, nowUnix); changed = true;
     }
     if (s.researching && s.researching.finishUnix <= nowUnix) {
         s.research[s.researching.id] = (s.research[s.researching.id] || 0) + 1;
-        addEvent(s, "research", s.research[s.researching.id], 0, nowUnix);   // Event: Forschung abgeschlossen
-        s.researching = null;
+        addEvent(s, "research", s.research[s.researching.id], 0, nowUnix);
+        s.researching = null; changed = true;
     }
     for (let i = 0; i < s.buildings.length; i++) {
         const b = s.buildings[i];
         if (b.finishUnix > 0 && b.finishUnix <= nowUnix) {
             b.level += 1;
             b.finishUnix = 0;
-            addEvent(s, "build", b.level, 0, nowUnix);   // Event: Gebäude-Ausbau fertig
+            addEvent(s, "build", b.level, 0, nowUnix); changed = true;
         }
     }
     if (s.training && s.training.finishUnix <= nowUnix) {
         s.troops[s.training.type] = (s.troops[s.training.type] || 0) + s.training.count;
-        addEvent(s, "train", s.training.count, 0, nowUnix);   // Event: Truppen ausgebildet
-        s.training = null;
+        addEvent(s, "train", s.training.count, 0, nowUnix);
+        s.training = null; changed = true;
     }
-    const hours = (nowUnix - s.lastTickUnix) / 3600;
-    if (hours > 0) {
-        // S1: Kolonie fortschreiben – Bevölkerung wächst zur Betten-Kapazität, Moral folgt der Versorgung.
-        const _colCap = colonyCap(s);
-        s.population = Math.max(0, Math.min(_colCap, s.population + (_colCap - s.population) * Math.min(1, hours * 0.1)));
-        const _mTgt = moraleTarget(s, s.population);
-        s.morale = Math.max(0, Math.min(100, s.morale + (_mTgt - s.morale) * Math.min(1, hours * 0.2)));
-        const cap = storageCap(warehouseLevel(s));
-        const mulAll = (1 + researchBonus(s, "prod_all") + vipProdBonus(vipLevel(s.vipPoints)) + allianceProdBonus(s) + allianceTechBonus(s.allianceLevel || 0) + rookieProdBonus(s, nowUnix)) * moraleProdMult(s.morale);
-        const mulFood = 1 + researchBonus(s, "prod_food");
-        for (let i = 0; i < s.buildings.length; i++) {
-            const b = s.buildings[i];
-            const def = BUILDINGS[b.type];
-            if (!def.produces || b.level <= 0) continue;
-            const rt = def.produces;
-            const cur = s.resources[rt];
-            let produced = productionPerHour(b.type, b.level) * hours * mulAll;
-            if (rt === "food") produced *= mulFood;   // Forschungsbonus
-            s.resources[rt] = cur >= cap ? cur : Math.min(cap, cur + produced);
+    if (s.expedition) {
+        const e = s.expedition;
+        if (e.phase === "outbound" && e.arriveUnix <= nowUnix) {
+            if (e.mode !== "gather") e.report = resolveBattle(s, e.army, e.level, nowUnix, e.target);
+            e.phase = "returning"; changed = true;
+        }
+        if (e.phase === "returning" && e.returnUnix <= nowUnix) {
+            // Normalize only legacy overdue return times so calendar progress cannot rewind.
+            if (e.returnUnix < nowUnix) e.returnUnix = nowUnix;
+            if (e.mode === "gather") applyGatherReturn(s, e); else applyExpeditionReturn(s, e);
+            s.expedition = null; changed = true;
         }
     }
-    s.lastTickUnix = nowUnix;
+    if (s.incomingRaid && s.incomingRaid.arriveUnix <= nowUnix) {
+        resolveIncomingRaid(s, s.incomingRaid, nowUnix); s.lastRaidUnix = nowUnix; s.incomingRaid = null; changed = true;
+    }
+    if (!s.cityEvent && nowUnix >= s.lastCityEventUnix + CITY_EVENT_INTERVAL) {
+        s.cityEvent = { id: pickCityEvent(Math.floor(nowUnix / CITY_EVENT_INTERVAL)), spawnedUnix: nowUnix };
+    }
+    if (!s.incomingRaid && s.campaign.chapter >= 1 && nowUnix >= s.lastRaidUnix + RAID_INTERVAL) {
+        s.incomingRaid = { faction: raidFactionFor(s), level: raidLevelFor(s), arriveUnix: nowUnix + RAID_WARNING };
+    }
+    if (changed) delete s.colonyStep;
+}
+
+function nextAccrualEvent(s: PlayerState, from: number, end: number): number {
+    let next = end;
+    function include(t: number): void { if (t > from && t < next) next = t; }
+    include(s.wallFinishUnix);
+    for (let i = 0; i < s.buildings.length; i++) include(s.buildings[i].finishUnix);
+    if (s.researching) include(s.researching.finishUnix);
+    if (s.training) include(s.training.finishUnix);
+    if (s.createdUnix > 0) { include(s.createdUnix); include(s.createdUnix + ROOKIE_DURATION); }
+    if (s.expedition) include(s.expedition.phase === "outbound" ? s.expedition.arriveUnix : s.expedition.returnUnix);
+    if (s.incomingRaid) include(s.incomingRaid.arriveUnix);
+    else if (s.campaign.chapter >= 1) include(s.lastRaidUnix + RAID_INTERVAL);
+    if (!s.cityEvent) include(s.lastCityEventUnix + CITY_EVENT_INTERVAL);
+    return next;
+}
+
+// Integral of max(morale(t)-50, 0), where morale approaches its sampled target exponentially.
+function moraleBonusHours(morale: number, target: number, hours: number): number {
+    const end = target + (morale - target) * Math.exp(-0.2 * hours);
+    if (morale <= 50 && end <= 50) return 0;
+    let a = 0, b = hours;
+    if ((morale < 50 && end > 50) || (morale > 50 && end < 50)) {
+        const crossing = -Math.log((50 - target) / (morale - target)) / 0.2;
+        if (morale < 50) a = crossing; else b = crossing;
+    }
+    return Math.max(0, (target - 50) * (b - a) + (morale - target) * (Math.exp(-0.2 * a) - Math.exp(-0.2 * b)) / 0.2);
+}
+
+// Food feedback is sampled on UTC minutes, never on client polls. Between samples the
+// population/morale solution and the production integral are exact. A stable target skips
+// the minute grid entirely (including old saves dating back to 1970).
+function advanceEconomy(s: PlayerState, from: number, to: number): void {
+    const capacity = colonyCap(s), storage = storageCap(warehouseLevel(s));
+    const rates = emptyRes();
+    const mul = 1 + researchBonus(s, "prod_all") + vipProdBonus(vipLevel(s.vipPoints)) + allianceProdBonus(s) + allianceTechBonus(s.allianceLevel || 0) + rookieProdBonus(s, from);
+    for (let i = 0; i < s.buildings.length; i++) {
+        const b = s.buildings[i], def = BUILDINGS[b.type];
+        if (!def || !def.produces || b.level <= 0) continue;
+        rates[def.produces] += productionPerHour(b.type, b.level) * mul * (def.produces === "food" ? 1 + researchBonus(s, "prod_food") : 1);
+    }
+    s.energy = Math.min(maxEnergy(vipLevel(s.vipPoints)), s.energy + (to - from) / ENERGY_REGEN_SECONDS * (1 + researchBonus(s, "energy_regen")));
+    while (from < to) {
+        let step = s.colonyStep;
+        if (!step || (step.untilUnix > 0 && step.untilUnix <= from) || step.food !== s.resources.food || step.population !== s.population || step.morale !== s.morale || step.capacity !== capacity) {
+            s.population = Math.max(0, Math.min(capacity, s.population));
+            s.morale = Math.max(0, Math.min(100, s.morale));
+            const target = moraleTarget(s, s.population);
+            const fixedFood = rates.food === 0 || s.resources.food >= storage;
+            const stable = capacity === 0 || (s.population > 0 && s.resources.food >= capacity * 50) || (fixedFood && target === moraleTarget(s, capacity));
+            step = { untilUnix: stable ? 0 : (Math.floor(from / 60) + 1) * 60, target: target, food: s.resources.food, population: s.population, morale: s.morale, capacity: capacity };
+            s.colonyStep = step;
+        }
+        const end = step.untilUnix > 0 ? Math.min(to, step.untilUnix) : to;
+        const hours = (end - from) / 3600;
+        const productiveHours = hours + 0.003 * moraleBonusHours(s.morale, step.target, hours);
+        s.population = capacity + (s.population - capacity) * Math.exp(-0.1 * hours);
+        s.morale = step.target + (s.morale - step.target) * Math.exp(-0.2 * hours);
+        const keys: (keyof ResBundle)[] = ["food", "wood", "steel", "fuel", "gold"];
+        for (let i = 0; i < keys.length; i++) {
+            const key = keys[i], current = s.resources[key];
+            if (current < storage) s.resources[key] = Math.min(storage, current + rates[key] * productiveHours);
+        }
+        step.food = s.resources.food; step.population = s.population; step.morale = s.morale;
+        from = end;
+    }
+}
+
+// Advance [saved time, now) using old rates, then apply the events at each boundary.
+function accrue(s: PlayerState, nowUnix: number): void {
+    if (!isFinite(nowUnix)) throw Error("Invalid accrual timestamp.");
+    if (typeof s.lastTickUnix !== "number" || !isFinite(s.lastTickUnix)) s.lastTickUnix = nowUnix;
+    const end = Math.max(s.lastTickUnix, nowUnix);
+    migratePlayerState(s);
+    let cursor = s.lastTickUnix;
+    applyDueEvents(s, cursor);
+    while (cursor < end) {
+        const next = nextAccrualEvent(s, cursor, end);
+        advanceEconomy(s, cursor, next);
+        cursor = next;
+        s.lastTickUnix = cursor;
+        applyDueEvents(s, cursor);
+    }
 }
 
 function power(s: PlayerState): number {

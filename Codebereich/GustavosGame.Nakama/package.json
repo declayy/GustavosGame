@@ -5,12 +5,14 @@
   "description": "Apocalypse Rising – Nakama TypeScript-Server-Module",
   "main": "build/index.js",
   "scripts": {
-    "build": "tsc"
+    "build": "tsc",
+    "test": "tsc && node --test tests/*.test.cjs",
+    "test:integration": "node tests/integration.cjs"
   },
   "dependencies": {
-    "nakama-runtime": "github:heroiclabs/nakama-common#master"
+    "nakama-runtime": "github:heroiclabs/nakama-common#ce047cc70356030d61b0057cb9d91991c3106aec"
   },
   "devDependencies": {
-    "typescript": "^5.6.3"
+    "typescript": "5.9.3"
   }
 }

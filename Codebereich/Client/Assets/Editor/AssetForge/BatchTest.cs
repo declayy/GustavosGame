@@ -20,7 +20,7 @@ namespace Gustavos.AssetForge
     /// </summary>
     public static class BatchTest
     {
-        private const string ResultPath = "F:/GHub/GustavosGame/Codebereich/Client/batchtest_result.txt";
+        private static readonly string ResultPath = Path.GetFullPath("batchtest_result.txt");
 
         public static void RunBuildingTest()
         {

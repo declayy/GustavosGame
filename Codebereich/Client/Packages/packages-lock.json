@@ -1,10 +1,12 @@
 {
   "dependencies": {
     "com.gustavos.assetforge": {
-      "version": "file:../../../../Shared/UnityPackages/com.gustavos.assetforge",
+      "version": "file:com.gustavos.assetforge",
       "depth": 0,
       "source": "local",
-      "dependencies": {}
+      "dependencies": {
+        "com.unity.cloud.gltfast": "6.19.0"
+      }
     },
     "com.heroiclabs.nakama-unity": {
       "version": "https://github.com/heroiclabs/nakama-unity.git?path=/Packages/Nakama#v3.21.1",
@@ -175,7 +177,7 @@
     },
     "com.unity.test-framework": {
       "version": "1.7.0",
-      "depth": 2,
+      "depth": 0,
       "source": "builtin",
       "dependencies": {
         "com.unity.ext.nunit": "2.1.0",
