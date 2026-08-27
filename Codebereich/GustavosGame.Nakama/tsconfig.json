@@ -2,6 +2,9 @@
   "files": [
     "./config.ts",
     "./state.ts",
+    "./storage.ts",
+    "./groups.ts",
+    "./world.ts",
     "./rpcs.ts",
     "./main.ts"
   ],

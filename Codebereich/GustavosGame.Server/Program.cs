@@ -1,9 +1,37 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
+using System.Threading.RateLimiting;
+using Microsoft.AspNetCore.RateLimiting;
 using GustavosGame.Server;
 using GustavosGame.Shared;
 
 var builder = WebApplication.CreateBuilder(args);
+// Never implicitly open a checkout database. Operators must deliberately select a data path.
+string dbPath = builder.Configuration["GAME_DB"]
+    ?? throw new InvalidOperationException("Set GAME_DB explicitly to a writable database path outside the checkout.");
+if (string.IsNullOrWhiteSpace(dbPath)) throw new InvalidOperationException("GAME_DB must not be empty.");
+builder.WebHost.ConfigureKestrel(options => options.Limits.MaxRequestBodySize = 16 * 1024);
+builder.Services.AddRateLimiter(options =>
+{
+    options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
+    options.OnRejected = async (context, cancellationToken) =>
+    {
+        context.HttpContext.Response.Headers.RetryAfter = context.Lease.TryGetMetadata(MetadataName.RetryAfter, out var retry)
+            ? Math.Max(1, (int)Math.Ceiling(retry.TotalSeconds)).ToString(System.Globalization.CultureInfo.InvariantCulture) : "60";
+        await context.HttpContext.Response.WriteAsJsonAsync(new ErrorResponse("Zu viele Anfragen. Bitte später erneut versuchen."), cancellationToken);
+    };
+    // Connection IP only: untrusted Forwarded/X-Forwarded-For headers cannot bypass limits.
+    options.GlobalLimiter = PartitionedRateLimiter.Create<HttpContext, string>(ctx =>
+        RateLimitPartition.GetFixedWindowLimiter(ctx.Connection.RemoteIpAddress?.ToString() ?? "local", _ => new()
+        {
+            PermitLimit = 120, Window = TimeSpan.FromMinutes(1), QueueLimit = 0, AutoReplenishment = true
+        }));
+    options.AddPolicy("auth", ctx => RateLimitPartition.GetFixedWindowLimiter(
+        ctx.Connection.RemoteIpAddress?.ToString() ?? "local", _ => new FixedWindowRateLimiterOptions
+        {
+            PermitLimit = 10, Window = TimeSpan.FromMinutes(1), QueueLimit = 0, AutoReplenishment = true
+        }));
+});
 builder.Services.ConfigureHttpJsonOptions(o =>
 {
     o.SerializerOptions.PropertyNamingPolicy = JsonNamingPolicy.CamelCase;
@@ -13,20 +41,24 @@ builder.Services.ConfigureHttpJsonOptions(o =>
 });
 
 var app = builder.Build();
+app.UseRateLimiter();
 
-string dbPath = Environment.GetEnvironmentVariable("GAME_DB") ?? "gustavosgame.db";
 var db = new Database(dbPath);
 var game = new GameService();
 var alliances = new AllianceService(db);
 
 // Read-modify-write pro Spieler serialisieren. MVP: globales Lock.
 var mutateLock = new object();
+// Perform equivalent PBKDF2 work for unknown names, without touching the game mutation lock.
+var dummyCredential = Database.HashPassword(Database.NewToken());
 
 // ── Helfer ───────────────────────────────────────────────────────────────────
 static string? BearerToken(HttpContext ctx)
 {
     var h = ctx.Request.Headers.Authorization.ToString();
-    return h.StartsWith("Bearer ", StringComparison.OrdinalIgnoreCase) ? h["Bearer ".Length..].Trim() : null;
+    if (h.Length > 1024 || !h.StartsWith("Bearer ", StringComparison.OrdinalIgnoreCase)) return null;
+    var token = h["Bearer ".Length..].Trim();
+    return token.Length == 0 ? null : token;
 }
 
 StateResponse Snapshot(PlayerState s)
@@ -62,31 +94,36 @@ app.MapPost("/register", (RegisterRequest req) =>
 {
     var name = req.Name?.Trim() ?? "";
     if (name.Length is < 3 or > 20) return Fail("Name: 3–20 Zeichen.");
-    if ((req.Password?.Length ?? 0) < 4) return Fail("Passwort: min. 4 Zeichen.");
+    if ((req.Password?.Length ?? 0) is < 12 or > 1024) return Fail("Passwort: 12–1024 Zeichen.");
+    var (hash, salt) = Database.HashPassword(req.Password!);
     lock (mutateLock)
     {
         if (db.NameExists(name)) return Results.Json(new ErrorResponse("Name bereits vergeben."), statusCode: 409);
         var id = Guid.NewGuid().ToString("N");
-        var (hash, salt) = Database.HashPassword(req.Password!);
         var token = Database.NewToken();
         var state = game.NewPlayer(id, name);
         db.CreatePlayer(id, name, hash, salt, token, state);
         return Results.Ok(new AuthResponse(id, token, name));
     }
-});
+}).RequireRateLimiting("auth");
 
 app.MapPost("/login", (LoginRequest req) =>
 {
+    var name = req.Name?.Trim() ?? "";
+    if (name.Length > 20 || (req.Password?.Length ?? 0) > 1024) return Fail("Anmeldedaten zu lang.");
+    var cred = db.GetCredentials(name);
+    var hash = cred?.hash ?? dummyCredential.hash;
+    var salt = cred?.salt ?? dummyCredential.salt;
+    var validPassword = Database.VerifyPassword(req.Password ?? "", hash, salt);
+    if (cred is null || !validPassword)
+        return Results.Json(new ErrorResponse("Name oder Passwort falsch."), statusCode: 401);
     lock (mutateLock)
     {
-        var cred = db.GetCredentials(req.Name?.Trim() ?? "");
-        if (cred is null || !Database.VerifyPassword(req.Password ?? "", cred.Value.hash, cred.Value.salt))
-            return Results.Json(new ErrorResponse("Name oder Passwort falsch."), statusCode: 401);
         var token = Database.NewToken();
         db.SetToken(cred.Value.id, token);
         return Results.Ok(new AuthResponse(cred.Value.id, token, req.Name!.Trim()));
     }
-});
+}).RequireRateLimiting("auth");
 
 // ── Basis / Wirtschaft / Militär ─────────────────────────────────────────────
 app.MapGet("/state", (HttpContext ctx) => WithPlayer(ctx, (s, _) => OkState(s)));
@@ -158,7 +195,7 @@ app.MapPost("/attack", (HttpContext ctx, AttackRequest req) => WithPlayer(ctx, (
     return Results.Ok(new { battle, state = Snapshot(s) });
 }));
 
-// PvP braucht zwei Spieler – eigener Handler mit doppeltem Speichern.
+// PvP reads/mutates under the single-process lock and commits both players atomically.
 app.MapPost("/pvp", (HttpContext ctx, PvpAttackRequest req) =>
 {
     var token = BearerToken(ctx);
@@ -185,8 +222,7 @@ app.MapPost("/pvp", (HttpContext ctx, PvpAttackRequest req) =>
         var (result, _) = game.PvpBattle(atk, def, now);
         if (result.Victory) EventService.OnWin(atk, pvp: true, now);
 
-        db.SaveState(def, game.ComputePower(def));
-        db.SaveState(atk, game.ComputePower(atk));
+        db.SavePvpStates(def, game.ComputePower(def), atk, game.ComputePower(atk));
         return Results.Ok(new { battle = result, state = Snapshot(atk) });
     }
 });

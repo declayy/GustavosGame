@@ -15,7 +15,7 @@ namespace GustavosGame.Client
     /// Testszene: neue leere Szene -> leeres GameObject -> dieses Script -> Play.
     /// Später: echte CC0-3D-Modelle statt Quader; alles Übrige bleibt gleich.
     /// </summary>
-    public class Base3D : MonoBehaviour
+    public partial class Base3D : MonoBehaviour
     {
         [Header("Grid")]
         public int GridW = 70;
@@ -33,7 +33,6 @@ namespace GustavosGame.Client
         float _flash;                 // Blitz-Bildschirm-Aufhellung (0..1), klingt ab
         ParticleSystem _rain;
         Vector3 _lastMouse, _downMouse;
-        bool _drag, _moved;
 
         // Kamera-Pivot-Modell (für Pan + Drehen)
         Vector3 _pivot;
@@ -48,8 +47,8 @@ namespace GustavosGame.Client
         int _bi, _bj;
 
         // Nakama-Anbindung
-        IClient _client;
-        ISession _session;
+        [SerializeField] NakamaConnectionSettings connectionSettings;
+        NakamaGameService _network;
         ISocket _socket;
         IChannel _worldChannel, _allianceChannel;
         readonly List<string> _chatWorld = new List<string>();
@@ -290,107 +289,6 @@ namespace GustavosGame.Client
             }
         }
 
-        // ── Nakama: verbinden, authentifizieren, Zustand laden (mit Wiederholung) ──
-        async void ConnectAndLoad()
-        {
-            if (_client == null) _client = new Nakama.Client("http", "127.0.0.1", 7350, "defaultkey");
-            string deviceId = PlayerPrefs.GetString("apoc_device_id", "");
-            if (string.IsNullOrEmpty(deviceId))
-            {
-                deviceId = System.Guid.NewGuid().ToString();
-                PlayerPrefs.SetString("apoc_device_id", deviceId);
-            }
-            for (int attempt = 1; attempt <= 3; attempt++)
-            {
-                try
-                {
-                    _status = "Verbinde mit Server … (Versuch " + attempt + "/3)";
-                    _session = await _client.AuthenticateDeviceAsync(deviceId);
-                    var rpc = await _client.RpcAsync(_session, "get_state", "");
-                    _online = true;
-                    ApplyState(rpc.Payload, -1);
-                    _status = "Verbunden (Nakama). Tippe ein Gebäude an.";
-                    ConnectChat();
-                    return;
-                }
-                catch (System.Exception e)
-                {
-                    _online = false;
-                    Debug.LogWarning("Nakama-Verbindung fehlgeschlagen (Versuch " + attempt + "): " + e.Message);
-                    _status = "Verbindung fehlgeschlagen (Versuch " + attempt + "/3) …";
-                    await Task.Delay(1200);
-                }
-            }
-            // Nach 3 Fehlversuchen: klarer Offline-Testmodus (Bauten OHNE Timer!).
-            _status = "OFFLINE – Server nicht erreichbar. Oben 'Neu verbinden'. (Testmodus: Bauten ohne Timer)";
-            ClearBuildings();
-            foreach (var lot in Layout) BuildBuilding(lot, 1);
-            RebuildEnvironment();
-        }
-
-        // ── Chat (Nakama Realtime-Channels): Welt-Raum + Allianz-Gruppenkanal ──
-        async void ConnectChat()
-        {
-            try
-            {
-                if (_socket == null)
-                {
-                    _socket = _client.NewSocket();
-                    _socket.ReceivedChannelMessage += OnChatMessage;
-                    await _socket.ConnectAsync(_session);
-                }
-                _worldChannel = await _socket.JoinChatAsync("welt", ChannelType.Room, true, false);
-                JoinAllianceChat();
-            }
-            catch (System.Exception e) { Debug.LogWarning("Chat-Verbindung: " + e.Message); }
-        }
-
-        public async void JoinAllianceChat()
-        {
-            try
-            {
-                if (_socket == null || !_socket.IsConnected) return;
-                string gid = _allianceInfo != null && _allianceInfo["group"] != null && _allianceInfo["group"]["id"] != null ? (string)_allianceInfo["group"]["id"] : null;
-                if (string.IsNullOrEmpty(gid)) return;
-                _allianceChannel = await _socket.JoinChatAsync(gid, ChannelType.Group, true, false);
-            }
-            catch (System.Exception e) { Debug.LogWarning("Allianz-Chat: " + e.Message); }
-        }
-
-        void OnChatMessage(IApiChannelMessage m)
-        {
-            try
-            {
-                string text;
-                try { var jo = JObject.Parse(m.Content); text = jo["text"] != null ? (string)jo["text"] : m.Content; }
-                catch { text = m.Content; }
-                string line = (m.Username ?? "?") + "|~|" + text;   // Username|~|Text -> Client rendert Avatar+Name+Text
-                bool alliance = _allianceChannel != null && m.ChannelId == _allianceChannel.Id;
-                lock (_chatLock)
-                {
-                    var list = alliance ? _chatAlliance : _chatWorld;
-                    list.Add(line);
-                    if (list.Count > 80) list.RemoveAt(0);
-                }
-            }
-            catch (System.Exception e) { Debug.LogWarning("Chat-Empfang: " + e.Message); }
-        }
-
-        public async void SendChat(string text, bool alliance)
-        {
-            try
-            {
-                if (_socket == null || !_socket.IsConnected) { _status = "Chat nicht verbunden."; return; }
-                var ch = alliance ? _allianceChannel : _worldChannel;
-                if (ch == null) { _status = alliance ? "Kein Allianz-Chat (erst beitreten)." : "Welt-Chat nicht bereit."; return; }
-                string clean = (text ?? "").Replace("\\", "").Replace("\"", "'").Replace("\n", " ").Trim();
-                if (clean.Length == 0) return;
-                if (clean.Length > 200) clean = clean.Substring(0, 200);
-                await _socket.WriteChatMessageAsync(ch.Id, "{\"text\":\"" + clean + "\"}");
-            }
-            catch (System.Exception e) { _status = "Chat senden: " + e.Message; }
-        }
-
         void ClearBuildings()
         {
             _billboards.Clear();
@@ -409,20 +307,25 @@ namespace GustavosGame.Client
         {
             var state = JObject.Parse(json);
             if (state["error"] != null) { _status = (string)state["error"]; return; }
+            if (_destroyed || !_revisionGate.TryAccept((long?)state["revision"])) return;
+            if (JToken.DeepEquals(_serverState, state)) return;
+            bool buildingsChanged = !JToken.DeepEquals(_serverState?["buildings"], state["buildings"]);
             _serverState = state;
+            StateVersion++;
             AnnounceUnlocks(state);
             bool nowExp = state["expedition"] != null && state["expedition"].Type != JTokenType.Null;
             if (_hadExp && !nowExp && state["lastBattle"] != null && state["lastBattle"].Type != JTokenType.Null)
             {
                 var b = state["lastBattle"];
-                bool win = (bool)b["win"];
+                bool win = (bool?)b["win"] ?? false;
                 int vg = b["vipGained"] != null && b["vipGained"].Type != JTokenType.Null ? (int)b["vipGained"] : 0;
                 int sg = b["speedupGained"] != null && b["speedupGained"].Type != JTokenType.Null ? (int)b["speedupGained"] : 0;
-                _status = (win ? "Sieg" : "Niederlage") + " gegen Zombie L" + (int)b["level"]
-                        + " — " + (int)b["dead"] + " tot, " + (int)b["woundedTotal"] + " verwundet"
+                _status = (string)b["mode"] == "gather" ? "Sammeltrupp zurückgekehrt. Bericht verfügbar." : (win ? "Sieg" : "Niederlage") + " gegen Zombie L" + ((int?)b["level"] ?? 0)
+                        + " — " + ((int?)b["dead"] ?? 0) + " tot, " + ((int?)b["woundedTotal"] ?? 0) + " verwundet"
                         + (win ? ", Beute + Tokens, +" + vg + " VIP, +" + sg + " min Speedup." : ".");
             }
             _hadExp = nowExp;
+            if (!buildingsChanged) return;
             ClearBuildings();
             foreach (var b in state["buildings"])
             {
@@ -458,7 +361,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var rpc = await _client.RpcAsync(_session, "upgrade", "{\"buildingId\":" + serverId + "}");
+                var rpc = await _network.RpcAsync("upgrade", "{\"buildingId\":" + serverId + "}");
                 ApplyState(rpc.Payload, serverId);
                 if (_selected != null) StartCoroutine(LevelUpFx(FxPos(_selected)));   // Effekt beim Ausbau
             }
@@ -467,7 +370,7 @@ namespace GustavosGame.Client
 
         async void UpgradeWallOnline()
         {
-            try { var rpc = await _client.RpcAsync(_session, "upgrade_wall", "{}"); var jo = JObject.Parse(rpc.Payload); if (jo["error"] != null) _status = (string)jo["error"]; ApplyState(rpc.Payload, -1); }
+            try { var rpc = await _network.RpcAsync("upgrade_wall", "{}"); var jo = JObject.Parse(rpc.Payload); if (jo["error"] != null) _status = (string)jo["error"]; ApplyState(rpc.Payload, -1); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
 
@@ -507,25 +410,25 @@ namespace GustavosGame.Client
 
         async void SpeedupOnline(string kind, int id)
         {
-            try { var rpc = await _client.RpcAsync(_session, "speedup", "{\"kind\":\"" + kind + "\",\"id\":" + id + "}"); ApplyState(rpc.Payload, _selected != null ? _selected.ServerId : -1); }
+            try { var rpc = await _network.RpcAsync("speedup", "{\"kind\":\"" + kind + "\",\"id\":" + id + "}"); ApplyState(rpc.Payload, _selected != null ? _selected.ServerId : -1); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
 
         async void HeroActionOnline(string rpc, string id)
         {
-            try { var r = await _client.RpcAsync(_session, rpc, "{\"id\":\"" + id + "\"}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); }
+            try { var r = await _network.RpcAsync(rpc, "{\"id\":\"" + id + "\"}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
 
         async void MoveOnline(int serverId, int i, int j)
         {
-            try { var rpc = await _client.RpcAsync(_session, "move", "{\"buildingId\":" + serverId + ",\"i\":" + i + ",\"j\":" + j + "}"); ApplyState(rpc.Payload, serverId); }
+            try { var rpc = await _network.RpcAsync("move", "{\"buildingId\":" + serverId + ",\"i\":" + i + ",\"j\":" + j + "}"); ApplyState(rpc.Payload, serverId); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
 
         async void ConstructOnline(string type, int i, int j)
         {
-            try { var rpc = await _client.RpcAsync(_session, "construct", "{\"type\":\"" + type + "\",\"i\":" + i + ",\"j\":" + j + "}"); ApplyState(rpc.Payload, -1); _buildMenu = false; }
+            try { var rpc = await _network.RpcAsync("construct", "{\"type\":\"" + type + "\",\"i\":" + i + ",\"j\":" + j + "}"); ApplyState(rpc.Payload, -1); _buildMenu = false; }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
 
@@ -534,7 +437,7 @@ namespace GustavosGame.Client
             try
             {
                 string tp = tier > 0 ? ",\"tier\":" + tier : "";
-                var rpc = await _client.RpcAsync(_session, "train", "{\"type\":\"" + type + "\",\"count\":" + count + tp + "}");
+                var rpc = await _network.RpcAsync("train", "{\"type\":\"" + type + "\",\"count\":" + count + tp + "}");
                 ApplyState(rpc.Payload, _selected != null ? _selected.ServerId : -1);
             }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
@@ -546,13 +449,16 @@ namespace GustavosGame.Client
         {
             try
             {
+                if (_worldSel == null || string.IsNullOrEmpty(_worldSel.NodeId) || !_worldSel.Available)
+                { _status = "Bitte ein verfügbares Server-Ressourcenfeld wählen."; return; }
                 _expTargetPos = _worldSel != null ? _worldSel.transform.position : Vector3.zero;
-                var rpc = await _client.RpcAsync(_session, "gather_resource", "{\"resType\":\"" + ResKeys[resType] + "\",\"tier\":" + tier + ",\"fraction\":" + FracStr() + "}");
+                var rpc = await _network.RpcAsync("gather_resource", new JObject { ["nodeId"] = _worldSel.NodeId, ["resType"] = ResKeys[resType], ["tier"] = tier, ["fraction"] = MarchFraction }.ToString());
                 var jo = JObject.Parse(rpc.Payload);
                 if (jo["error"] != null) { _status = (string)jo["error"]; return; }
                 ApplyState(rpc.Payload, _selected != null ? _selected.ServerId : -1);
                 _status = "Truppen sammeln " + ResFieldName[resType] + " …";
                 _worldSel = null;
+                RefreshWorldMap();
             }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
@@ -562,7 +468,7 @@ namespace GustavosGame.Client
             try
             {
                 _expTargetPos = _worldSel != null ? _worldSel.transform.position : FindZombiePos(level);
-                var rpc = await _client.RpcAsync(_session, "attack_zombie", "{\"level\":" + level + ",\"target\":\"" + target + "\",\"fraction\":" + FracStr() + ",\"classes\":" + ClassesPayload() + "}");
+                var rpc = await _network.RpcAsync("attack_zombie", "{\"level\":" + level + ",\"target\":\"" + target + "\",\"fraction\":" + FracStr() + ",\"classes\":" + ClassesPayload() + "}");
                 var jo = JObject.Parse(rpc.Payload);
                 if (jo["error"] != null) { _status = (string)jo["error"]; return; }
                 ApplyState(rpc.Payload, _selected != null ? _selected.ServerId : -1);
@@ -576,7 +482,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var rpc = await _client.RpcAsync(_session, "heal", "");
+                var rpc = await _network.RpcAsync("heal", "");
                 ApplyState(rpc.Payload, _selected != null ? _selected.ServerId : -1);
             }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
@@ -586,7 +492,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var rpc = await _client.RpcAsync(_session, "bazaar_buy", "{\"id\":\"" + id + "\"}");
+                var rpc = await _network.RpcAsync("bazaar_buy", "{\"id\":\"" + id + "\"}");
                 ApplyState(rpc.Payload, _selected != null ? _selected.ServerId : -1);
             }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
@@ -596,7 +502,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var rpc = await _client.RpcAsync(_session, "research", "{\"id\":\"" + id + "\"}");
+                var rpc = await _network.RpcAsync("research", "{\"id\":\"" + id + "\"}");
                 ApplyState(rpc.Payload, _selected != null ? _selected.ServerId : -1);
             }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
@@ -608,7 +514,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var rpc = await _client.RpcAsync(_session, "claim_daily", "");
+                var rpc = await _network.RpcAsync("claim_daily", "");
                 ApplyState(rpc.Payload, _selected != null ? _selected.ServerId : -1);
                 _status = "Tagesbonus abgeholt!";
             }
@@ -619,10 +525,11 @@ namespace GustavosGame.Client
         {
             try
             {
-                var i = await _client.RpcAsync(_session, "alliance_info", "");
+                var i = await _network.RpcAsync("alliance_info", "");
                 _allianceInfo = JObject.Parse(i.Payload);
-                var l = await _client.RpcAsync(_session, "alliance_list", "");
+                var l = await _network.RpcAsync("alliance_list", "");
                 _allianceListData = JObject.Parse(l.Payload);
+                JoinAllianceChat();
             }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
@@ -631,7 +538,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var r = await _client.RpcAsync(_session, "alliance_create", "{\"name\":\"" + Esc(_allianceName) + "\"}");
+                var r = await _network.RpcAsync("alliance_create", "{\"name\":\"" + Esc(_allianceName) + "\"}");
                 var jo = JObject.Parse(r.Payload);
                 _status = jo["error"] != null ? (string)jo["error"] : "Allianz gegründet.";
             }
@@ -643,7 +550,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var r = await _client.RpcAsync(_session, "alliance_join", "{\"groupId\":\"" + gid + "\"}");
+                var r = await _network.RpcAsync("alliance_join", "{\"groupId\":\"" + gid + "\"}");
                 var jo = JObject.Parse(r.Payload);
                 _status = jo["error"] != null ? (string)jo["error"] : "Allianz beigetreten.";
             }
@@ -655,7 +562,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var r = await _client.RpcAsync(_session, "alliance_leave", "");
+                var r = await _network.RpcAsync("alliance_leave", "");
                 var jo = JObject.Parse(r.Payload);
                 _status = jo["error"] != null ? (string)jo["error"] : "Allianz verlassen.";
             }
@@ -685,6 +592,7 @@ namespace GustavosGame.Client
         bool AnyBuildDue()
         {
             long now = UtcNow();
+            if (ClientTimers.IsDue((long?)_serverState?["wallFinishUnix"] ?? 0, now)) return true;
             foreach (var t in _tags)
                 if (t.FinishUnix > 0 && t.FinishUnix <= now) return true;
             if (_serverState != null && _serverState["training"] != null && _serverState["training"].Type != JTokenType.Null)
@@ -711,13 +619,15 @@ namespace GustavosGame.Client
         {
             if (_refreshing || !_online) return;
             _refreshing = true;
+            _nextStateRefresh = Time.unscaledTime + 3f;
+            _periodicRefresh = Time.unscaledTime + 15f;
             long now = UtcNow();
             var done = new List<Vector3>();
             foreach (var t in _tags)
                 if (t.FinishUnix > 0 && t.FinishUnix <= now) done.Add(FxPos(t));
             try
             {
-                var rpc = await _client.RpcAsync(_session, "get_state", "");
+                var rpc = await _network.RpcAsync("get_state", "");
                 int keep = _selected != null ? _selected.ServerId : -1;
                 ApplyState(rpc.Payload, keep);
                 foreach (var p in done) StartCoroutine(LevelUpFx(p));   // Fertigstellungs-Effekt
@@ -1619,34 +1529,9 @@ namespace GustavosGame.Client
             AnimateGrass();   // Grashalme im Wind
             BillboardSprites();   // 2D-Gebäude-Standees zur Kamera drehen
             UpdateMarch();    // Marsch-Visualisierung auf der Weltkarte
-            if (_online && !_refreshing && AnyBuildDue()) RefreshState();   // fertige Bauten live nachladen
-            float scroll = Input.GetAxis("Mouse ScrollWheel");
-            if (Mathf.Abs(scroll) > 0.0001f)
-            {
-                _cam.orthographicSize = Mathf.Clamp(_cam.orthographicSize - scroll * ZoomSpeed, MinSize, _worldMode ? WorldMaxSize : MaxSize);
-                UpdateCamera();
-            }
-
-            // Drehen: rechte Maustaste ziehen (frei) oder Q/E (90°-Schritte).
-            if (Input.GetMouseButton(1)) { _yaw += Input.GetAxis("Mouse X") * RotSpeed; UpdateCamera(); }
-            if (Input.GetKeyDown(KeyCode.Q)) { _yaw -= 45f; UpdateCamera(); }
-            if (Input.GetKeyDown(KeyCode.E)) { _yaw += 45f; UpdateCamera(); }
-
-            // Pan (linke Maustaste ziehen) bewegt das Pivot; kurzes Tippen = Auswahl.
-            if (Input.GetMouseButtonDown(0)) { _lastMouse = Input.mousePosition; _downMouse = Input.mousePosition; _moved = false; }
-            else if (Input.GetMouseButton(0))
-            {
-                Vector3 d = Input.mousePosition - _lastMouse;
-                _lastMouse = Input.mousePosition;
-                if ((Input.mousePosition - _downMouse).magnitude > 8f) _moved = true;
-                if (_moved)
-                {
-                    float wpp = (2f * _cam.orthographicSize) / Screen.height;
-                    _pivot += (-_cam.transform.right * d.x - _cam.transform.up * d.y) * wpp;
-                    UpdateCamera();
-                }
-            }
-            else if (Input.GetMouseButtonUp(0) && !_moved) TrySelect();
+            if (_online && !_refreshing && Time.unscaledTime >= _nextStateRefresh && (AnyBuildDue() || Time.unscaledTime >= _periodicRefresh)) RefreshState();   // fertige Bauten live nachladen
+            HandleCameraInput();
+            if (_worldMode && Time.unscaledTime >= _nextWorldRefresh) RefreshWorldMap();
         }
 
         void UpdateCamera()
@@ -1655,11 +1540,11 @@ namespace GustavosGame.Client
             _cam.transform.SetPositionAndRotation(_pivot - rot * Vector3.forward * CamDist, rot);
         }
 
-        void TrySelect()
+        void TrySelect(Vector3? pointerPosition = null)
         {
             if (UiModalOpen) return;      // offenes ModernUI-Modal fängt den Klick (kein Welt-Klick dahinter)
-            if (MouseOverUI()) return;    // Klicks auf HUD/Panels nicht als Welt-Klick werten
-            var ray = _cam.ScreenPointToRay(Input.mousePosition);
+            if (PointerOverUI(pointerPosition ?? Input.mousePosition)) return;    // Klicks auf HUD/Panels nicht als Welt-Klick werten
+            var ray = _cam.ScreenPointToRay(pointerPosition ?? Input.mousePosition);
 
             if (_worldMode)
             {
@@ -1742,9 +1627,11 @@ namespace GustavosGame.Client
         }
 
         // True, wenn die Maus über einem IMGUI-Element liegt (dann kein Welt-Klick).
-        bool MouseOverUI()
+        bool PointerOverUI(Vector3 pointerPosition)
         {
-            var m = new Vector2(Input.mousePosition.x, Screen.height - Input.mousePosition.y);  // GUI-Koord (oben-links)
+            var modern = GetComponent<ModernUI>();
+            if (modern != null && modern.BlocksWorldInput(pointerPosition)) return true;
+            var m = new Vector2(pointerPosition.x, Screen.height - pointerPosition.y);  // GUI-Koord (oben-links)
             if (m.y < 44f) return true;   // obere Leiste
             if (_selected != null && new Rect(Screen.width - 420, Screen.height - 376, 400, 356).Contains(m)) return true;
             if (_wallSelected && _wallRect.Contains(m)) return true;
@@ -1860,7 +1747,7 @@ namespace GustavosGame.Client
         public void PromoteTroops(string cls) { PromoteTroopsAsync(cls); }
         async void PromoteTroopsAsync(string cls)
         {
-            try { var r = await _client.RpcAsync(_session, "promote_troops", "{\"cls\":\"" + cls + "\"}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); }
+            try { var r = await _network.RpcAsync("promote_troops", "{\"cls\":\"" + cls + "\"}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
         public JObject BossData => _bossData;
@@ -1868,7 +1755,7 @@ namespace GustavosGame.Client
         public void BossRefresh() { BossInfoAsync(); }
         async void BossInfoAsync()
         {
-            try { var r = await _client.RpcAsync(_session, "boss_info", "{}"); _bossData = JObject.Parse(r.Payload); }
+            try { var r = await _network.RpcAsync("boss_info", "{}"); _bossData = JObject.Parse(r.Payload); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
         public void BossAttack() { BossAttackAsync(); }
@@ -1876,7 +1763,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var r = await _client.RpcAsync(_session, "boss_attack", "{}");
+                var r = await _network.RpcAsync("boss_attack", "{}");
                 var jo = JObject.Parse(r.Payload);
                 if (jo["error"] != null) { _status = (string)jo["error"]; return; }
                 ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1);
@@ -1890,19 +1777,19 @@ namespace GustavosGame.Client
         public void RecallReinforcement(string userId) { RecallReinforcementAsync(userId); }
         async void ReinforceAsync(string userId, float fraction)
         {
-            try { var r = await _client.RpcAsync(_session, "reinforce", "{\"userId\":\"" + userId + "\",\"fraction\":" + fraction.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture) + "}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; else { ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); _status = "Truppen zum Verbündeten entsandt."; } AllianceRefresh(); }
+            try { var r = await _network.RpcAsync("reinforce", "{\"userId\":\"" + userId + "\",\"fraction\":" + fraction.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture) + "}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; else { ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); _status = "Truppen zum Verbündeten entsandt."; } AllianceRefresh(); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
         async void RecallReinforcementAsync(string userId)
         {
-            try { var r = await _client.RpcAsync(_session, "recall_reinforcement", "{\"userId\":\"" + userId + "\"}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; else { ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); _status = "Verstärkung zurückgerufen."; } AllianceRefresh(); }
+            try { var r = await _network.RpcAsync("recall_reinforcement", "{\"userId\":\"" + userId + "\"}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; else { ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); _status = "Verstärkung zurückgerufen."; } AllianceRefresh(); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
         public void ClaimVipChest() => HeroActionOnline("claim_vip_chest", "");   // Nutzlast egal
         public void BuildTraps(int count) { BuildTrapsAsync(count); }
         async void BuildTrapsAsync(int count)
         {
-            try { var r = await _client.RpcAsync(_session, "build_traps", "{\"count\":" + count + "}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); }
+            try { var r = await _network.RpcAsync("build_traps", "{\"count\":" + count + "}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
         public void ActivateShield(int hours) { ActivateShieldAsync(hours); }
@@ -1912,17 +1799,17 @@ namespace GustavosGame.Client
         JObject _scoutResult;
         async void ActivateShieldAsync(int hours)
         {
-            try { var r = await _client.RpcAsync(_session, "activate_shield", "{\"hours\":" + hours + "}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); }
+            try { var r = await _network.RpcAsync("activate_shield", "{\"hours\":" + hours + "}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) _status = (string)jo["error"]; ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
         async void AttackPlayerAsync(string userId)
         {
-            try { var r = await _client.RpcAsync(_session, "attack_player", "{\"userId\":\"" + userId + "\"}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) { _status = (string)jo["error"]; return; } ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); }
+            try { var r = await _network.RpcAsync("attack_player", "{\"userId\":\"" + userId + "\"}"); var jo = JObject.Parse(r.Payload); if (jo["error"] != null) { _status = (string)jo["error"]; return; } ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
         async void ScoutPlayerAsync(string userId)
         {
-            try { var r = await _client.RpcAsync(_session, "scout_player", "{\"userId\":\"" + userId + "\"}"); _scoutResult = JObject.Parse(r.Payload); if (_scoutResult["error"] != null) _status = (string)_scoutResult["error"]; }
+            try { var r = await _network.RpcAsync("scout_player", "{\"userId\":\"" + userId + "\"}"); _scoutResult = JObject.Parse(r.Payload); if (_scoutResult["error"] != null) _status = (string)_scoutResult["error"]; }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
         public JObject AllianceInfoData => _allianceInfo;
@@ -1936,7 +1823,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var r = await _client.RpcAsync(_session, "alliance_donate", "");
+                var r = await _network.RpcAsync("alliance_donate", "");
                 var jo = JObject.Parse(r.Payload);
                 if (jo["error"] != null) _status = (string)jo["error"];
                 else ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1);
@@ -1949,7 +1836,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var r = await _client.RpcAsync(_session, "alliance_help_all", "{}");
+                var r = await _network.RpcAsync("alliance_help_all", "{}");
                 var jo = JObject.Parse(r.Payload);
                 _status = jo["error"] != null ? (string)jo["error"] : ("Allen geholfen (" + (int)jo["helped"] + " Verbündeten)!");
                 AllianceRefresh();
@@ -1961,7 +1848,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var r = await _client.RpcAsync(_session, "alliance_help", "{\"userId\":\"" + uid + "\"}");
+                var r = await _network.RpcAsync("alliance_help", "{\"userId\":\"" + uid + "\"}");
                 var jo = JObject.Parse(r.Payload);
                 _status = jo["error"] != null ? (string)jo["error"] : "Allianz-Hilfe gesendet!";
                 AllianceRefresh();
@@ -1973,7 +1860,7 @@ namespace GustavosGame.Client
         public void LeaderboardRefresh(string board) => LeaderboardRefreshAsync(board);
         async void LeaderboardRefreshAsync(string board)
         {
-            try { var r = await _client.RpcAsync(_session, "leaderboard", "{\"board\":\"" + board + "\"}"); _leaderboard = JObject.Parse(r.Payload); }
+            try { var r = await _network.RpcAsync("leaderboard", "{\"board\":\"" + board + "\"}"); _leaderboard = JObject.Parse(r.Payload); }
             catch (System.Exception e) { _status = "Fehler: " + e.Message; }
         }
         public void SetName(string name) => SetNameAsync(name);
@@ -1981,7 +1868,7 @@ namespace GustavosGame.Client
         {
             try
             {
-                var r = await _client.RpcAsync(_session, "set_name", "{\"name\":\"" + Esc(name) + "\"}");
+                var r = await _network.RpcAsync("set_name", "{\"name\":\"" + Esc(name) + "\"}");
                 var jo = JObject.Parse(r.Payload);
                 if (jo["error"] != null) _status = (string)jo["error"];
                 else { ApplyState(r.Payload, _selected != null ? _selected.ServerId : -1); LeaderboardRefresh("power"); }
@@ -2416,14 +2303,17 @@ namespace GustavosGame.Client
         // ── 3D-Weltkarte (LEWZ-Stil): dieselbe Iso-Welt, nur groß; Basen sind Gebäude drauf ──
         void EnterWorld()
         {
+            if (!_online || _serverState == null) { _status = "Für die Weltkarte bitte zuerst verbinden."; return; }
+            if (_worldMode) { ExitWorld(); return; }
             if (_worldRoot == null) BuildWorld();
+            RefreshWorldMap();
             _worldMode = true;
             _selected = null; if (_marker != null) _marker.SetActive(false);
             _combatMenu = _bazaar = _allianceMenu = _buildMenu = false; _worldSel = null;
             _savedPivot = _pivot; _savedSize = _cam.orthographicSize; _savedYaw = _yaw;
             if (_baseRoot != null) _baseRoot.gameObject.SetActive(false);
             _worldRoot.gameObject.SetActive(true);
-            _pivot = Vector3.zero; _cam.orthographicSize = 34f; UpdateCamera();   // Start nah an der eigenen Basis (Mitte)
+            _pivot = _ownWorldPosition; _cam.orthographicSize = 34f; UpdateCamera();
             _status = "Weltkarte – tippe ein Zombie-Nest an. Unten 'Zur Basis'.";
         }
 
@@ -2459,8 +2349,7 @@ namespace GustavosGame.Client
             MakeWorldBase(new Vector3(0f, 0f, 0f), "Deine Basis", Hex("2f8f8a"), WorldNode.Kind.YourBase, 0, WTILE * 2f * 0.82f / 4f);
             for (int k = 0; k < 320; k++) if (WorldPlace(rng, 2, 2, out var p, out var sc)) MakeWorldBase(p, "Überlebende", Hex("6a5a44"), WorldNode.Kind.Npc, 1 + rng.Next(20), sc);
             for (int k = 0; k < 380; k++) if (WorldPlace(rng, 1, 1, out var p, out var sc)) MakeZombieNest(p, 1 + rng.Next(8), sc);
-            for (int rt = 0; rt < 4; rt++)
-                for (int k = 0; k < 45; k++) if (WorldPlace(rng, 1, 1, out var p, out var sc)) MakeResourceField(p, 1 + rng.Next(3), rt, sc);
+            // Shared resources are loaded from world_map; never invent gatherable node IDs.
             var wgrass = new GameObject("WorldGrass").transform; wgrass.SetParent(_worldRoot, false);
             MakeGrass(wgrass, -S / 2f + 6f, S / 2f - 6f, -S / 2f + 6f, S / 2f - 6f, 400, new System.Random(88));
             _worldRoot.gameObject.SetActive(false);
@@ -2535,7 +2424,7 @@ namespace GustavosGame.Client
             if (_expTargetPos == Vector3.zero) _expTargetPos = FindZombiePos((int)exp["level"]);
             if (_marchRoot == null) BuildMarchVisual();
 
-            Vector3 baseP = new Vector3(0f, 0.6f, 0f);
+            Vector3 baseP = _ownWorldPosition + Vector3.up * 0.6f;
             Vector3 tgt = new Vector3(_expTargetPos.x, 0.6f, _expTargetPos.z);
             _marchLine.SetPosition(0, baseP);
             _marchLine.SetPosition(1, tgt);
@@ -2687,7 +2576,13 @@ namespace GustavosGame.Client
                 _worldActionRect = new Rect(x, y, w, 120);
                 GUI.Box(_worldActionRect, GUIContent.none);
                 GUI.Label(new Rect(x + 16, y + 12, w - 32, 26), "<b>" + _worldSel.Label + "</b>", _lbl);
-                if (_worldSel.Type == WorldNode.Kind.Zombie)
+                if (_worldSel.Type == WorldNode.Kind.Player)
+                {
+                    GUI.Label(new Rect(x + 16, y + 40, w - 32, 22), "Spieler · Macht " + _worldSel.Power, _small);
+                    if (GUI.Button(new Rect(x + 16, y + 72, 150, 32), "Angreifen")) AttackPlayer(_worldSel.UserId);
+                    if (GUI.Button(new Rect(x + 180, y + 72, 140, 32), "Spähen")) ScoutPlayer(_worldSel.UserId);
+                }
+                else if (_worldSel.Type == WorldNode.Kind.Zombie)
                 {
                     int armyMight = (int)_serverState["army"]["might"];
                     int nestMight = ZombieMightForLevel(_worldSel.Level);

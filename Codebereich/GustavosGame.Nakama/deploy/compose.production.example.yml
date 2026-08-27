@@ -1,0 +1,57 @@
+# Standalone template. Do NOT merge with docker-compose.yml (dev credentials).
+# Requires an approved host TLS reverse proxy for /v2 and WebSocket /ws.
+services:
+  postgres:
+    image: postgres:16-alpine@sha256:cf78e76683b9ca8c5733cbbdce6c9262b45b6767934dd0a95e671f9a0fc20685
+    environment:
+      POSTGRES_DB: nakama
+      POSTGRES_USER: nakama
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a unique production database password}
+    volumes:
+      - production-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "nakama", "-d", "nakama"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  nakama:
+    image: heroiclabs/nakama:3.26.0@sha256:dfd2a1f74de61cf0ac5e800dc368f6d46ec15087c7daf575b9e8891f5bc8b6cf
+    # No shell interpolation or tracing. Secrets supplied by the operator, never defaults.
+    entrypoint: ["/nakama/nakama"]
+    command:
+      - --config
+      - /nakama/data/production.yml
+      - --database.address
+      - ${NAKAMA_DATABASE_ADDRESS:?Set nakama:URL_ENCODED_PASSWORD@postgres:5432/nakama?sslmode=disable}
+      - --socket.server_key
+      - ${NAKAMA_SERVER_KEY:?Set the application server key}
+      - --session.encryption_key
+      - ${NAKAMA_SESSION_KEY:?Set a stable random session signing key}
+      - --session.refresh_encryption_key
+      - ${NAKAMA_REFRESH_KEY:?Set a different stable refresh signing key}
+      - --runtime.http_key
+      - ${NAKAMA_HTTP_KEY:?Set a private server-to-server key}
+      - --console.username
+      - ${NAKAMA_CONSOLE_USER:?Set an operator username}
+      - --console.password
+      - ${NAKAMA_CONSOLE_PASSWORD:?Set a strong console password}
+      - --console.signing_key
+      - ${NAKAMA_CONSOLE_SIGNING_KEY:?Set a stable console signing key}
+    volumes:
+      - ./production.yml:/nakama/data/production.yml:ro
+      - ../build:/nakama/data/modules/build:ro
+    ports:
+      - "127.0.0.1:7350:7350"
+      - "127.0.0.1:7351:7351"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "/nakama/nakama", "healthcheck"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  production-data:

@@ -1,0 +1,19 @@
+{
+  "name": "com.gustavos.assetforge",
+  "version": "0.1.0",
+  "displayName": "AssetForge",
+  "description": "Kostenloses, projektuebergreifendes Editor-Framework zum Backen konsistenter 2D-Sprites (Gebaeude, Icons, Einheiten, ...) aus prozeduraler 3D-Geometrie fuer Unity-Handygames. Keine externen Dienste, keine Kosten pro Generierung.",
+  "unity": "2022.3",
+  "keywords": [
+    "asset generation",
+    "procedural",
+    "sprite baking",
+    "editor tool"
+  ],
+  "author": {
+    "name": "Gustavos"
+  },
+  "dependencies": {
+    "com.unity.cloud.gltfast": "6.19.0"
+  }
+}
