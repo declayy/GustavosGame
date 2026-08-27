@@ -27,6 +27,7 @@ function saveState(nk: nkruntime.Nakama, userId: string, s: PlayerState): void {
 }
 
 function stateView(s: PlayerState): any {
+    const morale = s.morale === undefined ? 50 : s.morale;
     const buildings = s.buildings.map(function (b, idx) {
         const def = BUILDINGS[b.type];
         const maxed = b.level >= def.maxLevel;
@@ -127,14 +128,15 @@ function stateView(s: PlayerState): any {
     }
     return {
         resources: s.resources,
+        revision: Number((s as any).revision) || 0,
         storageCapacity: storageCap(warehouseLevel(s)),
         resourceBuildingLimit: resourceLimit(hq),
         power: power(s),
         troopPower: troopPower(s),
         population: Math.round(s.population || 0),
         colonyCap: colonyCap(s),
-        morale: Math.round(s.morale || 50),
-        moraleProdBonus: moraleProdMult(s.morale || 50) - 1,
+        morale: Math.round(morale),
+        moraleProdBonus: moraleProdMult(morale) - 1,
         serverTimeUnix: s.lastTickUnix,
         plot: { x0: PLOT_X0, y0: PLOT_Y0, w: PLOT_W, h: PLOT_H },
         buildings: buildings,
@@ -194,7 +196,7 @@ function stateView(s: PlayerState): any {
             const ready = (s.lastTickUnix - last) >= sp.cooldown;
             return { id: sp.id, name: sp.name, prompt: sp.prompt, cooldown: sp.cooldown, reward: sp.reward, unlockHq: sp.unlockHq, unlocked: hqLevel(s) >= sp.unlockHq, ready: ready, readyUnix: ready ? 0 : last + sp.cooldown };
         }),
-        expedition: s.expedition ? { level: s.expedition.level, phase: s.expedition.phase, army: s.expedition.army, arriveUnix: s.expedition.arriveUnix, returnUnix: s.expedition.returnUnix, mode: s.expedition.mode || "combat", resType: s.expedition.resType || null, gatherAmount: s.expedition.gatherAmount || 0 } : null,
+        expedition: s.expedition ? { nodeId: s.expedition.nodeId || null, level: s.expedition.level, phase: s.expedition.phase, army: s.expedition.army, arriveUnix: s.expedition.arriveUnix, returnUnix: s.expedition.returnUnix, mode: s.expedition.mode || "combat", resType: s.expedition.resType || null, gatherAmount: s.expedition.gatherAmount || 0 } : null,
         lastBattle: s.lastBattle || null,
         reports: s.reports || [],
         tokens: s.tokens || 0,
@@ -420,7 +422,7 @@ function rpcDialogueChoose(ctx: nkruntime.Context, logger: nkruntime.Logger, nk:
             if (!rdef) return JSON.stringify({ error: "Unbekannte Belohnung." });
             if (s.dialogueFlags[rid]) return JSON.stringify({ error: "Bereits erhalten." });
             s.dialogueFlags[rid] = true;
-            if (rdef.morale) s.morale = Math.max(0, Math.min(100, (s.morale || 50) + rdef.morale));
+            if (rdef.morale) s.morale = Math.max(0, Math.min(100, (s.morale === undefined ? 50 : s.morale) + rdef.morale));
             grantQuestReward(s, rdef);
             saveState(nk, userId, s);
             return JSON.stringify({ action: "end", rewarded: rid, state: stateView(s) });
@@ -705,7 +707,7 @@ function rpcGather(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkrunti
     const userId = ctx.userId; if (!userId) throw Error("Auth nötig.");
     const req = JSON.parse(payload || "{}");
     const s = loadState(nk, userId, nowSec());
-    const err = doGather(s, req.resType, req.tier, req.fraction);
+    const err = gatherWorldResource(nk, userId, s, req.nodeId, req.fraction);
     saveState(nk, userId, s);
     return JSON.stringify(err ? { error: err } : stateView(s));
 }
@@ -1079,8 +1081,16 @@ function rpcAllianceDonate(ctx: nkruntime.Context, logger: nkruntime.Logger, nk:
 }
 
 function myGroupId(nk: nkruntime.Nakama, userId: string): string | null {
-    const res = nk.userGroupsList(userId, 10);
-    if (res.userGroups && res.userGroups.length > 0 && res.userGroups[0].group) return res.userGroups[0].group.id;
+    let cursor: string | undefined;
+    do {
+        const res = nk.userGroupsList(userId, 100, undefined, cursor);
+        const groups = res.userGroups || [];
+        for (let i = 0; i < groups.length; i++) {
+            const member = groups[i];
+            if (typeof member.state === "number" && member.state >= 0 && member.state <= 2 && member.group) return member.group.id;
+        }
+        cursor = res.cursor;
+    } while (cursor);
     return null;
 }
 
@@ -1152,7 +1162,7 @@ function rpcAllianceHelpAll(ctx: nkruntime.Context, logger: nkruntime.Logger, nk
     const userId = ctx.userId; if (!userId) throw Error("Auth nötig.");
     const myGid = myGroupId(nk, userId);
     if (!myGid) return JSON.stringify({ error: "Du bist in keiner Allianz." });
-    const gus = nk.groupUsersList(myGid, 100).groupUsers || [];
+    const gus = acceptedGroupUsers(nk, myGid);
     const now = nowSec();
     let helped = 0;
     for (let i = 0; i < gus.length; i++) {
@@ -1177,8 +1187,7 @@ function rpcAllianceInfo(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: n
     const gid = myGroupId(nk, userId);
     if (!gid) return JSON.stringify({ inAlliance: false });
     const g = nk.groupsGetId([gid])[0];
-    const ul = nk.groupUsersList(gid, 100);
-    const gus = ul.groupUsers || [];
+    const gus = acceptedGroupUsers(nk, gid);
     // Anzeigenamen + hilfebedürftige Baustellen der Mitglieder gebündelt lesen (ein storageRead statt N).
     const nameById: { [id: string]: string } = {};
     const buildById: { [id: string]: any } = {};
@@ -1277,14 +1286,23 @@ function rpcScout(ctx: nkruntime.Context, logger: nkruntime.Logger, nk: nkruntim
     const d = loadState(nk, targetId, now);   // liest + rechnet hoch (kein Save)
     const wallLv = d.wallLevel || 1;
     const wall = wallDefenseForce(wallLv);
-    const df = armyForce(d, d.troops || {}, now);
+    const df = armyForce(d, d.troops || {}, now, "pvp");
+    const wallBonus = 1 + researchBonus(d, "wall_def");
+    let reinfOff = 0, reinfHealth = 0;
+    const reinf = d.reinforcements || {};
+    for (const fid in reinf) {
+        const rf = armyForce(d, reinf[fid].troops || {}, now, "pvp");
+        reinfOff += rf.offense; reinfHealth += rf.health;
+    }
+    const fortify = 1 + wallFortifyPct(wallLv) * wallBonus;
     const prot = warehouseProtect(levelOf(d, "Warehouse"));
     let lootable = 0; const keys = ["food", "wood", "steel", "fuel"];
     for (let i = 0; i < keys.length; i++) lootable += Math.max(0, (d.resources as any)[keys[i]] - prot);
     return JSON.stringify({
         ok: true, userId: targetId, name: d.name || "", power: power(d), troopPower: troopPower(d),
         troops: d.troops, wallLevel: wallLv, wallMight: wallMight(wallLv),
-        defMight: battleMight(df.offense + wall.offense, df.health + wall.health),
+        defMight: battleMight(df.offense + reinfOff + wall.offense * wallBonus,
+            (df.health + reinfHealth) * fortify + wall.health * wallBonus),
         shieldActive: (d.shieldUntil || 0) > now, shieldUntil: d.shieldUntil || 0, lootable: lootable,
     });
 }

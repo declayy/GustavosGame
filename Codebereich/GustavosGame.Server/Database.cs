@@ -18,7 +18,7 @@ public sealed class Database
 
     public Database(string path)
     {
-        _connString = $"Data Source={path}";
+        _connString = new SqliteConnectionStringBuilder { DataSource = path }.ToString();
         Init();
     }
 
@@ -287,13 +287,30 @@ public sealed class Database
     public void SaveState(PlayerState state, long power)
     {
         using var c = Open();
+        WriteState(c, null, state, power);
+    }
+
+    /// <summary>Both PvP participants commit together; any failed/missing row rolls back all writes.</summary>
+    public void SavePvpStates(PlayerState defender, long defenderPower, PlayerState attacker, long attackerPower)
+    {
+        if (defender.PlayerId == attacker.PlayerId) throw new ArgumentException("PvP requires distinct players.");
+        using var c = Open();
+        using var transaction = c.BeginTransaction();
+        WriteState(c, transaction, defender, defenderPower);
+        WriteState(c, transaction, attacker, attackerPower);
+        transaction.Commit();
+    }
+
+    private static void WriteState(SqliteConnection c, SqliteTransaction? transaction, PlayerState state, long power)
+    {
         using var cmd = c.CreateCommand();
+        cmd.Transaction = transaction;
         cmd.CommandText = "UPDATE players SET state_json = $j, power = $p, alliance_id = $a WHERE id = $id";
         cmd.Parameters.AddWithValue("$j", JsonSerializer.Serialize(state, Json));
         cmd.Parameters.AddWithValue("$p", power);
         cmd.Parameters.AddWithValue("$a", (object?)state.AllianceId ?? DBNull.Value);
         cmd.Parameters.AddWithValue("$id", state.PlayerId);
-        cmd.ExecuteNonQuery();
+        if (cmd.ExecuteNonQuery() != 1) throw new InvalidOperationException("Player disappeared while saving state.");
     }
 
     /// <summary>Top-Spieler fürs Ranking (Leaderboard), inkl. Allianz-Tag.</summary>
