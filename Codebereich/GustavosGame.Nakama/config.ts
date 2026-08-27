@@ -498,7 +498,7 @@ function applyCityOutcome(s: PlayerState, o: any): string | null {
     if (o.tokens) s.tokens = (s.tokens || 0) + o.tokens;
     if (o.speedup) s.speedupMinutes = (s.speedupMinutes || 0) + o.speedup;
     if (o.vip) s.vipPoints = (s.vipPoints || 0) + o.vip;
-    if (o.morale) s.morale = Math.max(0, Math.min(100, (s.morale || 50) + o.morale));
+    if (o.morale) s.morale = Math.max(0, Math.min(100, (s.morale === undefined ? 50 : s.morale) + o.morale));
     if (o.population) s.population = Math.max(0, (s.population || 0) + o.population);
     if (o.troops) for (const tp in o.troops) s.troops[tp] = Math.max(0, (s.troops[tp] || 0) + o.troops[tp]);
     return null;
@@ -536,7 +536,7 @@ const PVP_ATTACK_ENERGY = 20;               // teurer als PvE (10)
 const STARTER_SHIELD_SECONDS = 3 * 86400;   // 3 Tage Anfängerschutz (LEWZ „Beginner's Protection")
 // Neuling-Boost (community-freundlich, gratis): erste 7 Tage starkes Onboarding + Aufhol-Hilfe, ohne das Endgame anzutasten.
 const ROOKIE_DURATION = 7 * 86400;
-function rookieActive(s: PlayerState, now: number): boolean { return (s.createdUnix || 0) > 0 && (now - s.createdUnix) < ROOKIE_DURATION; }
+function rookieActive(s: PlayerState, now: number): boolean { return (s.createdUnix || 0) > 0 && now >= s.createdUnix && (now - s.createdUnix) < ROOKIE_DURATION; }
 function rookieProdBonus(s: PlayerState, now: number): number { return rookieActive(s, now) ? 0.5 : 0; }   // +50% Produktion
 function rookieSpeedBonus(s: PlayerState, now: number): number { return rookieActive(s, now) ? 0.3 : 0; }   // -30% Bau-/Ausbildungszeit
 const AUTO_SHIELD_AFTER_RAID_SECONDS = 1800;   // 30 min Auto-Schutz nach Plünderung – verhindert Chain-Farming (besser als LEWZ)

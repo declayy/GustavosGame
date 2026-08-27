@@ -10,7 +10,7 @@ namespace GustavosGame.Client
     /// (mit zugewiesenem PanelSettings-Asset). Ohne UIDocument passiert nichts – IMGUI bleibt aktiv.
     /// </summary>
     [RequireComponent(typeof(Base3D))]
-    public class ModernUI : MonoBehaviour
+    public partial class ModernUI : MonoBehaviour
     {
         // Design-System „Wasteland" – düster-apokalyptisch: fast-schwarze Ebenen, hoher Kontrast, Ember/Alarm-Akzente.
         static Color Bg0 => C("060709", 0.94f);      // tiefste Ebene (Ruß-Schwarz)
@@ -58,14 +58,11 @@ namespace GustavosGame.Client
         Label _pCardVip;            // VIP-Badge in der HUD-Karte
         bool _profileOpen;
         BuildingTag _lastSelTag;
-        float _buildRefreshT;
         float _trainFrac = 1f;      // Ausbildungsmenge (Anteil Kapazität)
         int _trainTier = 0;         // gewähltes Tier (0 = Max)
         bool _namePrompted;
         bool _battleInit;
         long _lastBattleAt;
-        float _refreshT;
-        float _allyRebuildAt;
         string _allyDraft = "";
         string _nameDraft = "";
         string _lbBoard = "power";
@@ -81,6 +78,7 @@ namespace GustavosGame.Client
             {
                 // PanelSettings komplett zur Laufzeit – Theme aus Resources, damit kein Editor-Schritt nötig ist.
                 var ps = panelSettings != null ? panelSettings : ScriptableObject.CreateInstance<PanelSettings>();
+                if (panelSettings == null) _ownedPanelSettings = ps;
                 if (ps.themeStyleSheet == null) ps.themeStyleSheet = UnityEngine.Resources.Load<ThemeStyleSheet>("UnityDefaultRuntimeTheme");
                 ps.scaleMode = PanelScaleMode.ScaleWithScreenSize;
                 ps.referenceResolution = new Vector2Int(940, 1670);   // kleinere Referenz → UI ~15% größer (Buttons/Text)
@@ -104,7 +102,10 @@ namespace GustavosGame.Client
         {
             if (_doc == null || _game == null || _pFood == null) return;
             _game.UiModalOpen = _overlay != null || (_navFlyout != null && _navFlyout.style.display == DisplayStyle.Flex);   // OnGUI-Overlays bei offenem Panel aussetzen
+            ApplySafeArea();
+            UpdateConnectionNotice();
             SyncBuildPanel();
+            if (_chatOpen) RefreshChatMessages();
             var st = _game.ServerState;
             if (st == null || st["resources"] == null) return;
             var r = st["resources"];
@@ -155,27 +156,14 @@ namespace GustavosGame.Client
 
             // Neuer Kampf-/Sammelbericht? -> automatisch anzeigen (wie LEWZ nach Rückkehr des Marschs)
             var lb = st["lastBattle"];
-            if (lb != null && lb["at"] != null)
+            if (lb is JObject && lb["at"] != null)
             {
                 long at = (long)lb["at"];
                 if (!_battleInit) { _battleInit = true; _lastBattleAt = at; }
                 else if (at != _lastBattleAt) { _lastBattleAt = at; ShowBattleReport(lb); }
             }
 
-            if (_heroOpen) { _refreshT += Time.deltaTime; if (_refreshT > 0.5f) { _refreshT = 0f; BuildHeroModal(); } }
-            else if (_questOpen) { _refreshT += Time.deltaTime; if (_refreshT > 0.5f) { _refreshT = 0f; BuildQuestModal(); } }
-            else if (_vipOpen) { _refreshT += Time.deltaTime; if (_refreshT > 0.5f) { _refreshT = 0f; BuildVipModal(); } }
-            else if (_bazaarOpen) { _refreshT += Time.deltaTime; if (_refreshT > 0.5f) { _refreshT = 0f; BuildBazaarModal(); } }
-            else if (_combatOpen) { _refreshT += Time.deltaTime; if (_refreshT > 0.5f) { _refreshT = 0f; BuildCombatModal(); } }
-            else if (_eventOpen) { _refreshT += Time.deltaTime; if (_refreshT > 0.5f) { _refreshT = 0f; BuildEventModal(); } }
-            else if (_invOpen) { _refreshT += Time.deltaTime; if (_refreshT > 0.5f) { _refreshT = 0f; BuildInventoryModal(); } }
-            else if (_researchOpen) { _refreshT += Time.deltaTime; if (_refreshT > 0.5f) { _refreshT = 0f; BuildResearchModal(); } }
-            if (_bossOpen && _allyRebuildAt > 0f && Time.time >= _allyRebuildAt) { _allyRebuildAt = 0f; BuildBossModal(); }
-            if (_chatOpen) { _refreshT += Time.deltaTime; if (_refreshT > 1f) { _refreshT = 0f; BuildChatModal(); } }   // neue Nachrichten einholen (Eingabe bleibt via _chatDraft)
-            // Allianz: KEIN Dauer-Refresh (würde das Textfeld beim Tippen zurücksetzen) – nur ein verzögerter
-            // Rebuild, um die asynchron geladene Liste/Info einzufangen.
-            if (_allianceOpen && _allyRebuildAt > 0f && Time.time >= _allyRebuildAt) { _allyRebuildAt = 0f; BuildAllianceModal(); }
-            if (_lbOpen && _allyRebuildAt > 0f && Time.time >= _allyRebuildAt) { _allyRebuildAt = 0f; BuildLeaderboardModal(); }
+            RefreshChangedModal();
         }
 
         // ── Modale (UI Toolkit) – immer nur eines offen ──
@@ -224,7 +212,7 @@ namespace GustavosGame.Client
             bool open = !_allianceOpen;
             CloseModal();
             _allianceOpen = open;
-            if (_allianceOpen) { _game.AllianceRefreshNow(); _allyRebuildAt = Time.time + 0.7f; BuildAllianceModal(); }
+            if (_allianceOpen) { _game.AllianceRefreshNow(); BuildAllianceModal(); }
         }
 
         void ToggleEvent()
@@ -256,7 +244,7 @@ namespace GustavosGame.Client
             bool open = !_bossOpen;
             CloseModal();
             _bossOpen = open;
-            if (_bossOpen) { _game.BossRefresh(); _allyRebuildAt = Time.time + 0.6f; BuildBossModal(); }
+            if (_bossOpen) { _game.BossRefresh(); BuildBossModal(); }
         }
 
         void ToggleProfile()
@@ -276,12 +264,13 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style; cs.width = 460; SetBg(cs, GPanel); SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.borderTopColor = C("C9895A", 0.3f);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 22; cs.paddingBottom = 22;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var st = _game.ServerState;
@@ -360,7 +349,7 @@ namespace GustavosGame.Client
             if (_lbOpen)
             {
                 _nameDraft = _game.ServerState != null && _game.ServerState["name"] != null ? (string)_game.ServerState["name"] : "";
-                _game.LeaderboardRefresh(_lbBoard); _allyRebuildAt = Time.time + 0.6f; BuildLeaderboardModal();
+                _game.LeaderboardRefresh(_lbBoard); BuildLeaderboardModal();
             }
         }
 
@@ -380,6 +369,8 @@ namespace GustavosGame.Client
             _reportsOpen = false;
             _researchOpen = false;
             _profileOpen = false;
+            _progressionPanel = null; _dialogue = null; _dialogueGeneration++;
+            _chatScroll = null; _chatInput = null; _chatSend = null; _chatConnection = null;
             if (_navFlyout != null) { _navFlyout.style.display = DisplayStyle.None; _navHub = null; }
             if (_overlay != null) { _overlay.RemoveFromHierarchy(); _overlay = null; }
         }
@@ -393,7 +384,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -401,6 +392,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 14;
@@ -415,7 +407,11 @@ namespace GustavosGame.Client
 
             var scroll = MakeScroll(); scroll.style.flexGrow = 1; card.Add(scroll);
             var heroes = _game.ServerState != null ? _game.ServerState["heroes"] : null;
-            if (heroes != null) foreach (var h in heroes) scroll.Add(HeroRow(h));
+            if (heroes != null) foreach (var h in heroes)
+            {
+                scroll.Add(HeroRow(h));
+                if ((bool?)h["owned"] == true) AppendHeroProgression(scroll, h);
+            }
         }
 
         VisualElement HeroRow(JToken h)
@@ -474,7 +470,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -482,6 +478,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 14;
@@ -521,7 +518,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -529,6 +526,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 14;
@@ -615,7 +613,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -623,6 +621,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 14;
@@ -666,13 +665,14 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
             cs.width = 700; cs.maxHeight = Length.Percent(88);
             SetBg(cs, GPanel); SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var st = _game.ServerState;
@@ -788,7 +788,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -796,6 +796,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 14;
@@ -826,69 +827,8 @@ namespace GustavosGame.Client
             var attackRow = Row(); attackRow.style.marginTop = 14; attackRow.style.justifyContent = Justify.Center;
             if (energy < cost) attackRow.Add(MakeTag("Nicht genug Energie", C("E4573A")));
             else if (myMight <= 0) attackRow.Add(MakeTag("Keine Truppen zuhause", C("8B95A0")));
-            else { var atk = MakeButton("Angreifen  (-" + cost + " Energie)", () => { _game.BossAttack(); _allyRebuildAt = Time.time + 0.5f; }, true); atk.style.minWidth = 260; attackRow.Add(atk); }
+            else { var atk = MakeButton("Angreifen  (-" + cost + " Energie)", () => { _game.BossAttack(); }, true); atk.style.minWidth = 260; attackRow.Add(atk); }
             card.Add(attackRow);
-        }
-
-        void BuildChatModal()
-        {
-            if (_overlay != null) _overlay.RemoveFromHierarchy();
-            _overlay = new VisualElement();
-            var o = _overlay.style;
-            o.position = Position.Absolute; o.top = 0; o.bottom = 0; o.left = 0; o.right = 0;
-            o.backgroundColor = C("040507", 0.84f);
-            o.alignItems = Align.Center; o.justifyContent = Justify.Center;
-            _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
-
-            var card = new VisualElement();
-            var cs = card.style;
-            cs.width = 620; cs.height = Length.Percent(80);
-            SetBg(cs, GPanel);
-            SetRadius(cs, 16); SetBorder(cs, 1, Border);
-            cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
-            _overlay.Add(card);
-
-            var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 12;
-            var title = new Label("Chat"); title.style.color = C("A7E051"); title.style.fontSize = 26; title.style.unityFontStyleAndWeight = FontStyle.Bold; header.Add(title);
-            var conn = new Label(_game.ChatConnected ? "verbunden" : "offline"); conn.style.color = _game.ChatConnected ? C("A7E051") : C("E4573A"); conn.style.fontSize = 12; conn.style.marginLeft = 12; header.Add(conn);
-            var sp = new VisualElement(); sp.style.flexGrow = 1; header.Add(sp);
-            header.Add(MakeButton("Schließen", CloseModal, false));
-            card.Add(header);
-
-            var tabs = Row(); tabs.style.marginBottom = 10;
-            var tw = MakeButton("Welt", () => { _chatAlliance = false; BuildChatModal(); }, !_chatAlliance); tw.style.marginRight = 8; tabs.Add(tw);
-            tabs.Add(MakeButton("Allianz", () => { _chatAlliance = true; _game.JoinAllianceChat(); BuildChatModal(); }, _chatAlliance));
-            card.Add(tabs);
-
-            var scroll = MakeScroll(); scroll.style.flexGrow = 1; scroll.style.marginBottom = 10; card.Add(scroll);
-            if (_chatAlliance && !_game.AllianceChatReady)
-                scroll.Add(InfoLabel("Tritt einer Allianz bei, um den Allianz-Chat zu nutzen."));
-            else
-            {
-                var lines = _game.ChatLines(_chatAlliance);
-                if (lines.Length == 0) scroll.Add(InfoLabel(_chatAlliance ? "Noch keine Allianz-Nachrichten." : "Noch keine Welt-Nachrichten. Sei der Erste!"));
-                else foreach (var ln in lines)
-                {
-                    int sep = ln.IndexOf("|~|");
-                    string user = sep >= 0 ? ln.Substring(0, sep) : "?";
-                    string text = sep >= 0 ? ln.Substring(sep + 3) : ln;
-                    var mrow = Row(); mrow.style.alignItems = Align.FlexStart; mrow.style.marginBottom = 8;
-                    var mav = AvatarImg(Avatars.Player(user), 32); mav.style.marginRight = 10; mav.style.marginTop = 1; mrow.Add(mav);
-                    var body = new VisualElement(); body.style.flexGrow = 1;
-                    var un = new Label(user); un.style.color = Accent; un.style.fontSize = 13; un.style.unityFontStyleAndWeight = FontStyle.Bold; body.Add(un);
-                    var tx = new Label(text); tx.style.color = TextPrimary; tx.style.fontSize = 14; tx.style.whiteSpace = WhiteSpace.Normal; body.Add(tx);
-                    mrow.Add(body); scroll.Add(mrow);
-                }
-            }
-
-            var inputRow = Row(); inputRow.style.alignItems = Align.Center;
-            var tf = new TextField(); tf.value = _chatDraft; tf.RegisterValueChangedCallback(e => _chatDraft = e.newValue);
-            tf.style.flexGrow = 1; tf.style.marginRight = 10; tf.style.height = 40; inputRow.Add(tf);
-            bool canSend = _game.ChatConnected && (!_chatAlliance || _game.AllianceChatReady);
-            var send = MakeButton("Senden", () => { if (!string.IsNullOrEmpty(_chatDraft)) { _game.SendChat(_chatDraft, _chatAlliance); _chatDraft = ""; _refreshT = 1.1f; } }, canSend);
-            inputRow.Add(send);
-            card.Add(inputRow);
         }
 
         VisualElement SpPoolTag(string label, int minutes)
@@ -1074,7 +1014,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -1082,16 +1022,18 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             string mode = lb["mode"] != null ? (string)lb["mode"] : "";
             bool gather = mode == "gather";
+            bool explore = mode == "explore";
             bool pvpAtk = mode == "pvp";
             bool pvpDef = mode == "pvp_defense";
             bool win = lb["win"] != null && (bool)lb["win"];
 
             var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 14;
-            string titleTxt = gather ? "Sammeln abgeschlossen"
+            string titleTxt = explore ? "Erkundung abgeschlossen" : gather ? "Sammeln abgeschlossen"
                 : pvpAtk ? (win ? "Raid erfolgreich!" : "Raid gescheitert")
                 : pvpDef ? (win ? "Basis verteidigt!" : "Basis geplündert!")
                 : (win ? "Sieg!" : "Niederlage");
@@ -1101,7 +1043,7 @@ namespace GustavosGame.Client
             header.Add(title);
             string subTxt = pvpAtk ? ("gegen " + (lb["defenderName"] != null ? (string)lb["defenderName"] : "Überlebender"))
                 : pvpDef ? ("Angreifer: " + (lb["attackerName"] != null ? (string)lb["attackerName"] : "Unbekannt"))
-                : (!gather ? "Nest Stufe " + Ji(lb, "level") : "");
+                : explore ? (string)lb["name"] : mode == "campaign" ? (string)lb["factionName"] : (!gather ? "Nest Stufe " + Ji(lb, "level") : "");
             if (subTxt != "") { var sub = new Label(subTxt); sub.style.color = C("8B95A0"); sub.style.fontSize = 13; sub.style.marginLeft = 12; header.Add(sub); }
             var sp = new VisualElement(); sp.style.flexGrow = 1; header.Add(sp);
             if (pvpDef && lb["attackerId"] != null)
@@ -1114,7 +1056,11 @@ namespace GustavosGame.Client
             card.Add(header);
 
             var scroll = MakeScroll(); scroll.style.flexGrow = 1; card.Add(scroll);
-            if (gather)
+            if (explore)
+            {
+                AppendReward(scroll, lb["reward"]);
+            }
+            else if (gather)
             {
                 scroll.Add(PerkRow("Gesammelt", Ji(lb, "amount") + " " + ResName((string)lb["resType"])));
             }
@@ -1161,7 +1107,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -1169,6 +1115,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 12;
@@ -1224,7 +1171,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("08090B", 0.82f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -1232,6 +1179,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Hazard);
             cs.paddingLeft = 26; cs.paddingRight = 26; cs.paddingTop = 24; cs.paddingBottom = 24;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var title = new Label("Willkommen, Überlebender!"); title.style.color = Hazard; title.style.fontSize = 22; title.style.unityFontStyleAndWeight = FontStyle.Bold; card.Add(title);
@@ -1256,7 +1204,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -1264,6 +1212,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 12;
@@ -1276,8 +1225,8 @@ namespace GustavosGame.Client
 
             // Reiter: Macht / Zombie-Kills
             var tabs = Row(); tabs.style.marginBottom = 12;
-            var tPow = MakeButton("Macht", () => { _lbBoard = "power"; _game.LeaderboardRefresh("power"); _allyRebuildAt = Time.time + 0.5f; BuildLeaderboardModal(); }, _lbBoard == "power"); tPow.style.marginRight = 8; tabs.Add(tPow);
-            tabs.Add(MakeButton("Zombie-Kills", () => { _lbBoard = "kills"; _game.LeaderboardRefresh("kills"); _allyRebuildAt = Time.time + 0.5f; BuildLeaderboardModal(); }, _lbBoard == "kills"));
+            var tPow = MakeButton("Macht", () => { _lbBoard = "power"; _game.LeaderboardRefresh("power"); BuildLeaderboardModal(); }, _lbBoard == "power"); tPow.style.marginRight = 8; tabs.Add(tPow);
+            tabs.Add(MakeButton("Zombie-Kills", () => { _lbBoard = "kills"; _game.LeaderboardRefresh("kills"); BuildLeaderboardModal(); }, _lbBoard == "kills"));
             card.Add(tabs);
 
             // Namens-Editor (Personalisierung)
@@ -1285,7 +1234,7 @@ namespace GustavosGame.Client
             var nlab = new Label("Dein Name:"); nlab.style.color = C("8B95A0"); nlab.style.fontSize = 14; nlab.style.marginRight = 10; nameRow.Add(nlab);
             var ntf = new TextField(); ntf.value = _nameDraft; ntf.RegisterValueChangedCallback(e => _nameDraft = e.newValue);
             ntf.style.flexGrow = 1; ntf.style.marginRight = 10; ntf.style.height = 38; nameRow.Add(ntf);
-            nameRow.Add(MakeButton("Speichern", () => { _game.SetName(_nameDraft); _allyRebuildAt = Time.time + 0.8f; }, true));
+            nameRow.Add(MakeButton("Speichern", () => { _game.SetName(_nameDraft); }, true));
             card.Add(nameRow);
 
             // Frieden-Schild (community-freundlich: Schutz nur mit verdienten Tokens).
@@ -1302,7 +1251,7 @@ namespace GustavosGame.Client
                 if (opts != null) foreach (var op in opts)
                 {
                     int hrs = Ji(op, "hours"), cost = Ji(op, "cost");
-                    var b = MakeButton(hrs + "h (◆" + cost + ")", () => { _game.ActivateShield(hrs); _allyRebuildAt = Time.time + 0.5f; }, false);
+                    var b = MakeButton(hrs + "h (◆" + cost + ")", () => { _game.ActivateShield(hrs); }, false);
                     b.style.marginRight = 6; b.style.marginBottom = 4; shieldRow.Add(b);
                 }
                 card.Add(shieldRow);
@@ -1318,7 +1267,7 @@ namespace GustavosGame.Client
                     int[] amounts = { 10, 25 };
                     foreach (var a in amounts)
                     {
-                        var b = MakeButton("+" + a + " (" + tc + "/Stk)", () => { _game.BuildTraps(a); _allyRebuildAt = Time.time + 0.5f; }, false);
+                        var b = MakeButton("+" + a + " (" + tc + "/Stk)", () => { _game.BuildTraps(a); }, false);
                         b.style.marginRight = 6; b.style.marginBottom = 4; trapRow.Add(b);
                     }
                 }
@@ -1356,7 +1305,7 @@ namespace GustavosGame.Client
             string uid = r["userId"] != null ? (string)r["userId"] : null;
             if (!me && !string.IsNullOrEmpty(uid))
             {
-                var sBtn = MakeButton("Scout", () => { _game.ScoutPlayer(uid); _allyRebuildAt = Time.time + 0.6f; }, false);
+                var sBtn = MakeButton("Scout", () => { _game.ScoutPlayer(uid); }, false);
                 sBtn.style.marginRight = 6; sBtn.style.minWidth = 78; row.Add(sBtn);
                 var aBtn = MakeButton("Angreifen", () => { _game.AttackPlayer(uid); CloseModal(); }, true);
                 aBtn.style.minWidth = 108; row.Add(aBtn);
@@ -1388,7 +1337,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -1396,6 +1345,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 12;
@@ -1419,7 +1369,7 @@ namespace GustavosGame.Client
             {
                 var helpAllRow = Row(); helpAllRow.style.alignItems = Align.Center; helpAllRow.style.marginBottom = 8;
                 var hlab = new Label("Hilf allen Verbündeten mit einem Tap"); hlab.style.color = C("8B95A0"); hlab.style.fontSize = 13; hlab.style.flexGrow = 1; helpAllRow.Add(hlab);
-                helpAllRow.Add(MakeButton("Allen helfen", () => { _game.AllianceHelpAll(); _allyRebuildAt = Time.time + 0.8f; }, true));
+                helpAllRow.Add(MakeButton("Allen helfen", () => { _game.AllianceHelpAll(); }, true));
                 scroll.Add(helpAllRow);
             }
 
@@ -1433,7 +1383,7 @@ namespace GustavosGame.Client
                     scroll.Add(PerkRow("Stufe " + Ji(tech, "level"), "+" + Pct(tech, "bonus") + "% Produktion für alle"));
                     var dRow = Row(); dRow.style.alignItems = Align.Center; dRow.style.marginBottom = 12;
                     var pts = new Label(Ji(tech, "points") + " / " + Ji(tech, "next") + " Punkte zur nächsten Stufe"); pts.style.color = C("8B95A0"); pts.style.fontSize = 13; pts.style.flexGrow = 1; dRow.Add(pts);
-                    dRow.Add(MakeButton("Spenden (5000/5000)", () => { _game.AllianceDonate(); _allyRebuildAt = Time.time + 0.8f; }, true));
+                    dRow.Add(MakeButton("Spenden (5000/5000)", () => { _game.AllianceDonate(); }, true));
                     scroll.Add(dRow);
                 }
                 scroll.Add(SectionLabel("Deine Allianz"));
@@ -1444,7 +1394,7 @@ namespace GustavosGame.Client
                 scroll.Add(SectionLabel("Mitglieder  ·  hilf beim Bauen"));
                 var members = info["memberList"];
                 if (members != null) foreach (var m in members) scroll.Add(AllianceMemberRow(m));
-                var leave = MakeButton("Allianz verlassen", () => { _game.AllianceLeaveNow(); _allyRebuildAt = Time.time + 0.8f; }, false);
+                var leave = MakeButton("Allianz verlassen", () => { _game.AllianceLeaveNow(); }, false);
                 leave.style.marginTop = 12; scroll.Add(leave);
             }
             else
@@ -1454,7 +1404,7 @@ namespace GustavosGame.Client
                 var tf = new TextField(); tf.value = _allyDraft; tf.RegisterValueChangedCallback(e => _allyDraft = e.newValue);
                 tf.style.flexGrow = 1; tf.style.marginRight = 10; tf.style.height = 40;
                 createRow.Add(tf);
-                createRow.Add(MakeButton("Gründen", () => { _game.AllianceCreateNow(_allyDraft); _allyRebuildAt = Time.time + 0.8f; }, true));
+                createRow.Add(MakeButton("Gründen", () => { _game.AllianceCreateNow(_allyDraft); }, true));
                 scroll.Add(createRow);
 
                 scroll.Add(SectionLabel("Allianzen beitreten"));
@@ -1485,15 +1435,15 @@ namespace GustavosGame.Client
                 string uid = (string)m["userId"];
                 if (hasBuild)
                 {
-                    var help = MakeButton("Helfen", () => { _game.AllianceHelp(uid); _allyRebuildAt = Time.time + 0.8f; }, true);
+                    var help = MakeButton("Helfen", () => { _game.AllianceHelp(uid); }, true);
                     help.style.minWidth = 92; help.style.marginLeft = 6; row.Add(help);
                 }
                 // Verstärken: 50% der Heimtruppen zum Verbündeten (verteidigen dessen Basis mit).
-                var reinf = MakeButton("Verstärken", () => { _game.Reinforce(uid, 0.5f); _allyRebuildAt = Time.time + 0.8f; }, false);
+                var reinf = MakeButton("Verstärken", () => { _game.Reinforce(uid, 0.5f); }, false);
                 reinf.style.minWidth = 108; reinf.style.marginLeft = 6; row.Add(reinf);
                 if (myReinf > 0)
                 {
-                    var recall = MakeButton("Zurückrufen", () => { _game.RecallReinforcement(uid); _allyRebuildAt = Time.time + 0.8f; }, false);
+                    var recall = MakeButton("Zurückrufen", () => { _game.RecallReinforcement(uid); }, false);
                     recall.style.minWidth = 116; recall.style.marginLeft = 6; row.Add(recall);
                 }
             }
@@ -1513,7 +1463,7 @@ namespace GustavosGame.Client
             nameRow.Add(Chip(Ji(g, "members") + "/" + Ji(g, "maxCount")));
             left.Add(nameRow);
             row.Add(left);
-            var join = MakeButton("Beitreten", () => { _game.AllianceJoinNow((string)g["id"]); _allyRebuildAt = Time.time + 0.8f; }, true);
+            var join = MakeButton("Beitreten", () => { _game.AllianceJoinNow((string)g["id"]); }, true);
             join.style.marginLeft = 12; join.style.minWidth = 130;
             row.Add(join);
             return row;
@@ -1535,7 +1485,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -1543,6 +1493,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var st = _game.ServerState;
@@ -1710,7 +1661,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -1718,6 +1669,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var header = Row(); header.style.alignItems = Align.Center; header.style.marginBottom = 14;
@@ -1791,7 +1743,7 @@ namespace GustavosGame.Client
             o.backgroundColor = C("040507", 0.84f);
             o.alignItems = Align.Center; o.justifyContent = Justify.Center;
             _overlay.RegisterCallback<ClickEvent>(e => { if (e.target == _overlay) CloseModal(); });
-            _doc.rootVisualElement.Add(_overlay);
+            UiRoot.Add(_overlay);
 
             var card = new VisualElement();
             var cs = card.style;
@@ -1799,6 +1751,7 @@ namespace GustavosGame.Client
             SetBg(cs, GPanel);
             SetRadius(cs, 16); SetBorder(cs, 1, Border);
             cs.paddingLeft = 24; cs.paddingRight = 24; cs.paddingTop = 20; cs.paddingBottom = 20;
+            card.style.maxWidth = Length.Percent(96);
             _overlay.Add(card);
 
             var st = _game.ServerState;
@@ -1836,7 +1789,7 @@ namespace GustavosGame.Client
             var cr = st != null ? st["vipChestReward"] : null;
             if (cr != null) { var rl = new Label("◆ " + Ji(cr, "tokens") + " Tokens  ·  Speedup " + Ji(cr, "speedup") + " min  ·  +Rohstoffe"); rl.style.color = C("63B4D4"); rl.style.fontSize = 13; rl.style.marginTop = 4; cleft.Add(rl); }
             chestRow.Add(cleft);
-            if (chestAvail) chestRow.Add(MakeButton("Öffnen", () => { _game.ClaimVipChest(); _allyRebuildAt = Time.time + 0.4f; BuildVipModal(); }, true));
+            if (chestAvail) chestRow.Add(MakeButton("Öffnen", () => { _game.ClaimVipChest(); BuildVipModal(); }, true));
             else chestRow.Add(MakeTag("Morgen wieder", C("8B95A0")));
             card.Add(chestRow);
 
@@ -2039,8 +1992,7 @@ namespace GustavosGame.Client
             if (_buildPanel == null) return;
             var t = _game.SelTag;
             if (t == null || _game.InWorldMode) { _buildPanel.style.display = DisplayStyle.None; _lastSelTag = null; return; }
-            _buildRefreshT += Time.deltaTime;
-            if (t != _lastSelTag || _buildRefreshT > 0.5f) { _lastSelTag = t; _buildRefreshT = 0f; RebuildBuildPanel(t); _buildPanel.style.display = DisplayStyle.Flex; }
+            if (t != _lastSelTag || _buildStateVersion != _game.StateVersion) { _lastSelTag = t; _buildStateVersion = _game.StateVersion; RebuildBuildPanel(t); _buildPanel.style.display = DisplayStyle.Flex; }
         }
 
         void RebuildBuildPanel(BuildingTag t)
@@ -2244,11 +2196,17 @@ namespace GustavosGame.Client
 
         void Build()
         {
-            var root = _doc.rootVisualElement;
-            root.Clear();
+            var documentRoot = _doc.rootVisualElement;
+            documentRoot.Clear();
+            documentRoot.pickingMode = PickingMode.Ignore;
+            _safeRoot = new VisualElement { name = "safe-area", pickingMode = PickingMode.Ignore };
+            _safeRoot.style.position = Position.Absolute;
+            documentRoot.Add(_safeRoot);
+            var root = _safeRoot;
             root.pickingMode = PickingMode.Ignore;   // 3D-Klicks durchlassen, außer auf UI-Elementen
 
             BuildTopHud(root);
+            BuildConnectionNotice(root);
 
             // Nicht-modales Gebäude-Detailpanel (unten rechts) – gesteuert über die 3D-Auswahl.
             _buildPanel = new VisualElement();
@@ -2322,11 +2280,14 @@ namespace GustavosGame.Client
             AddHub(nav, "Krieg", C("E4573A"), fly =>
             {
                 fly.Add(SubNav("Zombies angreifen", C("E4573A"), () => ToggleCombat()));
+                fly.Add(SubNav("Kampagne", C("E4573A"), () => OpenProgression("campaign")));
                 fly.Add(SubNav("Weltboss", C("E4573A"), () => ToggleBoss()));
                 fly.Add(SubNav("Helden", C("F2A93B"), () => ToggleHero()));
             });
             AddHub(nav, "Fortschritt", C("A7E051"), fly =>
             {
+                fly.Add(SubNav("Story & Stadt", C("A7E051"), () => OpenProgression("city")));
+                fly.Add(SubNav("Erkundung", C("63B4D4"), () => OpenProgression("explore")));
                 fly.Add(SubNav("Aufgaben", C("F2A93B"), () => ToggleQuest()));
                 fly.Add(SubNav("Forschung", C("63B4D4"), () => ToggleResearch()));
                 fly.Add(SubNav("Events", C("A7E051"), () => ToggleEvent()));

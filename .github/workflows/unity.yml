@@ -1,0 +1,37 @@
+name: Unity licensed runner (manual)
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Development player target (requires installed module)
+        required: true
+        default: StandaloneWindows64
+        type: choice
+        options: [StandaloneWindows64, Android, iOS]
+permissions:
+  contents: read
+jobs:
+  unity:
+    # Operator-managed, licensed runner. No license credentials are committed or auto-created.
+    # Use a macOS runner with the same label for iOS export/signing downstream.
+    runs-on: [self-hosted, unity-6000.5]
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: EditMode tests
+        shell: pwsh
+        run: ./scripts/unity.ps1 -Mode Test
+      - name: Development player
+        shell: pwsh
+        env:
+          GAME_BUILD_TARGET: ${{ inputs.target }}
+        run: ./scripts/unity.ps1 -Mode Build -Target $env:GAME_BUILD_TARGET
+      - name: Preserve build and test evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: unity-${{ inputs.target }}
+          path: |
+            Codebereich/Client/Logs/
+            Codebereich/Client/Builds/
+          if-no-files-found: warn
