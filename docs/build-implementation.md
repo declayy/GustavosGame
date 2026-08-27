@@ -49,7 +49,7 @@ python -m unittest discover -s scripts/tests -v
 ```
 
 Im Nakama-Verzeichnis: `npm ci --ignore-scripts --no-audit --no-fund`, dann `npm test`.
-`npm test` umfasst aktuell 42 synthetische Regressionen. Zusätzlich kann die offizielle
+`npm test` umfasst aktuell 43 synthetische Regressionen. Zusätzlich kann die offizielle
 Nakama-3.26-Binärdatei die erzeugte Runtime ohne Datenbank prüfen:
 `build/tools/nakama/nakama.exe check --runtime.path ./build`.
 `check.ps1` startet keine echten Spielserver. Die Legacy-Tests starten kurzlebige
