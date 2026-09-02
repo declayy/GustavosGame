@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "expected": {
+    "terrain": 4,
+    "zombies": 10,
+    "champions": 7,
+    "buildings": 170,
+    "baseExterior": 30,
+    "units": 30,
+    "legacyResourceIcons": 11,
+    "legacyPlayerAvatarVariants": 8
+  },
+  "actual": {
+    "terrain": 4,
+    "zombies": 10,
+    "champions": 7,
+    "buildings": 170,
+    "baseExterior": 30,
+    "units": 30,
+    "legacyResourceIcons": 11,
+    "legacyPlayerAvatarVariants": 8
+  },
+  "missingByCount": {
+    "terrain": 0,
+    "zombies": 0,
+    "champions": 0,
+    "buildings": 0,
+    "baseExterior": 0,
+    "units": 0,
+    "legacyResourceIcons": 0,
+    "legacyPlayerAvatarVariants": 0
+  },
+  "gaps": [
+    {
+      "id": "world-resource-fields",
+      "status": "integrated-pending-runtime",
+      "reason": "Resource field slabs now use the generated terrain materials; native props remain intentionally low-cost."
+    },
+    {
+      "id": "marching-unit-world-sprites",
+      "status": "integrated-pending-runtime",
+      "reason": "Marsch units now use the production Infantry sprite with fixed IsoFacing; class composition remains gameplay data."
+    },
+    {
+      "id": "ui-art-and-icons",
+      "status": "integrated-pending-runtime",
+      "reason": "ModernUI now uses the generated AshEarth material backdrop and an Apocalypse/UI icon override path while preserving all existing actions."
+    },
+    {
+      "id": "construction-selection-fx",
+      "status": "integrated-pending-runtime",
+      "reason": "Selection uses the Ember/teal grounded marker and build panel; Unity visual smoke test remains pending."
+    },
+    {
+      "id": "unity-runtime",
+      "status": "blocked-by-environment",
+      "reason": "Unity 6000.5 editor is not installed on this machine; file checks cannot prove import/render behavior."
+    }
+  ],
+  "authLicenseTouched": false,
+  "runtimeVerified": false,
+  "qualityGate": "blocked-by-units-buildings",
+  "qualityGrades": {
+    "Base-Außenansichten": "B-",
+    "Gebäude T1-T10": "C",
+    "Units": "D",
+    "Zombies": "A-",
+    "Champions": "A-",
+    "Terrain": "B+"
+  }
+}

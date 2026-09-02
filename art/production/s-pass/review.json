@@ -1,0 +1,1502 @@
+{
+  "schema": 1,
+  "targetQuality": "S",
+  "qualityApproved": 0,
+  "runtimeVerified": false,
+  "protectedChanges": [],
+  "candidates": [
+    {
+      "id": "BaseExterior_front_gate_t1",
+      "tier": 1,
+      "variant": "front_gate",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 0,
+      "runtimeVerified": false,
+      "meshObjects": 1555,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6340804696083069
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.2199997901916504,
+        "support": 1.7975423336029053
+      },
+      "sourceBlendSha256": "b768d1d91f02b26d685dbc0cf4df084fdf91371317fc1602c6a3b1944db7b663",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "c84d74126ce140a6eb2605e4049a6272e421ca85d2a7af1b7ef54c920bec5b9d",
+      "milestone": "Kommandobunker",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "c84d74126ce140a6eb2605e4049a6272e421ca85d2a7af1b7ef54c920bec5b9d",
+      "bytes": 2861436,
+      "errors": [],
+      "bounds": [
+        139,
+        786,
+        1909,
+        1944
+      ],
+      "contentHeight": 1158,
+      "transparentPixels": 3176913,
+      "path": "art/production/s-pass/native/BaseExterior_front_gate_t1.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_left_flank_t1",
+      "tier": 1,
+      "variant": "left_flank",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 90,
+      "runtimeVerified": false,
+      "meshObjects": 1555,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04096190631389618,
+        0.9318248629570007,
+        0.6340804696083069
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.2199997901916504,
+        "support": 1.7975423336029053
+      },
+      "sourceBlendSha256": "b768d1d91f02b26d685dbc0cf4df084fdf91371317fc1602c6a3b1944db7b663",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "9fd67b0c4212723216877213705907e5807003e8ba35494cc39a484a5e269003",
+      "milestone": "Kommandobunker",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "9fd67b0c4212723216877213705907e5807003e8ba35494cc39a484a5e269003",
+      "bytes": 2835052,
+      "errors": [],
+      "bounds": [
+        139,
+        786,
+        1909,
+        1944
+      ],
+      "contentHeight": 1158,
+      "transparentPixels": 3178354,
+      "path": "art/production/s-pass/native/BaseExterior_left_flank_t1.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_rear_service_t1",
+      "tier": 1,
+      "variant": "rear_service",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 180,
+      "runtimeVerified": false,
+      "meshObjects": 1555,
+      "frameBounds": [
+        0.06817511469125748,
+        0.04116092622280121,
+        0.9318248629570007,
+        0.6340804696083069
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.2199997901916504,
+        "support": 1.7975423336029053
+      },
+      "sourceBlendSha256": "b768d1d91f02b26d685dbc0cf4df084fdf91371317fc1602c6a3b1944db7b663",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "0fbb867385e96361457e2047fc73622e76243d7cbbe50b656dad3d94cf2f420c",
+      "milestone": "Kommandobunker",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "0fbb867385e96361457e2047fc73622e76243d7cbbe50b656dad3d94cf2f420c",
+      "bytes": 2742866,
+      "errors": [],
+      "bounds": [
+        139,
+        786,
+        1909,
+        1944
+      ],
+      "contentHeight": 1158,
+      "transparentPixels": 3170950,
+      "path": "art/production/s-pass/native/BaseExterior_rear_service_t1.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_front_gate_t2",
+      "tier": 2,
+      "variant": "front_gate",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 0,
+      "runtimeVerified": false,
+      "meshObjects": 1587,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6366379857063293
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.3400001525878906,
+        "support": 1.82454252243042
+      },
+      "sourceBlendSha256": "778bd1bac1032cee7cdf2dc1e3eb41f036519d835a0f7ab540627afdf4dd5ae0",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "092a49af80a7b99d01501ca2481bc922025160ebcacb6f731d420ddf90e6d954",
+      "milestone": "Gepanzerter Zugang",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "092a49af80a7b99d01501ca2481bc922025160ebcacb6f731d420ddf90e6d954",
+      "bytes": 2889440,
+      "errors": [],
+      "bounds": [
+        139,
+        780,
+        1909,
+        1944
+      ],
+      "contentHeight": 1164,
+      "transparentPixels": 3160516,
+      "path": "art/production/s-pass/native/BaseExterior_front_gate_t2.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_left_flank_t2",
+      "tier": 2,
+      "variant": "left_flank",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 90,
+      "runtimeVerified": false,
+      "meshObjects": 1587,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04096190631389618,
+        0.9318248629570007,
+        0.6366379261016846
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.3400001525878906,
+        "support": 1.82454252243042
+      },
+      "sourceBlendSha256": "778bd1bac1032cee7cdf2dc1e3eb41f036519d835a0f7ab540627afdf4dd5ae0",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "471bfca3a267c11568cad9c8f0272e2618b8775f6a60c4d227af8d1e418981e3",
+      "milestone": "Gepanzerter Zugang",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "471bfca3a267c11568cad9c8f0272e2618b8775f6a60c4d227af8d1e418981e3",
+      "bytes": 2852133,
+      "errors": [],
+      "bounds": [
+        139,
+        780,
+        1909,
+        1944
+      ],
+      "contentHeight": 1164,
+      "transparentPixels": 3161950,
+      "path": "art/production/s-pass/native/BaseExterior_left_flank_t2.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_rear_service_t2",
+      "tier": 2,
+      "variant": "rear_service",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 180,
+      "runtimeVerified": false,
+      "meshObjects": 1587,
+      "frameBounds": [
+        0.06817511469125748,
+        0.04116092622280121,
+        0.9318248629570007,
+        0.6366379261016846
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.3400001525878906,
+        "support": 1.82454252243042
+      },
+      "sourceBlendSha256": "778bd1bac1032cee7cdf2dc1e3eb41f036519d835a0f7ab540627afdf4dd5ae0",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "81650f8844d918aff0559f9d5df7488a7432e2de380873ec874f5486b7e0bf88",
+      "milestone": "Gepanzerter Zugang",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "81650f8844d918aff0559f9d5df7488a7432e2de380873ec874f5486b7e0bf88",
+      "bytes": 2758625,
+      "errors": [],
+      "bounds": [
+        139,
+        780,
+        1909,
+        1944
+      ],
+      "contentHeight": 1164,
+      "transparentPixels": 3155319,
+      "path": "art/production/s-pass/native/BaseExterior_rear_service_t2.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_front_gate_t3",
+      "tier": 3,
+      "variant": "front_gate",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 0,
+      "runtimeVerified": false,
+      "meshObjects": 1648,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6480295062065125
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.9000000953674316,
+        "support": 1.8515424728393555
+      },
+      "sourceBlendSha256": "86060a94aad8f5b402ba1e2ae161670acd3c842c10b2bc7830bbd35c09e98818",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "63c74bc1cfd746a07c57a26ac68636dca1998c695a41715c0945a7b996ef0e6a",
+      "milestone": "Einsatzzentrale",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "63c74bc1cfd746a07c57a26ac68636dca1998c695a41715c0945a7b996ef0e6a",
+      "bytes": 2942438,
+      "errors": [],
+      "bounds": [
+        139,
+        722,
+        1909,
+        1944
+      ],
+      "contentHeight": 1222,
+      "transparentPixels": 3123616,
+      "path": "art/production/s-pass/native/BaseExterior_front_gate_t3.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_left_flank_t3",
+      "tier": 3,
+      "variant": "left_flank",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 90,
+      "runtimeVerified": false,
+      "meshObjects": 1648,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04096190631389618,
+        0.9318248629570007,
+        0.6480295062065125
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.9000000953674316,
+        "support": 1.8515424728393555
+      },
+      "sourceBlendSha256": "86060a94aad8f5b402ba1e2ae161670acd3c842c10b2bc7830bbd35c09e98818",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "fcb980b7db4bd679074b8839defa1790034a8e5bfbbe420f3f97311db62b4162",
+      "milestone": "Einsatzzentrale",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "fcb980b7db4bd679074b8839defa1790034a8e5bfbbe420f3f97311db62b4162",
+      "bytes": 2932996,
+      "errors": [],
+      "bounds": [
+        139,
+        722,
+        1909,
+        1944
+      ],
+      "contentHeight": 1222,
+      "transparentPixels": 3125465,
+      "path": "art/production/s-pass/native/BaseExterior_left_flank_t3.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_rear_service_t3",
+      "tier": 3,
+      "variant": "rear_service",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 180,
+      "runtimeVerified": false,
+      "meshObjects": 1648,
+      "frameBounds": [
+        0.06817511469125748,
+        0.04116092622280121,
+        0.9318248629570007,
+        0.639195442199707
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.9000000953674316,
+        "support": 1.8515424728393555
+      },
+      "sourceBlendSha256": "86060a94aad8f5b402ba1e2ae161670acd3c842c10b2bc7830bbd35c09e98818",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "c46f028d777a8ead6480eb452f850bb8a500635c4ad44eff82b320c7f1a66f20",
+      "milestone": "Einsatzzentrale",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "c46f028d777a8ead6480eb452f850bb8a500635c4ad44eff82b320c7f1a66f20",
+      "bytes": 2775227,
+      "errors": [],
+      "bounds": [
+        139,
+        775,
+        1909,
+        1944
+      ],
+      "contentHeight": 1169,
+      "transparentPixels": 3133145,
+      "path": "art/production/s-pass/native/BaseExterior_rear_service_t3.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_front_gate_t4",
+      "tier": 4,
+      "variant": "front_gate",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 0,
+      "runtimeVerified": false,
+      "meshObjects": 1636,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6688682436943054
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.119999885559082,
+        "support": 1.8785425424575806
+      },
+      "sourceBlendSha256": "5c6aa120177f464b3b3f730daaac2b6ed02c7c38734139e2796cc33c58064390",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "a968b8dd5e526bd44e7720fa8909682a0166526154957799e1b2c26ba74586a9",
+      "milestone": "Torhaus und Turmkabinen",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "a968b8dd5e526bd44e7720fa8909682a0166526154957799e1b2c26ba74586a9",
+      "bytes": 2944717,
+      "errors": [],
+      "bounds": [
+        139,
+        679,
+        1909,
+        1944
+      ],
+      "contentHeight": 1265,
+      "transparentPixels": 3099131,
+      "path": "art/production/s-pass/native/BaseExterior_front_gate_t4.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_left_flank_t4",
+      "tier": 4,
+      "variant": "left_flank",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 90,
+      "runtimeVerified": false,
+      "meshObjects": 1636,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04096190631389618,
+        0.9318248629570007,
+        0.6688682436943054
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.119999885559082,
+        "support": 1.8785425424575806
+      },
+      "sourceBlendSha256": "5c6aa120177f464b3b3f730daaac2b6ed02c7c38734139e2796cc33c58064390",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "acb2b81144a670e8018c193c4c01a97ce7953b73c3322daf18166228a1f42e73",
+      "milestone": "Torhaus und Turmkabinen",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "acb2b81144a670e8018c193c4c01a97ce7953b73c3322daf18166228a1f42e73",
+      "bytes": 2947319,
+      "errors": [],
+      "bounds": [
+        139,
+        679,
+        1909,
+        1944
+      ],
+      "contentHeight": 1265,
+      "transparentPixels": 3100072,
+      "path": "art/production/s-pass/native/BaseExterior_left_flank_t4.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_rear_service_t4",
+      "tier": 4,
+      "variant": "rear_service",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 180,
+      "runtimeVerified": false,
+      "meshObjects": 1636,
+      "frameBounds": [
+        0.06817511469125748,
+        0.04116092622280121,
+        0.9318248629570007,
+        0.6417528986930847
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.119999885559082,
+        "support": 1.8785425424575806
+      },
+      "sourceBlendSha256": "5c6aa120177f464b3b3f730daaac2b6ed02c7c38734139e2796cc33c58064390",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "d8aad745e6667dfa6e28dd70299bdfed4fffac15bec9b08348cb1f46755f38ed",
+      "milestone": "Torhaus und Turmkabinen",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "d8aad745e6667dfa6e28dd70299bdfed4fffac15bec9b08348cb1f46755f38ed",
+      "bytes": 2830458,
+      "errors": [],
+      "bounds": [
+        139,
+        770,
+        1909,
+        1944
+      ],
+      "contentHeight": 1174,
+      "transparentPixels": 3078199,
+      "path": "art/production/s-pass/native/BaseExterior_rear_service_t4.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_front_gate_t5",
+      "tier": 5,
+      "variant": "front_gate",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 0,
+      "runtimeVerified": false,
+      "meshObjects": 1736,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6783403754234314
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.21999979019165,
+        "support": 1.9055424928665161
+      },
+      "sourceBlendSha256": "81ed832e7429805da5cd9026febc539a2d7b847ea8464b8e32be8a3ff4ab0a1a",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "3e0466fb3dda8915f76fc7d9d206fe7e7b8e7c7165ce63e37dd768fc2ec49871",
+      "milestone": "Verstärkte Außenlinie",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "3e0466fb3dda8915f76fc7d9d206fe7e7b8e7c7165ce63e37dd768fc2ec49871",
+      "bytes": 2959599,
+      "errors": [],
+      "bounds": [
+        139,
+        660,
+        1909,
+        1944
+      ],
+      "contentHeight": 1284,
+      "transparentPixels": 3080703,
+      "path": "art/production/s-pass/native/BaseExterior_front_gate_t5.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_left_flank_t5",
+      "tier": 5,
+      "variant": "left_flank",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 90,
+      "runtimeVerified": false,
+      "meshObjects": 1736,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04096190631389618,
+        0.9318248629570007,
+        0.6783403754234314
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.21999979019165,
+        "support": 1.9055424928665161
+      },
+      "sourceBlendSha256": "81ed832e7429805da5cd9026febc539a2d7b847ea8464b8e32be8a3ff4ab0a1a",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "28d00456114b32e0ceee920acd3fd8a622228150bdcc2989f7ab1290e26c0e40",
+      "milestone": "Verstärkte Außenlinie",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "28d00456114b32e0ceee920acd3fd8a622228150bdcc2989f7ab1290e26c0e40",
+      "bytes": 2948701,
+      "errors": [],
+      "bounds": [
+        139,
+        660,
+        1909,
+        1944
+      ],
+      "contentHeight": 1284,
+      "transparentPixels": 3081564,
+      "path": "art/production/s-pass/native/BaseExterior_left_flank_t5.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_rear_service_t5",
+      "tier": 5,
+      "variant": "rear_service",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 180,
+      "runtimeVerified": false,
+      "meshObjects": 1736,
+      "frameBounds": [
+        0.06817511469125748,
+        0.04116092622280121,
+        0.9318248629570007,
+        0.6443104147911072
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.21999979019165,
+        "support": 1.9055424928665161
+      },
+      "sourceBlendSha256": "81ed832e7429805da5cd9026febc539a2d7b847ea8464b8e32be8a3ff4ab0a1a",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "e032f7bf367ed29c6e70d819049160b777a250b3c086071ceadb8dddbaf0a56e",
+      "milestone": "Verstärkte Außenlinie",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "e032f7bf367ed29c6e70d819049160b777a250b3c086071ceadb8dddbaf0a56e",
+      "bytes": 2912826,
+      "errors": [],
+      "bounds": [
+        139,
+        765,
+        1909,
+        1944
+      ],
+      "contentHeight": 1179,
+      "transparentPixels": 3057299,
+      "path": "art/production/s-pass/native/BaseExterior_rear_service_t5.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_front_gate_t6",
+      "tier": 6,
+      "variant": "front_gate",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 0,
+      "runtimeVerified": false,
+      "meshObjects": 1817,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6878125667572021
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.320000171661377,
+        "support": 1.9325424432754517
+      },
+      "sourceBlendSha256": "288beb550efa7358f5a9224540303ff2236bfc2f0f3be31b9b7397b2adddd487",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "50b8aee6dfd0cbfe4fcc0b480bcc420bd575f53fe084f1a8aa71b74a62776ef5",
+      "milestone": "HQ-Seitenbastionen",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "50b8aee6dfd0cbfe4fcc0b480bcc420bd575f53fe084f1a8aa71b74a62776ef5",
+      "bytes": 2960703,
+      "errors": [],
+      "bounds": [
+        139,
+        640,
+        1909,
+        1944
+      ],
+      "contentHeight": 1304,
+      "transparentPixels": 3063240,
+      "path": "art/production/s-pass/native/BaseExterior_front_gate_t6.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_left_flank_t6",
+      "tier": 6,
+      "variant": "left_flank",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 90,
+      "runtimeVerified": false,
+      "meshObjects": 1817,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04096190631389618,
+        0.9318248629570007,
+        0.6878125667572021
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.320000171661377,
+        "support": 1.9325424432754517
+      },
+      "sourceBlendSha256": "288beb550efa7358f5a9224540303ff2236bfc2f0f3be31b9b7397b2adddd487",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "0a51adc7ce46ec24517a6263bb395d9f7035edc454d1c9ca2a8e1e84f4d061c6",
+      "milestone": "HQ-Seitenbastionen",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "0a51adc7ce46ec24517a6263bb395d9f7035edc454d1c9ca2a8e1e84f4d061c6",
+      "bytes": 2989048,
+      "errors": [],
+      "bounds": [
+        139,
+        641,
+        1909,
+        1944
+      ],
+      "contentHeight": 1303,
+      "transparentPixels": 3063896,
+      "path": "art/production/s-pass/native/BaseExterior_left_flank_t6.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_rear_service_t6",
+      "tier": 6,
+      "variant": "rear_service",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 180,
+      "runtimeVerified": false,
+      "meshObjects": 1817,
+      "frameBounds": [
+        0.06817511469125748,
+        0.04116092622280121,
+        0.9318248629570007,
+        0.6468678712844849
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.320000171661377,
+        "support": 1.9325424432754517
+      },
+      "sourceBlendSha256": "288beb550efa7358f5a9224540303ff2236bfc2f0f3be31b9b7397b2adddd487",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "fa88eda92eefe418b6653e914fe9bd30a46475e3c0126f1aa8243279d432b9cc",
+      "milestone": "HQ-Seitenbastionen",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "fa88eda92eefe418b6653e914fe9bd30a46475e3c0126f1aa8243279d432b9cc",
+      "bytes": 2926530,
+      "errors": [],
+      "bounds": [
+        139,
+        751,
+        1909,
+        1944
+      ],
+      "contentHeight": 1193,
+      "transparentPixels": 3039366,
+      "path": "art/production/s-pass/native/BaseExterior_rear_service_t6.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_front_gate_t7",
+      "tier": 7,
+      "variant": "front_gate",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 0,
+      "runtimeVerified": false,
+      "meshObjects": 1847,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6972846984863281
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.420000076293945,
+        "support": 1.9595425128936768
+      },
+      "sourceBlendSha256": "e25e5f0ed7dfeef3ac7052d67b19851dbcca73c357f2da122480b8a069b48093",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "55ef83e92cef3cef2f4f4b833e1322d2d2bd8ef60a937e61e2d8fd94d7d1ac4d",
+      "milestone": "Energie- und Sensoranlage",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "55ef83e92cef3cef2f4f4b833e1322d2d2bd8ef60a937e61e2d8fd94d7d1ac4d",
+      "bytes": 2969002,
+      "errors": [],
+      "bounds": [
+        139,
+        621,
+        1909,
+        1944
+      ],
+      "contentHeight": 1323,
+      "transparentPixels": 3046842,
+      "path": "art/production/s-pass/native/BaseExterior_front_gate_t7.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_left_flank_t7",
+      "tier": 7,
+      "variant": "left_flank",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 90,
+      "runtimeVerified": false,
+      "meshObjects": 1847,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04096190631389618,
+        0.9318248629570007,
+        0.6972846984863281
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.420000076293945,
+        "support": 1.9595425128936768
+      },
+      "sourceBlendSha256": "e25e5f0ed7dfeef3ac7052d67b19851dbcca73c357f2da122480b8a069b48093",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "b3f41fd42e8bf49889cdee1539070eb278457e653e8e4d270b54337f05544600",
+      "milestone": "Energie- und Sensoranlage",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "b3f41fd42e8bf49889cdee1539070eb278457e653e8e4d270b54337f05544600",
+      "bytes": 2999219,
+      "errors": [],
+      "bounds": [
+        139,
+        621,
+        1909,
+        1944
+      ],
+      "contentHeight": 1323,
+      "transparentPixels": 3047487,
+      "path": "art/production/s-pass/native/BaseExterior_left_flank_t7.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_rear_service_t7",
+      "tier": 7,
+      "variant": "rear_service",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 180,
+      "runtimeVerified": false,
+      "meshObjects": 1847,
+      "frameBounds": [
+        0.06817511469125748,
+        0.04116092622280121,
+        0.9318248629570007,
+        0.6494253277778625
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.420000076293945,
+        "support": 1.9595425128936768
+      },
+      "sourceBlendSha256": "e25e5f0ed7dfeef3ac7052d67b19851dbcca73c357f2da122480b8a069b48093",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "160a2f39131d3db0edde48dcec8b52b6f08dd14ea2522e0a6cce4a5588d3574a",
+      "milestone": "Energie- und Sensoranlage",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "160a2f39131d3db0edde48dcec8b52b6f08dd14ea2522e0a6cce4a5588d3574a",
+      "bytes": 2937806,
+      "errors": [],
+      "bounds": [
+        139,
+        732,
+        1909,
+        1944
+      ],
+      "contentHeight": 1212,
+      "transparentPixels": 3022031,
+      "path": "art/production/s-pass/native/BaseExterior_rear_service_t7.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_front_gate_t8",
+      "tier": 8,
+      "variant": "front_gate",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 0,
+      "runtimeVerified": false,
+      "meshObjects": 1881,
+      "frameBounds": [
+        0.0706004872918129,
+        0.04236145690083504,
+        0.9293994903564453,
+        0.7067568302154541
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.519999980926514,
+        "support": 2.2269999980926514
+      },
+      "sourceBlendSha256": "afd490e6b31aaf904c36c32fbf0a1d550c3f6ab372fa1aaa4638233868b162bc",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "c60d2a1e0ba09131e562fd47d8f9621facc66b4a6d7eb0188880e6a391e32860",
+      "milestone": "Schwere Kommandoschultern",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "c60d2a1e0ba09131e562fd47d8f9621facc66b4a6d7eb0188880e6a391e32860",
+      "bytes": 2970828,
+      "errors": [],
+      "bounds": [
+        145,
+        602,
+        1903,
+        1944
+      ],
+      "contentHeight": 1342,
+      "transparentPixels": 2995877,
+      "path": "art/production/s-pass/native/BaseExterior_front_gate_t8.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_left_flank_t8",
+      "tier": 8,
+      "variant": "left_flank",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 90,
+      "runtimeVerified": false,
+      "meshObjects": 1881,
+      "frameBounds": [
+        0.0706004872918129,
+        0.04096190631389618,
+        0.9293994903564453,
+        0.7067568302154541
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.519999980926514,
+        "support": 2.2269999980926514
+      },
+      "sourceBlendSha256": "afd490e6b31aaf904c36c32fbf0a1d550c3f6ab372fa1aaa4638233868b162bc",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "587f991139e562c7f48a0f93dc964ef06b81ab64b294d459537dce9e98325b8e",
+      "milestone": "Schwere Kommandoschultern",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "587f991139e562c7f48a0f93dc964ef06b81ab64b294d459537dce9e98325b8e",
+      "bytes": 3028909,
+      "errors": [],
+      "bounds": [
+        145,
+        602,
+        1903,
+        1944
+      ],
+      "contentHeight": 1342,
+      "transparentPixels": 2996624,
+      "path": "art/production/s-pass/native/BaseExterior_left_flank_t8.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_rear_service_t8",
+      "tier": 8,
+      "variant": "rear_service",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 180,
+      "runtimeVerified": false,
+      "meshObjects": 1881,
+      "frameBounds": [
+        0.07060045748949051,
+        0.04116092622280121,
+        0.9293994903564453,
+        0.6526190042495728
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.519999980926514,
+        "support": 2.2269999980926514
+      },
+      "sourceBlendSha256": "afd490e6b31aaf904c36c32fbf0a1d550c3f6ab372fa1aaa4638233868b162bc",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "45aff5c35e1d2d0bc74a2758026d86ad2b98dc24e55905c7ed9301dca94bfaee",
+      "milestone": "Schwere Kommandoschultern",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "45aff5c35e1d2d0bc74a2758026d86ad2b98dc24e55905c7ed9301dca94bfaee",
+      "bytes": 2952986,
+      "errors": [],
+      "bounds": [
+        145,
+        713,
+        1903,
+        1944
+      ],
+      "contentHeight": 1231,
+      "transparentPixels": 2963276,
+      "path": "art/production/s-pass/native/BaseExterior_rear_service_t8.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_front_gate_t9",
+      "tier": 9,
+      "variant": "front_gate",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 0,
+      "runtimeVerified": false,
+      "meshObjects": 1943,
+      "frameBounds": [
+        0.0706004872918129,
+        0.04236145690083504,
+        0.9293994903564453,
+        0.7654842138290405
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 5.139999866485596,
+        "support": 2.253999948501587
+      },
+      "sourceBlendSha256": "24dbcb7ea31ff95474d48856ed3a56bcbfe30bdd361260c105fdf9779aacec9b",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "a72b0444116d9dc6ef0b21f9b4f9744e07f007e43ab45735c33c76f8554ded26",
+      "milestone": "Zitadellenkrone",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "a72b0444116d9dc6ef0b21f9b4f9744e07f007e43ab45735c33c76f8554ded26",
+      "bytes": 3065752,
+      "errors": [],
+      "bounds": [
+        145,
+        481,
+        1903,
+        1944
+      ],
+      "contentHeight": 1463,
+      "transparentPixels": 2948001,
+      "path": "art/production/s-pass/native/BaseExterior_front_gate_t9.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_left_flank_t9",
+      "tier": 9,
+      "variant": "left_flank",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 90,
+      "runtimeVerified": false,
+      "meshObjects": 1943,
+      "frameBounds": [
+        0.0706004872918129,
+        0.04096190631389618,
+        0.9293994903564453,
+        0.7654842138290405
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 5.139999866485596,
+        "support": 2.253999948501587
+      },
+      "sourceBlendSha256": "24dbcb7ea31ff95474d48856ed3a56bcbfe30bdd361260c105fdf9779aacec9b",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "1afed2246cdff6e5e17a5615b57eedbd2d26a3eae2cec991ebb9aaf3949e58a6",
+      "milestone": "Zitadellenkrone",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "1afed2246cdff6e5e17a5615b57eedbd2d26a3eae2cec991ebb9aaf3949e58a6",
+      "bytes": 3117952,
+      "errors": [],
+      "bounds": [
+        145,
+        481,
+        1903,
+        1944
+      ],
+      "contentHeight": 1463,
+      "transparentPixels": 2948591,
+      "path": "art/production/s-pass/native/BaseExterior_left_flank_t9.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_rear_service_t9",
+      "tier": 9,
+      "variant": "rear_service",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 180,
+      "runtimeVerified": false,
+      "meshObjects": 1943,
+      "frameBounds": [
+        0.07060045748949051,
+        0.04116092622280121,
+        0.9293994903564453,
+        0.7113463282585144
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 5.139999866485596,
+        "support": 2.253999948501587
+      },
+      "sourceBlendSha256": "24dbcb7ea31ff95474d48856ed3a56bcbfe30bdd361260c105fdf9779aacec9b",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "763d33c68e991fcf3bfa8493d941ef30f792e73db06b081891fb2bb9d05b2663",
+      "milestone": "Zitadellenkrone",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "763d33c68e991fcf3bfa8493d941ef30f792e73db06b081891fb2bb9d05b2663",
+      "bytes": 3057596,
+      "errors": [],
+      "bounds": [
+        145,
+        592,
+        1903,
+        1944
+      ],
+      "contentHeight": 1352,
+      "transparentPixels": 2919281,
+      "path": "art/production/s-pass/native/BaseExterior_rear_service_t9.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_front_gate_t10",
+      "tier": 10,
+      "variant": "front_gate",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 0,
+      "runtimeVerified": false,
+      "meshObjects": 1983,
+      "frameBounds": [
+        0.0706004872918129,
+        0.04236145690083504,
+        0.9293994903564453,
+        0.776791512966156
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 5.239999771118164,
+        "support": 2.2809998989105225
+      },
+      "sourceBlendSha256": "812df5296433fb38e9f0e03946fdc9e7e5a8e94e51e41e9b421948ad6d760cfd",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "bd1300a094c2d19d95ed25ac112d560d3f906b170c968600f155dece7a326c4f",
+      "milestone": "Befehlsfestung",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "bd1300a094c2d19d95ed25ac112d560d3f906b170c968600f155dece7a326c4f",
+      "bytes": 3153350,
+      "errors": [],
+      "bounds": [
+        145,
+        462,
+        1903,
+        1944
+      ],
+      "contentHeight": 1482,
+      "transparentPixels": 2891970,
+      "path": "art/production/s-pass/native/BaseExterior_front_gate_t10.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_left_flank_t10",
+      "tier": 10,
+      "variant": "left_flank",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 90,
+      "runtimeVerified": false,
+      "meshObjects": 1983,
+      "frameBounds": [
+        0.0706004872918129,
+        0.04096190631389618,
+        0.9293994903564453,
+        0.776791512966156
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 5.239999771118164,
+        "support": 2.2809998989105225
+      },
+      "sourceBlendSha256": "812df5296433fb38e9f0e03946fdc9e7e5a8e94e51e41e9b421948ad6d760cfd",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "b55727bfd2dc22e6a3e619e2faa60c971354e122948403f4d42743e930d42854",
+      "milestone": "Befehlsfestung",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "b55727bfd2dc22e6a3e619e2faa60c971354e122948403f4d42743e930d42854",
+      "bytes": 3201814,
+      "errors": [],
+      "bounds": [
+        145,
+        462,
+        1903,
+        1944
+      ],
+      "contentHeight": 1482,
+      "transparentPixels": 2891845,
+      "path": "art/production/s-pass/native/BaseExterior_left_flank_t10.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    },
+    {
+      "id": "BaseExterior_rear_service_t10",
+      "tier": 10,
+      "variant": "rear_service",
+      "qualityStatus": "candidate-not-S-approved",
+      "pixelsPerUnit": 224.0,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "referenceCamera": "unity-ortho-30-minus45-v1",
+      "geometryYaw": 180,
+      "runtimeVerified": false,
+      "meshObjects": 1983,
+      "frameBounds": [
+        0.07060045748949051,
+        0.04116092622280121,
+        0.9293995499610901,
+        0.7419885993003845
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 5.239999771118164,
+        "support": 2.2809998989105225
+      },
+      "sourceBlendSha256": "812df5296433fb38e9f0e03946fdc9e7e5a8e94e51e41e9b421948ad6d760cfd",
+      "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a",
+      "pngSha256": "c04f36a438d185d05bd1d7eb1a7c5d5a11bcd9b1313a375d8785f4cfc55a10a7",
+      "milestone": "Befehlsfestung",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "c04f36a438d185d05bd1d7eb1a7c5d5a11bcd9b1313a375d8785f4cfc55a10a7",
+      "bytes": 3115730,
+      "errors": [],
+      "bounds": [
+        145,
+        544,
+        1903,
+        1944
+      ],
+      "contentHeight": 1400,
+      "transparentPixels": 2869837,
+      "path": "art/production/s-pass/native/BaseExterior_rear_service_t10.png",
+      "artApproval": "pending",
+      "deployment": "installed-intermediate"
+    }
+  ],
+  "styleReferences": [
+    {
+      "path": "art/production/s-pass/base-t01-concept-r1.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "e8565186512ec801ebc5bb23b01b40a5ba3c752a81dd42e19d50af177140ba20",
+      "bytes": 2013847,
+      "errors": [
+        "missing-alpha"
+      ],
+      "use": "style-reference-only"
+    },
+    {
+      "path": "art/production/s-pass/base-t01-concept-r2-rejected-alpha.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "edfbdd58b19514d64c709aa8d758f15ad16ccc64ed8742a2cad18bf3ee73ad8a",
+      "bytes": 2035070,
+      "errors": [
+        "missing-alpha"
+      ],
+      "use": "style-reference-only"
+    }
+  ],
+  "allRequestedWorkComplete": false,
+  "terrainCandidates": [
+    {
+      "id": "BaseConcrete",
+      "path": "art/production/s-pass/terrain/BaseConcrete.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "84e872db7dbc54e9f3bd9b94aedacc646f1f45d077e2d237233bde20f1ab9d61",
+      "bytes": 2841609,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        8.572,
+        11.422
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "artApproval": "pending"
+    }
+  ],
+  "provenance": [
+    {
+      "file": "materials/WeatheredGraphiteSteel.png",
+      "prompt": "steel.prompt.txt",
+      "generator": "built-in-imagegen",
+      "originalFilename": "exec-adacb5da-2cda-4158-8ae0-bfa1e77aaec8.png",
+      "sha256": "8820948a2586f0464c400315693d731e0ee7fbd818627123fadf21748d8a4a9a"
+    },
+    {
+      "file": "materials/AgedBunkerConcrete.png",
+      "prompt": "concrete.prompt.txt",
+      "generator": "built-in-imagegen",
+      "originalFilename": "exec-8ba50ae3-b215-4201-90e4-2df61a6f1da7.png",
+      "sha256": "eedfb385749e0d027a7814363a825a72d2198c827d6f797dd496e8fe4ea307d9"
+    },
+    {
+      "file": "base-t01-concept-r1.png",
+      "prompt": "base-t01.prompt.txt",
+      "generator": "built-in-imagegen",
+      "originalFilename": "exec-d9f7cb78-df1c-4489-8de4-be14701d7933.png",
+      "sha256": "e8565186512ec801ebc5bb23b01b40a5ba3c752a81dd42e19d50af177140ba20"
+    },
+    {
+      "file": "base-t01-concept-r2-rejected-alpha.png",
+      "prompt": "base-t01-alpha.prompt.txt",
+      "generator": "built-in-imagegen",
+      "originalFilename": "exec-da101ed1-a86d-49c4-89b1-efaf19a8d372.png",
+      "sha256": "edfbdd58b19514d64c709aa8d758f15ad16ccc64ed8742a2cad18bf3ee73ad8a"
+    },
+    {
+      "file": "terrain/BaseConcrete.png",
+      "prompt": "terrain/BaseConcrete.prompt.txt",
+      "generator": "built-in-imagegen",
+      "originalFilename": "exec-1d43a8b5-233f-450f-94ae-759328469dd5.png",
+      "sha256": "84e872db7dbc54e9f3bd9b94aedacc646f1f45d077e2d237233bde20f1ab9d61"
+    }
+  ],
+  "recipeSha256": "f2262af1895bac152c9e18374285f26be2e6c3a3e934373c2aaff32142e7d22a"
+}

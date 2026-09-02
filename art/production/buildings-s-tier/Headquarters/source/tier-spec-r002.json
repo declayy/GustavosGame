@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "building": "Headquarters",
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "footprintWorld": [4, 4],
+  "pixelsPerWorldUnit": 112,
+  "status": "approved-progression-description-not-art-approved",
+  "tiers": [
+    {
+      "tier": 1,
+      "power": 1,
+      "phase": "beginner-survival",
+      "geometryStage": 1,
+      "heightWorld": 1.65,
+      "occupiedFootprintFraction": 0.32,
+      "largeSystems": 1,
+      "visibleChange": "Small improvised command shelter is established.",
+      "completeState": "Small repaired concrete cell, two salvaged entrance braces, corrugated canopy, narrow observation slit, simple radio mast, external power box, open future connection points and extensive unused footprint.",
+      "mustNotContain": "Permanent full bunker shell, four massive buttresses, side wings, operations floor, bastions, bridge or crown."
+    },
+    {
+      "tier": 2,
+      "power": 2,
+      "phase": "secured-survival",
+      "geometryStage": 2,
+      "heightWorld": 1.75,
+      "occupiedFootprintFraction": 0.38,
+      "largeSystems": 2,
+      "visibleChange": "A permanent entrance airlock and planned foundation frame are added.",
+      "completeState": "T1 shelter plus deeper concrete airlock, stronger door cheeks, permanent entrance roof, enclosed emergency power niche and low foundation frame showing the future expansion boundary.",
+      "mustNotContain": "Full permanent bunker core, side wing, operations floor or heavy upper armor."
+    },
+    {
+      "tier": 3,
+      "power": 3,
+      "phase": "stable-core",
+      "geometryStage": 3,
+      "heightWorld": 2.25,
+      "occupiedFootprintFraction": 0.54,
+      "largeSystems": 2,
+      "visibleChange": "A broad permanent bunker core encloses the original shelter.",
+      "completeState": "Broad reinforced concrete core with four simple structural buttresses, preserved central airlock, integrated early radio cabin and traces of the former improvised shell retained as repair plates.",
+      "mustNotContain": "Right service wing, left communications wing, full operations floor, bastions or bridge."
+    },
+    {
+      "tier": 4,
+      "power": 4,
+      "phase": "first-specialization",
+      "geometryStage": 4,
+      "heightWorld": 2.35,
+      "occupiedFootprintFraction": 0.64,
+      "largeSystems": 3,
+      "visibleChange": "A substantial right-side service and power wing appears.",
+      "completeState": "T3 bunker plus a low closed service wing with grouped air intakes, maintenance access, protected generator connection and coherent structural attachment to the core.",
+      "mustNotContain": "Left communications wing, full operations floor, high bastions or upper bridge."
+    },
+    {
+      "tier": 5,
+      "power": 5,
+      "phase": "broad-command-base",
+      "geometryStage": 5,
+      "heightWorld": 2.48,
+      "occupiedFootprintFraction": 0.74,
+      "largeSystems": 4,
+      "visibleChange": "A different left-side communications wing completes the broad low base.",
+      "completeState": "T4 bunker plus low left communications wing, protected cable transition and modest directional aerial; right service equipment remains visibly different.",
+      "mustNotContain": "Full operations floor, high bastions, command bridge, strategic situation room or crown."
+    },
+    {
+      "tier": 6,
+      "power": 6,
+      "phase": "professional-command",
+      "geometryStage": 6,
+      "heightWorld": 3.12,
+      "occupiedFootprintFraction": 0.76,
+      "largeSystems": 5,
+      "visibleChange": "A full recessed operations floor replaces the early radio cabin.",
+      "completeState": "Broad two-wing bunker with deep entrance airlock and a new substantial central operations floor, heavy frame, recessed horizontal observation band and protected roof equipment.",
+      "mustNotContain": "High side bastions, transverse command bridge, upper situation room, mantle or crown cheeks."
+    },
+    {
+      "tier": 7,
+      "power": 7,
+      "phase": "fortified-command",
+      "geometryStage": 7,
+      "heightWorld": 3.42,
+      "occupiedFootprintFraction": 0.86,
+      "largeSystems": 6,
+      "visibleChange": "Both specialized wings become massive functional bastions.",
+      "completeState": "T6 core and operations floor flanked by tall chamfered service and communications bastions with distinct functional equipment and deep structural recesses.",
+      "mustNotContain": "Transverse command bridge, upper situation room, closed outer mantle or final crown."
+    },
+    {
+      "tier": 8,
+      "power": 8,
+      "phase": "dominant-command",
+      "geometryStage": 8,
+      "heightWorld": 3.95,
+      "occupiedFootprintFraction": 0.90,
+      "largeSystems": 7,
+      "visibleChange": "A heavy transverse armored command bridge joins the bastions.",
+      "completeState": "Fortified lower headquarters with a new wide supported command bridge, deep observation band, visible separation from the older operations floor and protected inter-wing maintenance links.",
+      "mustNotContain": "Upper strategic situation room, complete outer mantle or final enclosing crown cheeks."
+    },
+    {
+      "tier": 9,
+      "power": 9,
+      "phase": "strategic-fortress",
+      "geometryStage": 9,
+      "heightWorld": 4.55,
+      "occupiedFootprintFraction": 0.94,
+      "largeSystems": 8,
+      "visibleChange": "An upper situation room and partial outer armor form an almost complete fortress.",
+      "completeState": "T8 command fortress plus compact protected upper situation room and broad outer armor sections connecting bastions to the command bridge while preserving all earlier tier layers.",
+      "mustNotContain": "Final massive enclosing crown cheeks, deepest integrated mantle or endgame communications crown."
+    },
+    {
+      "tier": 10,
+      "power": 10,
+      "phase": "legendary-endgame",
+      "geometryStage": 10,
+      "heightWorld": 5.10,
+      "occupiedFootprintFraction": 0.98,
+      "largeSystems": 9,
+      "visibleChange": "Massive crown cheeks and a deep integrated mantle close the legendary endgame fortress.",
+      "completeState": "Ultra-powerful multi-part command fortress with huge specialized bastions, deep multi-stage airlock, operations floor, armored bridge, protected strategic situation room, massive enclosing crown cheeks, integrated outer mantle and powerful but proportionate communications crown.",
+      "mustNotContain": "Fantasy castle towers, cathedral spires, corporate glass tower, giant roof gun, lasers or arbitrary further stacked floors."
+    }
+  ]
+}

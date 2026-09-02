@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-08-28",
+  "workflow": "all-building-types-per-tier",
+  "activeVisualTier": 5,
+  "gameLevelRange": [
+    13,
+    15
+  ],
+  "totalVisualTiers": 10,
+  "levelsPerVisualTier": 3,
+  "nextTierLocked": true,
+  "unlockNextTierWhen": "All active building types, including wall modules, pass same-scale camera, hierarchy, style and runtime readiness reviews.",
+  "geometryReady": false,
+  "artReady": false,
+  "projectionFile": "projection.json",
+  "notes": [
+    "Level 2 in this workflow means the next visual tier (game levels4-6), not a change from the established three-level cadence.",
+    "All existing raster concepts are style references only; none is approved for exact projection.",
+    "Mass heights are first-pass layout budgets, not completed models or game balance.",
+    "No higher tier is to be produced before the current full row is accepted."
+  ],
+  "buildings": [
+    {
+      "type": "Headquarters",
+      "name": "Kommandozentrale",
+      "maxLevel": 30,
+      "footprint": [
+        4,
+        4
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 1.8,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Breite befestigte Kommandhalle mit niedriger Leitstandkappe; stärkste Masse schon ab Stufe 1.",
+      "layoutGuide": "guides/Headquarters_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "Farm",
+      "name": "Farm",
+      "maxLevel": 30,
+      "footprint": [
+        2,
+        2
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 0.8,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Gebogener Folientunnel, Pflanzenreihen und niedriger Arbeitsschuppen.",
+      "layoutGuide": "guides/Farm_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "Sawmill",
+      "name": "Sägewerk",
+      "maxLevel": 30,
+      "footprint": [
+        2,
+        2
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 0.85,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Offene Sägehütte mit Holzzufuhr und klar erkennbarem Arbeitsbereich.",
+      "layoutGuide": "guides/Sawmill_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "Warehouse",
+      "name": "Lager",
+      "maxLevel": 30,
+      "footprint": [
+        3,
+        3
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 1,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Breite niedrige Lagerhalle mit Rolltor und Laderampe.",
+      "layoutGuide": "guides/Warehouse_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "SteelMill",
+      "name": "Stahlwerk",
+      "maxLevel": 30,
+      "footprint": [
+        2,
+        2
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 1,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Kompakte Esse, Ofenöffnung und schmaler funktionaler Schlot.",
+      "layoutGuide": "guides/SteelMill_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "Refinery",
+      "name": "Raffinerie",
+      "maxLevel": 30,
+      "footprint": [
+        2,
+        2
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 1.05,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Tanks, Auffangwanne und Rohrverbindungen statt einer normalen Hausform.",
+      "layoutGuide": "guides/Refinery_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "Barracks",
+      "name": "Kaserne",
+      "maxLevel": 30,
+      "footprint": [
+        3,
+        3
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 1,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Lange niedrige Unterkunft mit Übungshof; keine HQ-Turmform.",
+      "layoutGuide": "guides/Barracks_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "ShootingRange",
+      "name": "Schützenstand",
+      "maxLevel": 30,
+      "footprint": [
+        3,
+        3
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 0.8,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Parallele offene Schießbahnen, Schutzblenden und Kugelfang.",
+      "layoutGuide": "guides/ShootingRange_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "VehicleDepot",
+      "name": "Fahrzeughalle",
+      "maxLevel": 30,
+      "footprint": [
+        3,
+        3
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 1.05,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Tonnenhalle mit großer Toröffnung und Reparaturfläche.",
+      "layoutGuide": "guides/VehicleDepot_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "Hospital",
+      "name": "Lazarett",
+      "maxLevel": 30,
+      "footprint": [
+        3,
+        3
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 0.9,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Heller niedriger Behandlungsraum, Sanitätszelt und barrierearme Rampe.",
+      "layoutGuide": "guides/Hospital_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "Wall",
+      "name": "Mauer",
+      "maxLevel": 30,
+      "footprint": [
+        1,
+        1
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": null,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Separater Perimeter mit Segment, Ecke und Tor; nicht als 1×1-Haus behandeln.",
+      "layoutGuide": null,
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "ResearchLab",
+      "name": "Labor",
+      "maxLevel": 30,
+      "footprint": [
+        3,
+        3
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 1.05,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Niedriger Technik-/Laborraum mit sichtbarer Arbeitsfunktion.",
+      "layoutGuide": "guides/ResearchLab_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "Embassy",
+      "name": "Botschaft",
+      "maxLevel": 30,
+      "footprint": [
+        2,
+        3
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 1,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Kleiner Versammlungspavillon mit Fahnen und Empfangsbereich.",
+      "layoutGuide": "guides/Embassy_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    },
+    {
+      "type": "House",
+      "name": "Wohnhaus",
+      "maxLevel": 30,
+      "footprint": [
+        2,
+        2
+      ],
+      "visualTier": 5,
+      "status": "pending-geometry-and-art",
+      "proposedMainMassHeight": 0.95,
+      "mainMassFootprintRatio": 0.82,
+      "identity": "Kompaktes bewohntes Haus mit steilerem Satteldach und Haushaltsdetails.",
+      "layoutGuide": "guides/House_t1.svg",
+      "projectionApproved": false,
+      "hierarchyApproved": false,
+      "artApproved": false,
+      "runtimeReady": false
+    }
+  ]
+}

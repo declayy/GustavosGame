@@ -1,0 +1,74 @@
+{
+  "status": "BARRACKS_R002_VERIFIED_NOT_INSTALLED",
+  "tiers": 10,
+  "resolution": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "minimumAdjacentRgbRms": 0.026488164636071152,
+  "adjacentDifferences": [
+    {
+      "from": 1,
+      "to": 2,
+      "normalizedRgbRms": 0.026488164636071152
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "normalizedRgbRms": 0.05938039965957346
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "normalizedRgbRms": 0.03783834105140275
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "normalizedRgbRms": 0.05624706119348499
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "normalizedRgbRms": 0.04470360861788527
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "normalizedRgbRms": 0.07475086262963632
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "normalizedRgbRms": 0.054398917747093656
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "normalizedRgbRms": 0.046196526794059355
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "normalizedRgbRms": 0.06668335538164757
+    }
+  ],
+  "alphaCoverage": [
+    0.06448936462402344,
+    0.06541633605957031,
+    0.08198261260986328,
+    0.08198356628417969,
+    0.0930490493774414,
+    0.10547924041748047,
+    0.1183938980102539,
+    0.13776779174804688,
+    0.1425008773803711,
+    0.14823532104492188
+  ],
+  "lowerThanSameTierHeadquarters": true,
+  "activeRuntimeFilesUnchanged": 20,
+  "runtimeInstalled": false,
+  "artApproved": false
+}

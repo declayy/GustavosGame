@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "building": "Barracks",
+  "revision": "r001",
+  "purpose": "native-composition-anchor",
+  "tiers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "resolution": [1024, 1024],
+  "colorMode": "RGBA",
+  "transparentFilm": true,
+  "pixelsPerWorldUnit": 112,
+  "pivot": [0.5, 0.25],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "autoFit": false,
+  "samples": 64,
+  "renderEngine": "BLENDER_EEVEE_NEXT",
+  "colorManagement": "AgX",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "hierarchyGuards": {
+    "footprintWorld": [3, 3],
+    "maximumTier10HeightWorld": 3.68,
+    "forbiddenSilhouette": "narrow vertical apartment or HQ command tower",
+    "requiredSilhouette": "broad horizontal garrison around a muster court"
+  }
+}

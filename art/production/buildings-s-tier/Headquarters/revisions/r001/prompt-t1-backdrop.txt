@@ -1,0 +1,4 @@
+Use case: precise-object-edit.
+Input image 1 is the edit target: the newly generated Headquarters T1 concept.
+Change ONLY the white/light-gray painted checkerboard background to a perfectly uniform matte dark charcoal background, hex #20272b. This is an intentionally opaque concept presentation.
+Preserve every building pixel as faithfully as possible: entire architecture, silhouette, roof, weathering, concrete, steel, glass, lights, doorway, stair, red identification stripe, thin foundation, existing lighting, camera direction, scale, position and empty upper area. Do not add or remove building details. Do not zoom, crop, rotate, recenter, enlarge or reshape the building. Keep the same square canvas and original framing. No gradient, environmental shadows outside the object, texture, checkerboard, ground scenery, text or labels in the new background.

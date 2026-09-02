@@ -1,0 +1,70 @@
+{
+  "status": "concept-test-complete-production-gates-open",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "runtimeVerified": false,
+  "briefSha256": "88cf92bc39a67ca3ffe9bca318923de4e97cce97506adf407c44fb7392e2c8f3",
+  "describedTiers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "generatedTiers": [
+    1,
+    10
+  ],
+  "tool": "built-in image_gen",
+  "nativeGuideProjectionMaxErrorPixels": 0.00020142613414009247,
+  "activeHQFilesUnchanged": 20,
+  "artifacts": [
+    {
+      "file": "Headquarters_t1_concept.png",
+      "sha256": "2d392c6ee085b69981d291fe1d0a03da85bcf0f53f93507e58bd733fd67d0ecf",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t1_dark-concept.png",
+      "sha256": "425cb6a0eb341c623da0f0dacf70edeeb5fae2bfacc73d0cbeaabefc29306846",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t10_concept.png",
+      "sha256": "21d00f137c8a4da98b69c4663e89a7a508abd568001643e148f77b3dad5280bd",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    }
+  ],
+  "prompts": {
+    "prompt-t1-backdrop.txt": "8370dcc43c99de00bafc21af3f854f3ce5f75d832ab6df06bf2762e2955058c8",
+    "prompt-t1.txt": "5c43210c17611fdcec077a2296204fd1840dd86d41022a6269a74eaa69e0eba7",
+    "prompt-t10.txt": "11b2fdf238ce0ad375927c9a4005aa95589cde120149b21e9203092503d4638a"
+  },
+  "openGates": [
+    "Generated images do not inherit native-guide camera certification.",
+    "RGB concept outputs are not transparent sprites and are not 1024x1024.",
+    "Generated framing differs from guides; shared world scale not verified.",
+    "Intermediate tiers not generated.",
+    "User art approval and runtime review pending."
+  ]
+}

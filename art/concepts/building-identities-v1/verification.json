@@ -1,0 +1,79 @@
+{
+  "checkedAt": "2026-08-27T23:01:55.096838+00:00",
+  "status": "file-checks-passed",
+  "runtimeReady": false,
+  "checks": [
+    "valid PNG files",
+    "1254x1254 RGB; no alpha",
+    "unique selected image hashes",
+    "prompt/provenance files exist",
+    "HTML image order matches manifest",
+    "HTML local links exist",
+    "three new concepts and one existing HQ reference"
+  ],
+  "files": [
+    {
+      "file": "../headquarters-series-v6/Headquarters_t1_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "a1d3c14ebece2d3e2776e88751899100fb3bffb79e769070dda925e890d0a691",
+      "hasAlpha": false
+    },
+    {
+      "file": "Farm_t1_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "16c11a0e09b311becbbb65efcabe57c6b1e219124cd934284385eb883d5e1653",
+      "hasAlpha": false
+    },
+    {
+      "file": "Barracks_t1_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "ba515a391b42e50c458835a66f3715a7f164c3037e210a31fe127bd5c981b677",
+      "hasAlpha": false
+    },
+    {
+      "file": "Hospital_t1_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "dfe3cfb502cc52aea1921ddc8a4ec4a22eca5e5e4d521345efd61af7d3685dba",
+      "hasAlpha": false
+    }
+  ],
+  "notVerified": [
+    "Unity runtime",
+    "mobile device",
+    "exact camera/ground alignment",
+    "world scale",
+    "user visual approval",
+    "transparent sprite export"
+  ],
+  "previewVerification": {
+    "method": "Chrome headless with isolated profile; screenshot visually inspected",
+    "screenshot": "comparison-preview.png",
+    "viewport": [
+      1440,
+      850
+    ],
+    "result": "all selected images and labels visible, no overlap observed",
+    "sliderTest": "Node VM: initial224px, input128px, input352px passed"
+  },
+  "profileVerification": {
+    "profiles": 14,
+    "tierRows": 140,
+    "metadata": "footprint, maxLevel, multiple, unlockHq compared with config.ts"
+  }
+}

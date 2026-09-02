@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "camera": "fixed-three-quarter-reference",
+  "framePixels": [
+    1024,
+    1024
+  ],
+  "format": "RGBA PNG",
+  "classes": [
+    "Shooter",
+    "Vehicle",
+    "Infantry"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "assets": [
+    {
+      "class": "Shooter",
+      "tier": 1,
+      "file": "unit_Shooter_t01.png"
+    },
+    {
+      "class": "Shooter",
+      "tier": 2,
+      "file": "unit_Shooter_t02.png"
+    },
+    {
+      "class": "Shooter",
+      "tier": 3,
+      "file": "unit_Shooter_t03.png"
+    },
+    {
+      "class": "Shooter",
+      "tier": 4,
+      "file": "unit_Shooter_t04.png"
+    },
+    {
+      "class": "Shooter",
+      "tier": 5,
+      "file": "unit_Shooter_t05.png"
+    },
+    {
+      "class": "Shooter",
+      "tier": 6,
+      "file": "unit_Shooter_t06.png"
+    },
+    {
+      "class": "Shooter",
+      "tier": 7,
+      "file": "unit_Shooter_t07.png"
+    },
+    {
+      "class": "Shooter",
+      "tier": 8,
+      "file": "unit_Shooter_t08.png"
+    },
+    {
+      "class": "Shooter",
+      "tier": 9,
+      "file": "unit_Shooter_t09.png"
+    },
+    {
+      "class": "Shooter",
+      "tier": 10,
+      "file": "unit_Shooter_t10.png"
+    },
+    {
+      "class": "Vehicle",
+      "tier": 1,
+      "file": "unit_Vehicle_t01.png"
+    },
+    {
+      "class": "Vehicle",
+      "tier": 2,
+      "file": "unit_Vehicle_t02.png"
+    },
+    {
+      "class": "Vehicle",
+      "tier": 3,
+      "file": "unit_Vehicle_t03.png"
+    },
+    {
+      "class": "Vehicle",
+      "tier": 4,
+      "file": "unit_Vehicle_t04.png"
+    },
+    {
+      "class": "Vehicle",
+      "tier": 5,
+      "file": "unit_Vehicle_t05.png"
+    },
+    {
+      "class": "Vehicle",
+      "tier": 6,
+      "file": "unit_Vehicle_t06.png"
+    },
+    {
+      "class": "Vehicle",
+      "tier": 7,
+      "file": "unit_Vehicle_t07.png"
+    },
+    {
+      "class": "Vehicle",
+      "tier": 8,
+      "file": "unit_Vehicle_t08.png"
+    },
+    {
+      "class": "Vehicle",
+      "tier": 9,
+      "file": "unit_Vehicle_t09.png"
+    },
+    {
+      "class": "Vehicle",
+      "tier": 10,
+      "file": "unit_Vehicle_t10.png"
+    },
+    {
+      "class": "Infantry",
+      "tier": 1,
+      "file": "unit_Infantry_t01.png"
+    },
+    {
+      "class": "Infantry",
+      "tier": 2,
+      "file": "unit_Infantry_t02.png"
+    },
+    {
+      "class": "Infantry",
+      "tier": 3,
+      "file": "unit_Infantry_t03.png"
+    },
+    {
+      "class": "Infantry",
+      "tier": 4,
+      "file": "unit_Infantry_t04.png"
+    },
+    {
+      "class": "Infantry",
+      "tier": 5,
+      "file": "unit_Infantry_t05.png"
+    },
+    {
+      "class": "Infantry",
+      "tier": 6,
+      "file": "unit_Infantry_t06.png"
+    },
+    {
+      "class": "Infantry",
+      "tier": 7,
+      "file": "unit_Infantry_t07.png"
+    },
+    {
+      "class": "Infantry",
+      "tier": 8,
+      "file": "unit_Infantry_t08.png"
+    },
+    {
+      "class": "Infantry",
+      "tier": 9,
+      "file": "unit_Infantry_t09.png"
+    },
+    {
+      "class": "Infantry",
+      "tier": 10,
+      "file": "unit_Infantry_t10.png"
+    }
+  ],
+  "runtimeReady": false,
+  "artApproved": false,
+  "notes": [
+    "Reference sprites are kept outside active Unity Resources.",
+    "Infantry deliberately uses a broad, heavy tank silhouette.",
+    "No gameplay, login, license or database files were changed."
+  ]
+}

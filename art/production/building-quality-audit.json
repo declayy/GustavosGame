@@ -1,0 +1,5190 @@
+{
+  "schema": 1,
+  "status": "deep-building-quality-audit-complete",
+  "runtimeVerified": false,
+  "assetCount": 170,
+  "familyCount": 17,
+  "qualityGate": "blocked-by-non-s-buildings",
+  "gradeCounts": {
+    "S": 0,
+    "A": 0,
+    "B": 3,
+    "C": 17,
+    "D": 150
+  },
+  "families": {
+    "Barracks": {
+      "grade": "D",
+      "averageDetailScore": 0.33978,
+      "weakestTier": 1,
+      "nonS": [
+        "Barracks_t1",
+        "Barracks_t2",
+        "Barracks_t3",
+        "Barracks_t4",
+        "Barracks_t5",
+        "Barracks_t6",
+        "Barracks_t7",
+        "Barracks_t8",
+        "Barracks_t9",
+        "Barracks_t10"
+      ],
+      "stagnantTransitions": [
+        "Barracks_t4",
+        "Barracks_t7"
+      ]
+    },
+    "Embassy": {
+      "grade": "D",
+      "averageDetailScore": 0.32031,
+      "weakestTier": 1,
+      "nonS": [
+        "Embassy_t1",
+        "Embassy_t2",
+        "Embassy_t3",
+        "Embassy_t4",
+        "Embassy_t5",
+        "Embassy_t6",
+        "Embassy_t7",
+        "Embassy_t8",
+        "Embassy_t9",
+        "Embassy_t10"
+      ],
+      "stagnantTransitions": []
+    },
+    "Farm": {
+      "grade": "D",
+      "averageDetailScore": 0.29186,
+      "weakestTier": 1,
+      "nonS": [
+        "Farm_t1",
+        "Farm_t2",
+        "Farm_t3",
+        "Farm_t4",
+        "Farm_t5",
+        "Farm_t6",
+        "Farm_t7",
+        "Farm_t8",
+        "Farm_t9",
+        "Farm_t10"
+      ],
+      "stagnantTransitions": [
+        "Farm_t3"
+      ]
+    },
+    "Headquarters": {
+      "grade": "C",
+      "averageDetailScore": 0.45692,
+      "weakestTier": 1,
+      "nonS": [
+        "Headquarters_t1",
+        "Headquarters_t2",
+        "Headquarters_t3",
+        "Headquarters_t4",
+        "Headquarters_t5",
+        "Headquarters_t6",
+        "Headquarters_t7",
+        "Headquarters_t8",
+        "Headquarters_t9",
+        "Headquarters_t10"
+      ],
+      "stagnantTransitions": []
+    },
+    "Hospital": {
+      "grade": "D",
+      "averageDetailScore": 0.33941,
+      "weakestTier": 1,
+      "nonS": [
+        "Hospital_t1",
+        "Hospital_t2",
+        "Hospital_t3",
+        "Hospital_t4",
+        "Hospital_t5",
+        "Hospital_t6",
+        "Hospital_t7",
+        "Hospital_t8",
+        "Hospital_t9",
+        "Hospital_t10"
+      ],
+      "stagnantTransitions": [
+        "Hospital_t3",
+        "Hospital_t4",
+        "Hospital_t6",
+        "Hospital_t7"
+      ]
+    },
+    "House": {
+      "grade": "D",
+      "averageDetailScore": 0.29034,
+      "weakestTier": 1,
+      "nonS": [
+        "House_t1",
+        "House_t2",
+        "House_t3",
+        "House_t4",
+        "House_t5",
+        "House_t6",
+        "House_t7",
+        "House_t8",
+        "House_t9",
+        "House_t10"
+      ],
+      "stagnantTransitions": [
+        "House_t3"
+      ]
+    },
+    "Refinery": {
+      "grade": "D",
+      "averageDetailScore": 0.29495,
+      "weakestTier": 1,
+      "nonS": [
+        "Refinery_t1",
+        "Refinery_t2",
+        "Refinery_t3",
+        "Refinery_t4",
+        "Refinery_t5",
+        "Refinery_t6",
+        "Refinery_t7",
+        "Refinery_t8",
+        "Refinery_t9",
+        "Refinery_t10"
+      ],
+      "stagnantTransitions": []
+    },
+    "ResearchLab": {
+      "grade": "D",
+      "averageDetailScore": 0.33897,
+      "weakestTier": 1,
+      "nonS": [
+        "ResearchLab_t1",
+        "ResearchLab_t2",
+        "ResearchLab_t3",
+        "ResearchLab_t4",
+        "ResearchLab_t5",
+        "ResearchLab_t6",
+        "ResearchLab_t7",
+        "ResearchLab_t8",
+        "ResearchLab_t9",
+        "ResearchLab_t10"
+      ],
+      "stagnantTransitions": [
+        "ResearchLab_t3",
+        "ResearchLab_t4",
+        "ResearchLab_t6",
+        "ResearchLab_t7",
+        "ResearchLab_t8",
+        "ResearchLab_t9",
+        "ResearchLab_t10"
+      ]
+    },
+    "Sawmill": {
+      "grade": "D",
+      "averageDetailScore": 0.29152,
+      "weakestTier": 1,
+      "nonS": [
+        "Sawmill_t1",
+        "Sawmill_t2",
+        "Sawmill_t3",
+        "Sawmill_t4",
+        "Sawmill_t5",
+        "Sawmill_t6",
+        "Sawmill_t7",
+        "Sawmill_t8",
+        "Sawmill_t9",
+        "Sawmill_t10"
+      ],
+      "stagnantTransitions": []
+    },
+    "ShootingRange": {
+      "grade": "D",
+      "averageDetailScore": 0.33819,
+      "weakestTier": 1,
+      "nonS": [
+        "ShootingRange_t1",
+        "ShootingRange_t2",
+        "ShootingRange_t3",
+        "ShootingRange_t4",
+        "ShootingRange_t5",
+        "ShootingRange_t6",
+        "ShootingRange_t7",
+        "ShootingRange_t8",
+        "ShootingRange_t9",
+        "ShootingRange_t10"
+      ],
+      "stagnantTransitions": [
+        "ShootingRange_t6",
+        "ShootingRange_t7",
+        "ShootingRange_t8",
+        "ShootingRange_t10"
+      ]
+    },
+    "SteelMill": {
+      "grade": "D",
+      "averageDetailScore": 0.296,
+      "weakestTier": 1,
+      "nonS": [
+        "SteelMill_t1",
+        "SteelMill_t2",
+        "SteelMill_t3",
+        "SteelMill_t4",
+        "SteelMill_t5",
+        "SteelMill_t6",
+        "SteelMill_t7",
+        "SteelMill_t8",
+        "SteelMill_t9",
+        "SteelMill_t10"
+      ],
+      "stagnantTransitions": [
+        "SteelMill_t3"
+      ]
+    },
+    "VehicleDepot": {
+      "grade": "D",
+      "averageDetailScore": 0.33332,
+      "weakestTier": 1,
+      "nonS": [
+        "VehicleDepot_t1",
+        "VehicleDepot_t2",
+        "VehicleDepot_t3",
+        "VehicleDepot_t4",
+        "VehicleDepot_t5",
+        "VehicleDepot_t6",
+        "VehicleDepot_t7",
+        "VehicleDepot_t8",
+        "VehicleDepot_t9",
+        "VehicleDepot_t10"
+      ],
+      "stagnantTransitions": [
+        "VehicleDepot_t2",
+        "VehicleDepot_t3",
+        "VehicleDepot_t4",
+        "VehicleDepot_t6"
+      ]
+    },
+    "Wall_corner": {
+      "grade": "D",
+      "averageDetailScore": 0.2677,
+      "weakestTier": 1,
+      "nonS": [
+        "Wall_corner_t1",
+        "Wall_corner_t2",
+        "Wall_corner_t3",
+        "Wall_corner_t4",
+        "Wall_corner_t5",
+        "Wall_corner_t6",
+        "Wall_corner_t7",
+        "Wall_corner_t8",
+        "Wall_corner_t9",
+        "Wall_corner_t10"
+      ],
+      "stagnantTransitions": [
+        "Wall_corner_t2",
+        "Wall_corner_t3",
+        "Wall_corner_t4"
+      ]
+    },
+    "Wall_gate": {
+      "grade": "C",
+      "averageDetailScore": 0.36116,
+      "weakestTier": 1,
+      "nonS": [
+        "Wall_gate_t1",
+        "Wall_gate_t2",
+        "Wall_gate_t3",
+        "Wall_gate_t4",
+        "Wall_gate_t5",
+        "Wall_gate_t6",
+        "Wall_gate_t7",
+        "Wall_gate_t8",
+        "Wall_gate_t9",
+        "Wall_gate_t10"
+      ],
+      "stagnantTransitions": [
+        "Wall_gate_t2",
+        "Wall_gate_t4"
+      ]
+    },
+    "Wall_straight": {
+      "grade": "D",
+      "averageDetailScore": 0.25237,
+      "weakestTier": 1,
+      "nonS": [
+        "Wall_straight_t1",
+        "Wall_straight_t2",
+        "Wall_straight_t3",
+        "Wall_straight_t4",
+        "Wall_straight_t5",
+        "Wall_straight_t6",
+        "Wall_straight_t7",
+        "Wall_straight_t8",
+        "Wall_straight_t9",
+        "Wall_straight_t10"
+      ],
+      "stagnantTransitions": []
+    },
+    "Wall_tower": {
+      "grade": "D",
+      "averageDetailScore": 0.2726,
+      "weakestTier": 1,
+      "nonS": [
+        "Wall_tower_t1",
+        "Wall_tower_t2",
+        "Wall_tower_t3",
+        "Wall_tower_t4",
+        "Wall_tower_t5",
+        "Wall_tower_t6",
+        "Wall_tower_t7",
+        "Wall_tower_t8",
+        "Wall_tower_t9",
+        "Wall_tower_t10"
+      ],
+      "stagnantTransitions": [
+        "Wall_tower_t2",
+        "Wall_tower_t3",
+        "Wall_tower_t4"
+      ]
+    },
+    "Warehouse": {
+      "grade": "D",
+      "averageDetailScore": 0.33843,
+      "weakestTier": 1,
+      "nonS": [
+        "Warehouse_t1",
+        "Warehouse_t2",
+        "Warehouse_t3",
+        "Warehouse_t4",
+        "Warehouse_t5",
+        "Warehouse_t6",
+        "Warehouse_t7",
+        "Warehouse_t8",
+        "Warehouse_t9",
+        "Warehouse_t10"
+      ],
+      "stagnantTransitions": [
+        "Warehouse_t2",
+        "Warehouse_t4"
+      ]
+    }
+  },
+  "flaggedCount": 170,
+  "contactSheet": "art/production/building-quality-contact-sheet.html",
+  "assets": [
+    {
+      "id": "Barracks_t1",
+      "family": "Barracks",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07188,
+      "bboxCoverage": 0.13421,
+      "bbox": [
+        279,
+        583,
+        745,
+        885
+      ],
+      "paletteColors16": 100,
+      "edgeDensity": 0.05221,
+      "lumaSpread": 199.54,
+      "previousTierIoU": null,
+      "detailScore": 0.31386,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Barracks_t2",
+      "family": "Barracks",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07615,
+      "bboxCoverage": 0.13421,
+      "bbox": [
+        279,
+        583,
+        745,
+        885
+      ],
+      "paletteColors16": 104,
+      "edgeDensity": 0.05717,
+      "lumaSpread": 199.54,
+      "previousTierIoU": 0.94569,
+      "detailScore": 0.32034,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Barracks_t3",
+      "family": "Barracks",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08105,
+      "bboxCoverage": 0.13866,
+      "bbox": [
+        279,
+        573,
+        745,
+        885
+      ],
+      "paletteColors16": 106,
+      "edgeDensity": 0.06597,
+      "lumaSpread": 199.25,
+      "previousTierIoU": 0.93713,
+      "detailScore": 0.33131,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Barracks_t4",
+      "family": "Barracks",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08252,
+      "bboxCoverage": 0.14532,
+      "bbox": [
+        279,
+        558,
+        745,
+        885
+      ],
+      "paletteColors16": 109,
+      "edgeDensity": 0.0687,
+      "lumaSpread": 198.63,
+      "previousTierIoU": 0.97947,
+      "detailScore": 0.33654,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Barracks_t5",
+      "family": "Barracks",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08465,
+      "bboxCoverage": 0.15332,
+      "bbox": [
+        279,
+        539,
+        745,
+        884
+      ],
+      "paletteColors16": 121,
+      "edgeDensity": 0.06312,
+      "lumaSpread": 198.34,
+      "previousTierIoU": 0.94915,
+      "detailScore": 0.33578,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Barracks_t6",
+      "family": "Barracks",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08794,
+      "bboxCoverage": 0.16354,
+      "bbox": [
+        279,
+        516,
+        745,
+        884
+      ],
+      "paletteColors16": 122,
+      "edgeDensity": 0.06696,
+      "lumaSpread": 198.34,
+      "previousTierIoU": 0.95868,
+      "detailScore": 0.34238,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Barracks_t7",
+      "family": "Barracks",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09122,
+      "bboxCoverage": 0.17377,
+      "bbox": [
+        279,
+        493,
+        745,
+        884
+      ],
+      "paletteColors16": 120,
+      "edgeDensity": 0.06994,
+      "lumaSpread": 195.18,
+      "previousTierIoU": 0.96783,
+      "detailScore": 0.34717,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Barracks_t8",
+      "family": "Barracks",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09449,
+      "bboxCoverage": 0.1831,
+      "bbox": [
+        279,
+        472,
+        745,
+        884
+      ],
+      "paletteColors16": 123,
+      "edgeDensity": 0.0713,
+      "lumaSpread": 202.28,
+      "previousTierIoU": 0.95866,
+      "detailScore": 0.35151,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Barracks_t9",
+      "family": "Barracks",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09777,
+      "bboxCoverage": 0.19332,
+      "bbox": [
+        279,
+        449,
+        745,
+        884
+      ],
+      "paletteColors16": 124,
+      "edgeDensity": 0.0749,
+      "lumaSpread": 205.21,
+      "previousTierIoU": 0.9601,
+      "detailScore": 0.35784,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Barracks_t10",
+      "family": "Barracks",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.10104,
+      "bboxCoverage": 0.2031,
+      "bbox": [
+        279,
+        427,
+        745,
+        884
+      ],
+      "paletteColors16": 121,
+      "edgeDensity": 0.07676,
+      "lumaSpread": 204.13,
+      "previousTierIoU": 0.95913,
+      "detailScore": 0.36106,
+      "grade": "C",
+      "concerns": [
+        "excess-transparent-canvas"
+      ]
+    },
+    {
+      "id": "Embassy_t1",
+      "family": "Embassy",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05684,
+      "bboxCoverage": 0.09954,
+      "bbox": [
+        318,
+        596,
+        706,
+        865
+      ],
+      "paletteColors16": 78,
+      "edgeDensity": 0.04402,
+      "lumaSpread": 182.41,
+      "previousTierIoU": null,
+      "detailScore": 0.29125,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Embassy_t2",
+      "family": "Embassy",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.06082,
+      "bboxCoverage": 0.10953,
+      "bbox": [
+        318,
+        569,
+        706,
+        865
+      ],
+      "paletteColors16": 89,
+      "edgeDensity": 0.04936,
+      "lumaSpread": 195.13,
+      "previousTierIoU": 0.93227,
+      "detailScore": 0.30231,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Embassy_t3",
+      "family": "Embassy",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.06381,
+      "bboxCoverage": 0.11471,
+      "bbox": [
+        318,
+        555,
+        706,
+        865
+      ],
+      "paletteColors16": 97,
+      "edgeDensity": 0.05171,
+      "lumaSpread": 190.13,
+      "previousTierIoU": 0.95437,
+      "detailScore": 0.30828,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Embassy_t4",
+      "family": "Embassy",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.06747,
+      "bboxCoverage": 0.12507,
+      "bbox": [
+        318,
+        527,
+        706,
+        865
+      ],
+      "paletteColors16": 98,
+      "edgeDensity": 0.05593,
+      "lumaSpread": 191.13,
+      "previousTierIoU": 0.94946,
+      "detailScore": 0.31531,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Embassy_t5",
+      "family": "Embassy",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07464,
+      "bboxCoverage": 0.13952,
+      "bbox": [
+        319,
+        486,
+        705,
+        865
+      ],
+      "paletteColors16": 106,
+      "edgeDensity": 0.05531,
+      "lumaSpread": 190.55,
+      "previousTierIoU": 0.89577,
+      "detailScore": 0.32007,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Embassy_t6",
+      "family": "Embassy",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07745,
+      "bboxCoverage": 0.14614,
+      "bbox": [
+        319,
+        468,
+        705,
+        865
+      ],
+      "paletteColors16": 108,
+      "edgeDensity": 0.05928,
+      "lumaSpread": 191.27,
+      "previousTierIoU": 0.92615,
+      "detailScore": 0.32633,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Embassy_t7",
+      "family": "Embassy",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08061,
+      "bboxCoverage": 0.1524,
+      "bbox": [
+        319,
+        451,
+        705,
+        865
+      ],
+      "paletteColors16": 104,
+      "edgeDensity": 0.06238,
+      "lumaSpread": 193.27,
+      "previousTierIoU": 0.94065,
+      "detailScore": 0.32982,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Embassy_t8",
+      "family": "Embassy",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08339,
+      "bboxCoverage": 0.15903,
+      "bbox": [
+        319,
+        433,
+        705,
+        865
+      ],
+      "paletteColors16": 106,
+      "edgeDensity": 0.06411,
+      "lumaSpread": 194.34,
+      "previousTierIoU": 0.94524,
+      "detailScore": 0.33369,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Embassy_t9",
+      "family": "Embassy",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08657,
+      "bboxCoverage": 0.16529,
+      "bbox": [
+        319,
+        416,
+        705,
+        865
+      ],
+      "paletteColors16": 107,
+      "edgeDensity": 0.06548,
+      "lumaSpread": 195.41,
+      "previousTierIoU": 0.94958,
+      "detailScore": 0.33678,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Embassy_t10",
+      "family": "Embassy",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08935,
+      "bboxCoverage": 0.17191,
+      "bbox": [
+        319,
+        398,
+        705,
+        865
+      ],
+      "paletteColors16": 105,
+      "edgeDensity": 0.06696,
+      "lumaSpread": 195.48,
+      "previousTierIoU": 0.95109,
+      "detailScore": 0.33921,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Farm_t1",
+      "family": "Farm",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03477,
+      "bboxCoverage": 0.06756,
+      "bbox": [
+        358,
+        615,
+        666,
+        845
+      ],
+      "paletteColors16": 85,
+      "edgeDensity": 0.02964,
+      "lumaSpread": 209.23,
+      "previousTierIoU": null,
+      "detailScore": 0.27102,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Farm_t2",
+      "family": "Farm",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03663,
+      "bboxCoverage": 0.06756,
+      "bbox": [
+        358,
+        615,
+        666,
+        845
+      ],
+      "paletteColors16": 89,
+      "edgeDensity": 0.03336,
+      "lumaSpread": 209.23,
+      "previousTierIoU": 0.93333,
+      "detailScore": 0.27618,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Farm_t3",
+      "family": "Farm",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03761,
+      "bboxCoverage": 0.0702,
+      "bbox": [
+        358,
+        606,
+        666,
+        845
+      ],
+      "paletteColors16": 93,
+      "edgeDensity": 0.03522,
+      "lumaSpread": 208.23,
+      "previousTierIoU": 0.96774,
+      "detailScore": 0.2799,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Farm_t4",
+      "family": "Farm",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03982,
+      "bboxCoverage": 0.07314,
+      "bbox": [
+        358,
+        596,
+        666,
+        845
+      ],
+      "paletteColors16": 100,
+      "edgeDensity": 0.03869,
+      "lumaSpread": 208.15,
+      "previousTierIoU": 0.95092,
+      "detailScore": 0.28629,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Farm_t5",
+      "family": "Farm",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04896,
+      "bboxCoverage": 0.08459,
+      "bbox": [
+        358,
+        557,
+        666,
+        845
+      ],
+      "paletteColors16": 100,
+      "edgeDensity": 0.03993,
+      "lumaSpread": 203.01,
+      "previousTierIoU": 0.7931,
+      "detailScore": 0.29008,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Farm_t6",
+      "family": "Farm",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05093,
+      "bboxCoverage": 0.08812,
+      "bbox": [
+        358,
+        545,
+        666,
+        845
+      ],
+      "paletteColors16": 101,
+      "edgeDensity": 0.04266,
+      "lumaSpread": 204.94,
+      "previousTierIoU": 0.9381,
+      "detailScore": 0.29405,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Farm_t7",
+      "family": "Farm",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05524,
+      "bboxCoverage": 0.09194,
+      "bbox": [
+        358,
+        532,
+        666,
+        845
+      ],
+      "paletteColors16": 106,
+      "edgeDensity": 0.04576,
+      "lumaSpread": 202.0,
+      "previousTierIoU": 0.89083,
+      "detailScore": 0.29965,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Farm_t8",
+      "family": "Farm",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05777,
+      "bboxCoverage": 0.09546,
+      "bbox": [
+        358,
+        520,
+        666,
+        845
+      ],
+      "paletteColors16": 106,
+      "edgeDensity": 0.04985,
+      "lumaSpread": 202.57,
+      "previousTierIoU": 0.93333,
+      "detailScore": 0.30478,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Farm_t9",
+      "family": "Farm",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.06022,
+      "bboxCoverage": 0.09928,
+      "bbox": [
+        358,
+        507,
+        666,
+        845
+      ],
+      "paletteColors16": 108,
+      "edgeDensity": 0.05022,
+      "lumaSpread": 204.07,
+      "previousTierIoU": 0.95547,
+      "detailScore": 0.30659,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Farm_t10",
+      "family": "Farm",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.06256,
+      "bboxCoverage": 0.10427,
+      "bbox": [
+        358,
+        490,
+        666,
+        845
+      ],
+      "paletteColors16": 110,
+      "edgeDensity": 0.05196,
+      "lumaSpread": 206.01,
+      "previousTierIoU": 0.93462,
+      "detailScore": 0.3101,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Headquarters_t1",
+      "family": "Headquarters",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.13775,
+      "bboxCoverage": 0.24358,
+      "bbox": [
+        199,
+        516,
+        825,
+        924
+      ],
+      "paletteColors16": 94,
+      "edgeDensity": 0.09053,
+      "lumaSpread": 209.85,
+      "previousTierIoU": null,
+      "detailScore": 0.3766,
+      "grade": "C",
+      "concerns": [
+        "excess-transparent-canvas"
+      ]
+    },
+    {
+      "id": "Headquarters_t2",
+      "family": "Headquarters",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.14334,
+      "bboxCoverage": 0.26089,
+      "bbox": [
+        199,
+        487,
+        825,
+        924
+      ],
+      "paletteColors16": 98,
+      "edgeDensity": 0.09673,
+      "lumaSpread": 209.85,
+      "previousTierIoU": 0.96422,
+      "detailScore": 0.38812,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Headquarters_t3",
+      "family": "Headquarters",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.15528,
+      "bboxCoverage": 0.29014,
+      "bbox": [
+        199,
+        438,
+        825,
+        924
+      ],
+      "paletteColors16": 101,
+      "edgeDensity": 0.10454,
+      "lumaSpread": 209.85,
+      "previousTierIoU": 0.91862,
+      "detailScore": 0.40364,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Headquarters_t4",
+      "family": "Headquarters",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.16575,
+      "bboxCoverage": 0.31223,
+      "bbox": [
+        199,
+        401,
+        825,
+        924
+      ],
+      "paletteColors16": 104,
+      "edgeDensity": 0.11049,
+      "lumaSpread": 209.85,
+      "previousTierIoU": 0.94109,
+      "detailScore": 0.41562,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Headquarters_t5",
+      "family": "Headquarters",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.22424,
+      "bboxCoverage": 0.38862,
+      "bbox": [
+        199,
+        272,
+        824,
+        924
+      ],
+      "paletteColors16": 117,
+      "edgeDensity": 0.13728,
+      "lumaSpread": 214.0,
+      "previousTierIoU": 0.73587,
+      "detailScore": 0.46448,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Headquarters_t6",
+      "family": "Headquarters",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.2345,
+      "bboxCoverage": 0.40591,
+      "bbox": [
+        199,
+        243,
+        824,
+        924
+      ],
+      "paletteColors16": 117,
+      "edgeDensity": 0.14397,
+      "lumaSpread": 211.92,
+      "previousTierIoU": 0.94606,
+      "detailScore": 0.47536,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Headquarters_t7",
+      "family": "Headquarters",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.24465,
+      "bboxCoverage": 0.42319,
+      "bbox": [
+        199,
+        214,
+        824,
+        924
+      ],
+      "paletteColors16": 121,
+      "edgeDensity": 0.1467,
+      "lumaSpread": 211.92,
+      "previousTierIoU": 0.9424,
+      "detailScore": 0.48316,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Headquarters_t8",
+      "family": "Headquarters",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.26038,
+      "bboxCoverage": 0.44048,
+      "bbox": [
+        199,
+        185,
+        824,
+        924
+      ],
+      "paletteColors16": 138,
+      "edgeDensity": 0.16307,
+      "lumaSpread": 215.42,
+      "previousTierIoU": 0.92617,
+      "detailScore": 0.50936,
+      "grade": "B",
+      "concerns": []
+    },
+    {
+      "id": "Headquarters_t9",
+      "family": "Headquarters",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.27118,
+      "bboxCoverage": 0.45776,
+      "bbox": [
+        199,
+        156,
+        824,
+        924
+      ],
+      "paletteColors16": 135,
+      "edgeDensity": 0.16989,
+      "lumaSpread": 213.64,
+      "previousTierIoU": 0.94973,
+      "detailScore": 0.51949,
+      "grade": "B",
+      "concerns": []
+    },
+    {
+      "id": "Headquarters_t10",
+      "family": "Headquarters",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.282,
+      "bboxCoverage": 0.47505,
+      "bbox": [
+        199,
+        127,
+        824,
+        924
+      ],
+      "paletteColors16": 133,
+      "edgeDensity": 0.17994,
+      "lumaSpread": 211.92,
+      "previousTierIoU": 0.95502,
+      "detailScore": 0.53338,
+      "grade": "B",
+      "concerns": []
+    },
+    {
+      "id": "Hospital_t1",
+      "family": "Hospital",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07092,
+      "bboxCoverage": 0.13021,
+      "bbox": [
+        279,
+        592,
+        745,
+        885
+      ],
+      "paletteColors16": 92,
+      "edgeDensity": 0.05122,
+      "lumaSpread": 201.48,
+      "previousTierIoU": null,
+      "detailScore": 0.30961,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Hospital_t2",
+      "family": "Hospital",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07477,
+      "bboxCoverage": 0.14088,
+      "bbox": [
+        279,
+        568,
+        745,
+        885
+      ],
+      "paletteColors16": 99,
+      "edgeDensity": 0.05952,
+      "lumaSpread": 201.48,
+      "previousTierIoU": 0.94079,
+      "detailScore": 0.32284,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Hospital_t3",
+      "family": "Hospital",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07756,
+      "bboxCoverage": 0.14088,
+      "bbox": [
+        279,
+        568,
+        745,
+        885
+      ],
+      "paletteColors16": 104,
+      "edgeDensity": 0.06163,
+      "lumaSpread": 201.48,
+      "previousTierIoU": 0.96508,
+      "detailScore": 0.32656,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Hospital_t4",
+      "family": "Hospital",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07924,
+      "bboxCoverage": 0.14443,
+      "bbox": [
+        279,
+        560,
+        745,
+        885
+      ],
+      "paletteColors16": 102,
+      "edgeDensity": 0.0625,
+      "lumaSpread": 201.48,
+      "previousTierIoU": 0.98131,
+      "detailScore": 0.32766,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Hospital_t5",
+      "family": "Hospital",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08387,
+      "bboxCoverage": 0.16043,
+      "bbox": [
+        279,
+        523,
+        745,
+        884
+      ],
+      "paletteColors16": 121,
+      "edgeDensity": 0.06238,
+      "lumaSpread": 204.34,
+      "previousTierIoU": 0.93023,
+      "detailScore": 0.3365,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Hospital_t6",
+      "family": "Hospital",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08719,
+      "bboxCoverage": 0.16977,
+      "bbox": [
+        279,
+        502,
+        745,
+        884
+      ],
+      "paletteColors16": 114,
+      "edgeDensity": 0.06399,
+      "lumaSpread": 204.34,
+      "previousTierIoU": 0.9662,
+      "detailScore": 0.33819,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Hospital_t7",
+      "family": "Hospital",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09053,
+      "bboxCoverage": 0.17954,
+      "bbox": [
+        279,
+        480,
+        745,
+        884
+      ],
+      "paletteColors16": 123,
+      "edgeDensity": 0.06721,
+      "lumaSpread": 203.14,
+      "previousTierIoU": 0.9673,
+      "detailScore": 0.34636,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Hospital_t8",
+      "family": "Hospital",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09383,
+      "bboxCoverage": 0.18888,
+      "bbox": [
+        279,
+        459,
+        745,
+        884
+      ],
+      "paletteColors16": 125,
+      "edgeDensity": 0.07118,
+      "lumaSpread": 203.14,
+      "previousTierIoU": 0.95822,
+      "detailScore": 0.3532,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Hospital_t9",
+      "family": "Hospital",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09812,
+      "bboxCoverage": 0.20221,
+      "bbox": [
+        279,
+        429,
+        745,
+        884
+      ],
+      "paletteColors16": 130,
+      "edgeDensity": 0.07614,
+      "lumaSpread": 203.14,
+      "previousTierIoU": 0.9599,
+      "detailScore": 0.36283,
+      "grade": "C",
+      "concerns": [
+        "excess-transparent-canvas"
+      ]
+    },
+    {
+      "id": "Hospital_t10",
+      "family": "Hospital",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.10144,
+      "bboxCoverage": 0.21154,
+      "bbox": [
+        279,
+        408,
+        745,
+        884
+      ],
+      "paletteColors16": 132,
+      "edgeDensity": 0.08073,
+      "lumaSpread": 203.29,
+      "previousTierIoU": 0.96377,
+      "detailScore": 0.37033,
+      "grade": "C",
+      "concerns": [
+        "excess-transparent-canvas"
+      ]
+    },
+    {
+      "id": "House_t1",
+      "family": "House",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03902,
+      "bboxCoverage": 0.06756,
+      "bbox": [
+        358,
+        615,
+        666,
+        845
+      ],
+      "paletteColors16": 82,
+      "edgeDensity": 0.03175,
+      "lumaSpread": 199.84,
+      "previousTierIoU": null,
+      "detailScore": 0.27241,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "House_t2",
+      "family": "House",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04071,
+      "bboxCoverage": 0.06932,
+      "bbox": [
+        358,
+        609,
+        666,
+        845
+      ],
+      "paletteColors16": 83,
+      "edgeDensity": 0.03361,
+      "lumaSpread": 199.84,
+      "previousTierIoU": 0.95732,
+      "detailScore": 0.27507,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "House_t3",
+      "family": "House",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04122,
+      "bboxCoverage": 0.0705,
+      "bbox": [
+        358,
+        605,
+        666,
+        845
+      ],
+      "paletteColors16": 90,
+      "edgeDensity": 0.03497,
+      "lumaSpread": 199.84,
+      "previousTierIoU": 0.99394,
+      "detailScore": 0.27882,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "House_t4",
+      "family": "House",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0428,
+      "bboxCoverage": 0.07578,
+      "bbox": [
+        358,
+        587,
+        666,
+        845
+      ],
+      "paletteColors16": 92,
+      "edgeDensity": 0.03671,
+      "lumaSpread": 199.91,
+      "previousTierIoU": 0.9593,
+      "detailScore": 0.2824,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "House_t5",
+      "family": "House",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04751,
+      "bboxCoverage": 0.08665,
+      "bbox": [
+        358,
+        550,
+        666,
+        845
+      ],
+      "paletteColors16": 99,
+      "edgeDensity": 0.03906,
+      "lumaSpread": 200.55,
+      "previousTierIoU": 0.88021,
+      "detailScore": 0.2893,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "House_t6",
+      "family": "House",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04918,
+      "bboxCoverage": 0.09047,
+      "bbox": [
+        358,
+        537,
+        666,
+        845
+      ],
+      "paletteColors16": 105,
+      "edgeDensity": 0.04129,
+      "lumaSpread": 200.55,
+      "previousTierIoU": 0.95455,
+      "detailScore": 0.29426,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "House_t7",
+      "family": "House",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05118,
+      "bboxCoverage": 0.09488,
+      "bbox": [
+        358,
+        522,
+        666,
+        845
+      ],
+      "paletteColors16": 104,
+      "edgeDensity": 0.04365,
+      "lumaSpread": 200.55,
+      "previousTierIoU": 0.9378,
+      "detailScore": 0.29743,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "House_t8",
+      "family": "House",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05278,
+      "bboxCoverage": 0.09899,
+      "bbox": [
+        358,
+        508,
+        666,
+        845
+      ],
+      "paletteColors16": 111,
+      "edgeDensity": 0.04563,
+      "lumaSpread": 200.55,
+      "previousTierIoU": 0.94444,
+      "detailScore": 0.30248,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "House_t9",
+      "family": "House",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0551,
+      "bboxCoverage": 0.10398,
+      "bbox": [
+        358,
+        491,
+        666,
+        845
+      ],
+      "paletteColors16": 114,
+      "edgeDensity": 0.0465,
+      "lumaSpread": 200.55,
+      "previousTierIoU": 0.94196,
+      "detailScore": 0.30536,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "House_t10",
+      "family": "House",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05677,
+      "bboxCoverage": 0.10809,
+      "bbox": [
+        358,
+        477,
+        666,
+        845
+      ],
+      "paletteColors16": 111,
+      "edgeDensity": 0.047,
+      "lumaSpread": 200.55,
+      "previousTierIoU": 0.96491,
+      "detailScore": 0.30589,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Refinery_t1",
+      "family": "Refinery",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03221,
+      "bboxCoverage": 0.06462,
+      "bbox": [
+        358,
+        625,
+        666,
+        845
+      ],
+      "paletteColors16": 72,
+      "edgeDensity": 0.02852,
+      "lumaSpread": 209.57,
+      "previousTierIoU": null,
+      "detailScore": 0.26541,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Refinery_t2",
+      "family": "Refinery",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03643,
+      "bboxCoverage": 0.07285,
+      "bbox": [
+        358,
+        597,
+        666,
+        845
+      ],
+      "paletteColors16": 81,
+      "edgeDensity": 0.03336,
+      "lumaSpread": 209.57,
+      "previousTierIoU": 0.87248,
+      "detailScore": 0.27498,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Refinery_t3",
+      "family": "Refinery",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03858,
+      "bboxCoverage": 0.08019,
+      "bbox": [
+        358,
+        572,
+        666,
+        845
+      ],
+      "paletteColors16": 88,
+      "edgeDensity": 0.03609,
+      "lumaSpread": 206.57,
+      "previousTierIoU": 0.94304,
+      "detailScore": 0.28151,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Refinery_t4",
+      "family": "Refinery",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04269,
+      "bboxCoverage": 0.08254,
+      "bbox": [
+        358,
+        564,
+        666,
+        845
+      ],
+      "paletteColors16": 93,
+      "edgeDensity": 0.03943,
+      "lumaSpread": 204.78,
+      "previousTierIoU": 0.90805,
+      "detailScore": 0.28706,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Refinery_t5",
+      "family": "Refinery",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0492,
+      "bboxCoverage": 0.10486,
+      "bbox": [
+        358,
+        488,
+        666,
+        845
+      ],
+      "paletteColors16": 98,
+      "edgeDensity": 0.04204,
+      "lumaSpread": 203.71,
+      "previousTierIoU": 0.83575,
+      "detailScore": 0.2961,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Refinery_t6",
+      "family": "Refinery",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0511,
+      "bboxCoverage": 0.11074,
+      "bbox": [
+        358,
+        468,
+        666,
+        845
+      ],
+      "paletteColors16": 103,
+      "edgeDensity": 0.04328,
+      "lumaSpread": 210.94,
+      "previousTierIoU": 0.94419,
+      "detailScore": 0.30014,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Refinery_t7",
+      "family": "Refinery",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0542,
+      "bboxCoverage": 0.11632,
+      "bbox": [
+        358,
+        449,
+        666,
+        845
+      ],
+      "paletteColors16": 102,
+      "edgeDensity": 0.04563,
+      "lumaSpread": 202.48,
+      "previousTierIoU": 0.89655,
+      "detailScore": 0.30357,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Refinery_t8",
+      "family": "Refinery",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05611,
+      "bboxCoverage": 0.12219,
+      "bbox": [
+        358,
+        429,
+        666,
+        845
+      ],
+      "paletteColors16": 107,
+      "edgeDensity": 0.04725,
+      "lumaSpread": 202.92,
+      "previousTierIoU": 0.94142,
+      "detailScore": 0.30801,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Refinery_t9",
+      "family": "Refinery",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05894,
+      "bboxCoverage": 0.1407,
+      "bbox": [
+        358,
+        366,
+        666,
+        845
+      ],
+      "paletteColors16": 112,
+      "edgeDensity": 0.04861,
+      "lumaSpread": 202.27,
+      "previousTierIoU": 0.92032,
+      "detailScore": 0.3149,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Refinery_t10",
+      "family": "Refinery",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.06083,
+      "bboxCoverage": 0.14628,
+      "bbox": [
+        358,
+        347,
+        666,
+        845
+      ],
+      "paletteColors16": 113,
+      "edgeDensity": 0.04998,
+      "lumaSpread": 202.99,
+      "previousTierIoU": 0.93411,
+      "detailScore": 0.31785,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ResearchLab_t1",
+      "family": "ResearchLab",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07375,
+      "bboxCoverage": 0.13421,
+      "bbox": [
+        279,
+        583,
+        745,
+        885
+      ],
+      "paletteColors16": 90,
+      "edgeDensity": 0.05233,
+      "lumaSpread": 201.84,
+      "previousTierIoU": null,
+      "detailScore": 0.31108,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ResearchLab_t2",
+      "family": "ResearchLab",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08031,
+      "bboxCoverage": 0.14399,
+      "bbox": [
+        279,
+        561,
+        745,
+        885
+      ],
+      "paletteColors16": 99,
+      "edgeDensity": 0.06039,
+      "lumaSpread": 201.84,
+      "previousTierIoU": 0.91212,
+      "detailScore": 0.32444,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ResearchLab_t3",
+      "family": "ResearchLab",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0829,
+      "bboxCoverage": 0.14977,
+      "bbox": [
+        279,
+        548,
+        745,
+        885
+      ],
+      "paletteColors16": 100,
+      "edgeDensity": 0.06337,
+      "lumaSpread": 201.84,
+      "previousTierIoU": 0.96774,
+      "detailScore": 0.32915,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "ResearchLab_t4",
+      "family": "ResearchLab",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08349,
+      "bboxCoverage": 0.14977,
+      "bbox": [
+        279,
+        548,
+        745,
+        885
+      ],
+      "paletteColors16": 101,
+      "edgeDensity": 0.06386,
+      "lumaSpread": 201.73,
+      "previousTierIoU": 0.99128,
+      "detailScore": 0.32998,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "ResearchLab_t5",
+      "family": "ResearchLab",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08764,
+      "bboxCoverage": 0.18443,
+      "bbox": [
+        279,
+        469,
+        745,
+        884
+      ],
+      "paletteColors16": 110,
+      "edgeDensity": 0.0656,
+      "lumaSpread": 214.58,
+      "previousTierIoU": 0.9446,
+      "detailScore": 0.34189,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ResearchLab_t6",
+      "family": "ResearchLab",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08964,
+      "bboxCoverage": 0.19332,
+      "bbox": [
+        279,
+        449,
+        745,
+        884
+      ],
+      "paletteColors16": 107,
+      "edgeDensity": 0.0661,
+      "lumaSpread": 214.51,
+      "previousTierIoU": 0.98352,
+      "detailScore": 0.34345,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "ResearchLab_t7",
+      "family": "ResearchLab",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09172,
+      "bboxCoverage": 0.20176,
+      "bbox": [
+        279,
+        430,
+        745,
+        884
+      ],
+      "paletteColors16": 101,
+      "edgeDensity": 0.06659,
+      "lumaSpread": 215.58,
+      "previousTierIoU": 0.97849,
+      "detailScore": 0.34404,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "ResearchLab_t8",
+      "family": "ResearchLab",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09371,
+      "bboxCoverage": 0.21065,
+      "bbox": [
+        279,
+        410,
+        745,
+        884
+      ],
+      "paletteColors16": 102,
+      "edgeDensity": 0.06895,
+      "lumaSpread": 215.23,
+      "previousTierIoU": 0.97382,
+      "detailScore": 0.34876,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "ResearchLab_t9",
+      "family": "ResearchLab",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09665,
+      "bboxCoverage": 0.23954,
+      "bbox": [
+        279,
+        345,
+        745,
+        884
+      ],
+      "paletteColors16": 103,
+      "edgeDensity": 0.07019,
+      "lumaSpread": 215.58,
+      "previousTierIoU": 0.96939,
+      "detailScore": 0.35657,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "ResearchLab_t10",
+      "family": "ResearchLab",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09865,
+      "bboxCoverage": 0.24798,
+      "bbox": [
+        279,
+        326,
+        745,
+        884
+      ],
+      "paletteColors16": 103,
+      "edgeDensity": 0.07205,
+      "lumaSpread": 214.58,
+      "previousTierIoU": 0.97,
+      "detailScore": 0.36038,
+      "grade": "C",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Sawmill_t1",
+      "family": "Sawmill",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03678,
+      "bboxCoverage": 0.06345,
+      "bbox": [
+        358,
+        629,
+        666,
+        845
+      ],
+      "paletteColors16": 74,
+      "edgeDensity": 0.02765,
+      "lumaSpread": 175.01,
+      "previousTierIoU": null,
+      "detailScore": 0.26481,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Sawmill_t2",
+      "family": "Sawmill",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04118,
+      "bboxCoverage": 0.08048,
+      "bbox": [
+        358,
+        571,
+        666,
+        845
+      ],
+      "paletteColors16": 80,
+      "edgeDensity": 0.03125,
+      "lumaSpread": 175.01,
+      "previousTierIoU": 0.90854,
+      "detailScore": 0.27406,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Sawmill_t3",
+      "family": "Sawmill",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04401,
+      "bboxCoverage": 0.08871,
+      "bbox": [
+        358,
+        543,
+        666,
+        845
+      ],
+      "paletteColors16": 82,
+      "edgeDensity": 0.03361,
+      "lumaSpread": 175.01,
+      "previousTierIoU": 0.94253,
+      "detailScore": 0.27893,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Sawmill_t4",
+      "family": "Sawmill",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04685,
+      "bboxCoverage": 0.09341,
+      "bbox": [
+        358,
+        527,
+        666,
+        845
+      ],
+      "paletteColors16": 90,
+      "edgeDensity": 0.03609,
+      "lumaSpread": 188.87,
+      "previousTierIoU": 0.94565,
+      "detailScore": 0.28493,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Sawmill_t5",
+      "family": "Sawmill",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05225,
+      "bboxCoverage": 0.1031,
+      "bbox": [
+        358,
+        494,
+        666,
+        845
+      ],
+      "paletteColors16": 92,
+      "edgeDensity": 0.0434,
+      "lumaSpread": 220.01,
+      "previousTierIoU": 0.88462,
+      "detailScore": 0.29543,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Sawmill_t6",
+      "family": "Sawmill",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05283,
+      "bboxCoverage": 0.10751,
+      "bbox": [
+        358,
+        479,
+        666,
+        845
+      ],
+      "paletteColors16": 98,
+      "edgeDensity": 0.04328,
+      "lumaSpread": 220.94,
+      "previousTierIoU": 0.92627,
+      "detailScore": 0.29799,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Sawmill_t7",
+      "family": "Sawmill",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05387,
+      "bboxCoverage": 0.11221,
+      "bbox": [
+        358,
+        463,
+        666,
+        845
+      ],
+      "paletteColors16": 97,
+      "edgeDensity": 0.04514,
+      "lumaSpread": 220.36,
+      "previousTierIoU": 0.91855,
+      "detailScore": 0.3007,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Sawmill_t8",
+      "family": "Sawmill",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05443,
+      "bboxCoverage": 0.11691,
+      "bbox": [
+        358,
+        447,
+        666,
+        845
+      ],
+      "paletteColors16": 98,
+      "edgeDensity": 0.04563,
+      "lumaSpread": 222.15,
+      "previousTierIoU": 0.93274,
+      "detailScore": 0.30253,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Sawmill_t9",
+      "family": "Sawmill",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05525,
+      "bboxCoverage": 0.12131,
+      "bbox": [
+        358,
+        432,
+        666,
+        845
+      ],
+      "paletteColors16": 101,
+      "edgeDensity": 0.04725,
+      "lumaSpread": 222.08,
+      "previousTierIoU": 0.93421,
+      "detailScore": 0.30608,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Sawmill_t10",
+      "family": "Sawmill",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05647,
+      "bboxCoverage": 0.12601,
+      "bbox": [
+        358,
+        416,
+        666,
+        845
+      ],
+      "paletteColors16": 105,
+      "edgeDensity": 0.04861,
+      "lumaSpread": 221.15,
+      "previousTierIoU": 0.91561,
+      "detailScore": 0.30971,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ShootingRange_t1",
+      "family": "ShootingRange",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07022,
+      "bboxCoverage": 0.12844,
+      "bbox": [
+        279,
+        596,
+        745,
+        885
+      ],
+      "paletteColors16": 83,
+      "edgeDensity": 0.05357,
+      "lumaSpread": 176.13,
+      "previousTierIoU": null,
+      "detailScore": 0.30913,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ShootingRange_t2",
+      "family": "ShootingRange",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07669,
+      "bboxCoverage": 0.13599,
+      "bbox": [
+        279,
+        579,
+        745,
+        885
+      ],
+      "paletteColors16": 93,
+      "edgeDensity": 0.06027,
+      "lumaSpread": 196.13,
+      "previousTierIoU": 0.90997,
+      "detailScore": 0.32084,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ShootingRange_t3",
+      "family": "ShootingRange",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08098,
+      "bboxCoverage": 0.13599,
+      "bbox": [
+        279,
+        579,
+        745,
+        885
+      ],
+      "paletteColors16": 95,
+      "edgeDensity": 0.06262,
+      "lumaSpread": 196.13,
+      "previousTierIoU": 0.94529,
+      "detailScore": 0.32395,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ShootingRange_t4",
+      "family": "ShootingRange",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.086,
+      "bboxCoverage": 0.1591,
+      "bbox": [
+        279,
+        527,
+        745,
+        885
+      ],
+      "paletteColors16": 100,
+      "edgeDensity": 0.0656,
+      "lumaSpread": 196.13,
+      "previousTierIoU": 0.94,
+      "detailScore": 0.33355,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ShootingRange_t5",
+      "family": "ShootingRange",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08845,
+      "bboxCoverage": 0.17021,
+      "bbox": [
+        279,
+        501,
+        745,
+        884
+      ],
+      "paletteColors16": 112,
+      "edgeDensity": 0.06647,
+      "lumaSpread": 197.27,
+      "previousTierIoU": 0.95879,
+      "detailScore": 0.34036,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ShootingRange_t6",
+      "family": "ShootingRange",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09026,
+      "bboxCoverage": 0.17821,
+      "bbox": [
+        279,
+        483,
+        745,
+        884
+      ],
+      "paletteColors16": 111,
+      "edgeDensity": 0.06833,
+      "lumaSpread": 197.27,
+      "previousTierIoU": 0.97574,
+      "detailScore": 0.34377,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "ShootingRange_t7",
+      "family": "ShootingRange",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09234,
+      "bboxCoverage": 0.18576,
+      "bbox": [
+        279,
+        466,
+        745,
+        884
+      ],
+      "paletteColors16": 115,
+      "edgeDensity": 0.06932,
+      "lumaSpread": 197.35,
+      "previousTierIoU": 0.97619,
+      "detailScore": 0.34762,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "ShootingRange_t8",
+      "family": "ShootingRange",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09417,
+      "bboxCoverage": 0.19332,
+      "bbox": [
+        279,
+        449,
+        745,
+        884
+      ],
+      "paletteColors16": 117,
+      "edgeDensity": 0.07143,
+      "lumaSpread": 197.35,
+      "previousTierIoU": 0.97409,
+      "detailScore": 0.35208,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "ShootingRange_t9",
+      "family": "ShootingRange",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09747,
+      "bboxCoverage": 0.20399,
+      "bbox": [
+        279,
+        425,
+        745,
+        884
+      ],
+      "paletteColors16": 110,
+      "edgeDensity": 0.07217,
+      "lumaSpread": 197.35,
+      "previousTierIoU": 0.9601,
+      "detailScore": 0.35312,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "ShootingRange_t10",
+      "family": "ShootingRange",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09927,
+      "bboxCoverage": 0.21154,
+      "bbox": [
+        279,
+        408,
+        745,
+        884
+      ],
+      "paletteColors16": 112,
+      "edgeDensity": 0.07416,
+      "lumaSpread": 197.35,
+      "previousTierIoU": 0.96829,
+      "detailScore": 0.35745,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "SteelMill_t1",
+      "family": "SteelMill",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03579,
+      "bboxCoverage": 0.07461,
+      "bbox": [
+        358,
+        591,
+        666,
+        845
+      ],
+      "paletteColors16": 63,
+      "edgeDensity": 0.03323,
+      "lumaSpread": 193.48,
+      "previousTierIoU": null,
+      "detailScore": 0.26997,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "SteelMill_t2",
+      "family": "SteelMill",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03991,
+      "bboxCoverage": 0.07901,
+      "bbox": [
+        358,
+        576,
+        666,
+        845
+      ],
+      "paletteColors16": 75,
+      "edgeDensity": 0.0372,
+      "lumaSpread": 199.29,
+      "previousTierIoU": 0.88095,
+      "detailScore": 0.27867,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "SteelMill_t3",
+      "family": "SteelMill",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04119,
+      "bboxCoverage": 0.07901,
+      "bbox": [
+        358,
+        576,
+        666,
+        845
+      ],
+      "paletteColors16": 77,
+      "edgeDensity": 0.03733,
+      "lumaSpread": 212.21,
+      "previousTierIoU": 0.96552,
+      "detailScore": 0.27938,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "SteelMill_t4",
+      "family": "SteelMill",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04393,
+      "bboxCoverage": 0.09253,
+      "bbox": [
+        358,
+        530,
+        666,
+        845
+      ],
+      "paletteColors16": 85,
+      "edgeDensity": 0.03819,
+      "lumaSpread": 212.21,
+      "previousTierIoU": 0.95604,
+      "detailScore": 0.28554,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "SteelMill_t5",
+      "family": "SteelMill",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04929,
+      "bboxCoverage": 0.10692,
+      "bbox": [
+        358,
+        481,
+        666,
+        845
+      ],
+      "paletteColors16": 92,
+      "edgeDensity": 0.04216,
+      "lumaSpread": 211.28,
+      "previousTierIoU": 0.88293,
+      "detailScore": 0.29492,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "SteelMill_t6",
+      "family": "SteelMill",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05108,
+      "bboxCoverage": 0.1125,
+      "bbox": [
+        358,
+        462,
+        666,
+        845
+      ],
+      "paletteColors16": 94,
+      "edgeDensity": 0.04439,
+      "lumaSpread": 211.28,
+      "previousTierIoU": 0.95775,
+      "detailScore": 0.29909,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "SteelMill_t7",
+      "family": "SteelMill",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05315,
+      "bboxCoverage": 0.11837,
+      "bbox": [
+        358,
+        442,
+        666,
+        845
+      ],
+      "paletteColors16": 109,
+      "edgeDensity": 0.04625,
+      "lumaSpread": 211.49,
+      "previousTierIoU": 0.95067,
+      "detailScore": 0.30672,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "SteelMill_t8",
+      "family": "SteelMill",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05493,
+      "bboxCoverage": 0.12395,
+      "bbox": [
+        358,
+        423,
+        666,
+        845
+      ],
+      "paletteColors16": 109,
+      "edgeDensity": 0.04787,
+      "lumaSpread": 211.49,
+      "previousTierIoU": 0.95652,
+      "detailScore": 0.30964,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "SteelMill_t9",
+      "family": "SteelMill",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05851,
+      "bboxCoverage": 0.13159,
+      "bbox": [
+        358,
+        397,
+        666,
+        845
+      ],
+      "paletteColors16": 121,
+      "edgeDensity": 0.05035,
+      "lumaSpread": 211.5,
+      "previousTierIoU": 0.93802,
+      "detailScore": 0.31743,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "SteelMill_t10",
+      "family": "SteelMill",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0603,
+      "bboxCoverage": 0.13747,
+      "bbox": [
+        358,
+        377,
+        666,
+        845
+      ],
+      "paletteColors16": 115,
+      "edgeDensity": 0.05196,
+      "lumaSpread": 215.43,
+      "previousTierIoU": 0.96386,
+      "detailScore": 0.31867,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "VehicleDepot_t1",
+      "family": "VehicleDepot",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07527,
+      "bboxCoverage": 0.13688,
+      "bbox": [
+        279,
+        577,
+        745,
+        885
+      ],
+      "paletteColors16": 76,
+      "edgeDensity": 0.05667,
+      "lumaSpread": 176.15,
+      "previousTierIoU": null,
+      "detailScore": 0.31222,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "VehicleDepot_t2",
+      "family": "VehicleDepot",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0765,
+      "bboxCoverage": 0.13688,
+      "bbox": [
+        279,
+        577,
+        745,
+        885
+      ],
+      "paletteColors16": 80,
+      "edgeDensity": 0.05903,
+      "lumaSpread": 213.29,
+      "previousTierIoU": 0.99359,
+      "detailScore": 0.31591,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "VehicleDepot_t3",
+      "family": "VehicleDepot",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07841,
+      "bboxCoverage": 0.13688,
+      "bbox": [
+        279,
+        577,
+        745,
+        885
+      ],
+      "paletteColors16": 87,
+      "edgeDensity": 0.06138,
+      "lumaSpread": 211.22,
+      "previousTierIoU": 0.97196,
+      "detailScore": 0.32047,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "VehicleDepot_t4",
+      "family": "VehicleDepot",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07922,
+      "bboxCoverage": 0.13688,
+      "bbox": [
+        279,
+        577,
+        745,
+        885
+      ],
+      "paletteColors16": 92,
+      "edgeDensity": 0.06275,
+      "lumaSpread": 211.22,
+      "previousTierIoU": 0.99074,
+      "detailScore": 0.32339,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "VehicleDepot_t5",
+      "family": "VehicleDepot",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08526,
+      "bboxCoverage": 0.15288,
+      "bbox": [
+        279,
+        540,
+        745,
+        884
+      ],
+      "paletteColors16": 110,
+      "edgeDensity": 0.06523,
+      "lumaSpread": 205.77,
+      "previousTierIoU": 0.92571,
+      "detailScore": 0.33473,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "VehicleDepot_t6",
+      "family": "VehicleDepot",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08744,
+      "bboxCoverage": 0.1591,
+      "bbox": [
+        279,
+        526,
+        745,
+        884
+      ],
+      "paletteColors16": 104,
+      "edgeDensity": 0.06523,
+      "lumaSpread": 204.21,
+      "previousTierIoU": 0.96648,
+      "detailScore": 0.33431,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "VehicleDepot_t7",
+      "family": "VehicleDepot",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09031,
+      "bboxCoverage": 0.16577,
+      "bbox": [
+        279,
+        511,
+        745,
+        884
+      ],
+      "paletteColors16": 109,
+      "edgeDensity": 0.06944,
+      "lumaSpread": 204.14,
+      "previousTierIoU": 0.94595,
+      "detailScore": 0.34172,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "VehicleDepot_t8",
+      "family": "VehicleDepot",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09362,
+      "bboxCoverage": 0.17243,
+      "bbox": [
+        279,
+        496,
+        745,
+        884
+      ],
+      "paletteColors16": 112,
+      "edgeDensity": 0.07155,
+      "lumaSpread": 204.14,
+      "previousTierIoU": 0.94271,
+      "detailScore": 0.34628,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "VehicleDepot_t9",
+      "family": "VehicleDepot",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09648,
+      "bboxCoverage": 0.17865,
+      "bbox": [
+        279,
+        482,
+        745,
+        884
+      ],
+      "paletteColors16": 110,
+      "edgeDensity": 0.07378,
+      "lumaSpread": 203.35,
+      "previousTierIoU": 0.93734,
+      "detailScore": 0.34942,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "VehicleDepot_t10",
+      "family": "VehicleDepot",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09909,
+      "bboxCoverage": 0.18532,
+      "bbox": [
+        279,
+        467,
+        745,
+        884
+      ],
+      "paletteColors16": 116,
+      "edgeDensity": 0.07577,
+      "lumaSpread": 203.35,
+      "previousTierIoU": 0.93447,
+      "detailScore": 0.35473,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas"
+      ]
+    },
+    {
+      "id": "Wall_corner_t1",
+      "family": "Wall_corner",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03388,
+      "bboxCoverage": 0.06521,
+      "bbox": [
+        358,
+        623,
+        666,
+        845
+      ],
+      "paletteColors16": 60,
+      "edgeDensity": 0.02046,
+      "lumaSpread": 169.29,
+      "previousTierIoU": null,
+      "detailScore": 0.2534,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_corner_t2",
+      "family": "Wall_corner",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03416,
+      "bboxCoverage": 0.0702,
+      "bbox": [
+        358,
+        606,
+        666,
+        845
+      ],
+      "paletteColors16": 60,
+      "edgeDensity": 0.02145,
+      "lumaSpread": 169.29,
+      "previousTierIoU": 0.98551,
+      "detailScore": 0.25553,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Wall_corner_t3",
+      "family": "Wall_corner",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0354,
+      "bboxCoverage": 0.07226,
+      "bbox": [
+        358,
+        599,
+        666,
+        845
+      ],
+      "paletteColors16": 66,
+      "edgeDensity": 0.02282,
+      "lumaSpread": 172.06,
+      "previousTierIoU": 0.98571,
+      "detailScore": 0.25918,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Wall_corner_t4",
+      "family": "Wall_corner",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0366,
+      "bboxCoverage": 0.07637,
+      "bbox": [
+        358,
+        585,
+        666,
+        845
+      ],
+      "paletteColors16": 71,
+      "edgeDensity": 0.02493,
+      "lumaSpread": 169.92,
+      "previousTierIoU": 0.96552,
+      "detailScore": 0.26378,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Wall_corner_t5",
+      "family": "Wall_corner",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04882,
+      "bboxCoverage": 0.09018,
+      "bbox": [
+        358,
+        537,
+        666,
+        844
+      ],
+      "paletteColors16": 59,
+      "edgeDensity": 0.03187,
+      "lumaSpread": 195.94,
+      "previousTierIoU": 0.74359,
+      "detailScore": 0.27068,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_corner_t6",
+      "family": "Wall_corner",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05044,
+      "bboxCoverage": 0.09311,
+      "bbox": [
+        358,
+        527,
+        666,
+        844
+      ],
+      "paletteColors16": 62,
+      "edgeDensity": 0.0315,
+      "lumaSpread": 197.15,
+      "previousTierIoU": 0.95074,
+      "detailScore": 0.27178,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_corner_t7",
+      "family": "Wall_corner",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05205,
+      "bboxCoverage": 0.09576,
+      "bbox": [
+        358,
+        518,
+        666,
+        844
+      ],
+      "paletteColors16": 65,
+      "edgeDensity": 0.03274,
+      "lumaSpread": 196.15,
+      "previousTierIoU": 0.96154,
+      "detailScore": 0.27455,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_corner_t8",
+      "family": "Wall_corner",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05391,
+      "bboxCoverage": 0.09869,
+      "bbox": [
+        358,
+        508,
+        666,
+        844
+      ],
+      "paletteColors16": 60,
+      "edgeDensity": 0.03249,
+      "lumaSpread": 216.95,
+      "previousTierIoU": 0.94444,
+      "detailScore": 0.27346,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_corner_t9",
+      "family": "Wall_corner",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05555,
+      "bboxCoverage": 0.10163,
+      "bbox": [
+        358,
+        498,
+        666,
+        844
+      ],
+      "paletteColors16": 63,
+      "edgeDensity": 0.03398,
+      "lumaSpread": 215.42,
+      "previousTierIoU": 0.96364,
+      "detailScore": 0.27656,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_corner_t10",
+      "family": "Wall_corner",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05714,
+      "bboxCoverage": 0.10427,
+      "bbox": [
+        358,
+        489,
+        666,
+        844
+      ],
+      "paletteColors16": 62,
+      "edgeDensity": 0.03509,
+      "lumaSpread": 216.36,
+      "previousTierIoU": 0.9476,
+      "detailScore": 0.27803,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_gate_t1",
+      "family": "Wall_gate",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07872,
+      "bboxCoverage": 0.19865,
+      "bbox": [
+        235,
+        530,
+        789,
+        906
+      ],
+      "paletteColors16": 78,
+      "edgeDensity": 0.0527,
+      "lumaSpread": 179.64,
+      "previousTierIoU": null,
+      "detailScore": 0.32179,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_gate_t2",
+      "family": "Wall_gate",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07922,
+      "bboxCoverage": 0.19865,
+      "bbox": [
+        235,
+        530,
+        789,
+        906
+      ],
+      "paletteColors16": 87,
+      "edgeDensity": 0.05283,
+      "lumaSpread": 191.64,
+      "previousTierIoU": 0.99698,
+      "detailScore": 0.32454,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Wall_gate_t3",
+      "family": "Wall_gate",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0835,
+      "bboxCoverage": 0.20975,
+      "bbox": [
+        235,
+        509,
+        789,
+        906
+      ],
+      "paletteColors16": 91,
+      "edgeDensity": 0.05667,
+      "lumaSpread": 189.72,
+      "previousTierIoU": 0.95115,
+      "detailScore": 0.33221,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_gate_t4",
+      "family": "Wall_gate",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0855,
+      "bboxCoverage": 0.21715,
+      "bbox": [
+        235,
+        495,
+        789,
+        906
+      ],
+      "paletteColors16": 98,
+      "edgeDensity": 0.0594,
+      "lumaSpread": 189.72,
+      "previousTierIoU": 0.97479,
+      "detailScore": 0.33876,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Wall_gate_t5",
+      "family": "Wall_gate",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.12287,
+      "bboxCoverage": 0.2536,
+      "bbox": [
+        235,
+        426,
+        789,
+        906
+      ],
+      "paletteColors16": 104,
+      "edgeDensity": 0.07912,
+      "lumaSpread": 208.85,
+      "previousTierIoU": 0.69336,
+      "detailScore": 0.36944,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Wall_gate_t6",
+      "family": "Wall_gate",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.12721,
+      "bboxCoverage": 0.261,
+      "bbox": [
+        235,
+        412,
+        789,
+        906
+      ],
+      "paletteColors16": 112,
+      "edgeDensity": 0.08259,
+      "lumaSpread": 209.79,
+      "previousTierIoU": 0.93692,
+      "detailScore": 0.37708,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Wall_gate_t7",
+      "family": "Wall_gate",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.13107,
+      "bboxCoverage": 0.26787,
+      "bbox": [
+        235,
+        399,
+        789,
+        906
+      ],
+      "paletteColors16": 110,
+      "edgeDensity": 0.0847,
+      "lumaSpread": 206.86,
+      "previousTierIoU": 0.96182,
+      "detailScore": 0.38023,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Wall_gate_t8",
+      "family": "Wall_gate",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.13413,
+      "bboxCoverage": 0.27526,
+      "bbox": [
+        235,
+        385,
+        789,
+        906
+      ],
+      "paletteColors16": 115,
+      "edgeDensity": 0.08445,
+      "lumaSpread": 211.93,
+      "previousTierIoU": 0.92845,
+      "detailScore": 0.38301,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Wall_gate_t9",
+      "family": "Wall_gate",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.13721,
+      "bboxCoverage": 0.28266,
+      "bbox": [
+        235,
+        371,
+        789,
+        906
+      ],
+      "paletteColors16": 110,
+      "edgeDensity": 0.08891,
+      "lumaSpread": 209.64,
+      "previousTierIoU": 0.92869,
+      "detailScore": 0.38792,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Wall_gate_t10",
+      "family": "Wall_gate",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.14026,
+      "bboxCoverage": 0.28953,
+      "bbox": [
+        235,
+        358,
+        789,
+        906
+      ],
+      "paletteColors16": 111,
+      "edgeDensity": 0.09536,
+      "lumaSpread": 209.99,
+      "previousTierIoU": 0.94992,
+      "detailScore": 0.39659,
+      "grade": "C",
+      "concerns": []
+    },
+    {
+      "id": "Wall_straight_t1",
+      "family": "Wall_straight",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.01781,
+      "bboxCoverage": 0.03418,
+      "bbox": [
+        409,
+        645,
+        615,
+        819
+      ],
+      "paletteColors16": 48,
+      "edgeDensity": 0.01463,
+      "lumaSpread": 155.36,
+      "previousTierIoU": null,
+      "detailScore": 0.2312,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_straight_t2",
+      "family": "Wall_straight",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.01878,
+      "bboxCoverage": 0.03615,
+      "bbox": [
+        409,
+        635,
+        615,
+        819
+      ],
+      "paletteColors16": 57,
+      "edgeDensity": 0.01662,
+      "lumaSpread": 155.36,
+      "previousTierIoU": 0.91358,
+      "detailScore": 0.23637,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_straight_t3",
+      "family": "Wall_straight",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.02026,
+      "bboxCoverage": 0.03772,
+      "bbox": [
+        409,
+        627,
+        615,
+        819
+      ],
+      "paletteColors16": 61,
+      "edgeDensity": 0.01736,
+      "lumaSpread": 155.36,
+      "previousTierIoU": 0.95294,
+      "detailScore": 0.23867,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_straight_t4",
+      "family": "Wall_straight",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.0216,
+      "bboxCoverage": 0.04047,
+      "bbox": [
+        409,
+        613,
+        615,
+        819
+      ],
+      "paletteColors16": 70,
+      "edgeDensity": 0.01848,
+      "lumaSpread": 158.78,
+      "previousTierIoU": 0.94444,
+      "detailScore": 0.24736,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_straight_t5",
+      "family": "Wall_straight",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03378,
+      "bboxCoverage": 0.04961,
+      "bbox": [
+        410,
+        564,
+        614,
+        819
+      ],
+      "paletteColors16": 59,
+      "edgeDensity": 0.02741,
+      "lumaSpread": 205.78,
+      "previousTierIoU": 0.6383,
+      "detailScore": 0.2572,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_straight_t6",
+      "family": "Wall_straight",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03543,
+      "bboxCoverage": 0.05156,
+      "bbox": [
+        410,
+        554,
+        614,
+        819
+      ],
+      "paletteColors16": 59,
+      "edgeDensity": 0.02976,
+      "lumaSpread": 204.06,
+      "previousTierIoU": 0.92715,
+      "detailScore": 0.26014,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_straight_t7",
+      "family": "Wall_straight",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03705,
+      "bboxCoverage": 0.0535,
+      "bbox": [
+        410,
+        544,
+        614,
+        819
+      ],
+      "paletteColors16": 57,
+      "edgeDensity": 0.02889,
+      "lumaSpread": 206.56,
+      "previousTierIoU": 0.95484,
+      "detailScore": 0.25905,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_straight_t8",
+      "family": "Wall_straight",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.03871,
+      "bboxCoverage": 0.05545,
+      "bbox": [
+        410,
+        534,
+        614,
+        819
+      ],
+      "paletteColors16": 65,
+      "edgeDensity": 0.03051,
+      "lumaSpread": 199.06,
+      "previousTierIoU": 0.93252,
+      "detailScore": 0.26352,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_straight_t9",
+      "family": "Wall_straight",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04033,
+      "bboxCoverage": 0.0572,
+      "bbox": [
+        410,
+        525,
+        614,
+        819
+      ],
+      "paletteColors16": 63,
+      "edgeDensity": 0.03175,
+      "lumaSpread": 202.34,
+      "previousTierIoU": 0.95238,
+      "detailScore": 0.26465,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_straight_t10",
+      "family": "Wall_straight",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04197,
+      "bboxCoverage": 0.05914,
+      "bbox": [
+        410,
+        515,
+        614,
+        819
+      ],
+      "paletteColors16": 65,
+      "edgeDensity": 0.03162,
+      "lumaSpread": 196.84,
+      "previousTierIoU": 0.93714,
+      "detailScore": 0.26551,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_tower_t1",
+      "family": "Wall_tower",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.02871,
+      "bboxCoverage": 0.04249,
+      "bbox": [
+        413,
+        592,
+        611,
+        817
+      ],
+      "paletteColors16": 70,
+      "edgeDensity": 0.02604,
+      "lumaSpread": 200.41,
+      "previousTierIoU": null,
+      "detailScore": 0.25742,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_tower_t2",
+      "family": "Wall_tower",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.02887,
+      "bboxCoverage": 0.04437,
+      "bbox": [
+        413,
+        582,
+        611,
+        817
+      ],
+      "paletteColors16": 72,
+      "edgeDensity": 0.02579,
+      "lumaSpread": 200.41,
+      "previousTierIoU": 1.0,
+      "detailScore": 0.25814,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Wall_tower_t3",
+      "family": "Wall_tower",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.02935,
+      "bboxCoverage": 0.04928,
+      "bbox": [
+        413,
+        556,
+        611,
+        817
+      ],
+      "paletteColors16": 71,
+      "edgeDensity": 0.02679,
+      "lumaSpread": 200.41,
+      "previousTierIoU": 0.98246,
+      "detailScore": 0.25997,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Wall_tower_t4",
+      "family": "Wall_tower",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.02973,
+      "bboxCoverage": 0.05079,
+      "bbox": [
+        413,
+        548,
+        611,
+        817
+      ],
+      "paletteColors16": 77,
+      "edgeDensity": 0.02716,
+      "lumaSpread": 200.41,
+      "previousTierIoU": 0.98276,
+      "detailScore": 0.26244,
+      "grade": "D",
+      "concerns": [
+        "tiny-readable-silhouette",
+        "excess-transparent-canvas",
+        "low-material-variety",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Wall_tower_t5",
+      "family": "Wall_tower",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04729,
+      "bboxCoverage": 0.0701,
+      "bbox": [
+        414,
+        442,
+        610,
+        817
+      ],
+      "paletteColors16": 84,
+      "edgeDensity": 0.03398,
+      "lumaSpread": 198.13,
+      "previousTierIoU": 0.62366,
+      "detailScore": 0.27593,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_tower_t6",
+      "family": "Wall_tower",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.04869,
+      "bboxCoverage": 0.0729,
+      "bbox": [
+        414,
+        427,
+        610,
+        817
+      ],
+      "paletteColors16": 89,
+      "edgeDensity": 0.03348,
+      "lumaSpread": 198.2,
+      "previousTierIoU": 0.89447,
+      "detailScore": 0.27745,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_tower_t7",
+      "family": "Wall_tower",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05009,
+      "bboxCoverage": 0.0757,
+      "bbox": [
+        414,
+        412,
+        610,
+        817
+      ],
+      "paletteColors16": 87,
+      "edgeDensity": 0.03398,
+      "lumaSpread": 199.7,
+      "previousTierIoU": 0.89706,
+      "detailScore": 0.278,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_tower_t8",
+      "family": "Wall_tower",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05173,
+      "bboxCoverage": 0.08355,
+      "bbox": [
+        414,
+        370,
+        610,
+        817
+      ],
+      "paletteColors16": 92,
+      "edgeDensity": 0.03658,
+      "lumaSpread": 203.42,
+      "previousTierIoU": 0.9,
+      "detailScore": 0.28393,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_tower_t9",
+      "family": "Wall_tower",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05313,
+      "bboxCoverage": 0.08636,
+      "bbox": [
+        414,
+        355,
+        610,
+        817
+      ],
+      "paletteColors16": 94,
+      "edgeDensity": 0.03745,
+      "lumaSpread": 207.29,
+      "previousTierIoU": 0.90278,
+      "detailScore": 0.28605,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Wall_tower_t10",
+      "family": "Wall_tower",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.05453,
+      "bboxCoverage": 0.08935,
+      "bbox": [
+        414,
+        339,
+        610,
+        817
+      ],
+      "paletteColors16": 90,
+      "edgeDensity": 0.03857,
+      "lumaSpread": 206.78,
+      "previousTierIoU": 0.90498,
+      "detailScore": 0.28672,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Warehouse_t1",
+      "family": "Warehouse",
+      "tier": 1,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.07968,
+      "bboxCoverage": 0.13688,
+      "bbox": [
+        279,
+        577,
+        745,
+        885
+      ],
+      "paletteColors16": 87,
+      "edgeDensity": 0.05965,
+      "lumaSpread": 190.08,
+      "previousTierIoU": null,
+      "detailScore": 0.31861,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Warehouse_t2",
+      "family": "Warehouse",
+      "tier": 2,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08016,
+      "bboxCoverage": 0.13688,
+      "bbox": [
+        279,
+        577,
+        745,
+        885
+      ],
+      "paletteColors16": 91,
+      "edgeDensity": 0.06151,
+      "lumaSpread": 172.22,
+      "previousTierIoU": 0.99091,
+      "detailScore": 0.32177,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Warehouse_t3",
+      "family": "Warehouse",
+      "tier": 3,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08471,
+      "bboxCoverage": 0.15066,
+      "bbox": [
+        279,
+        546,
+        745,
+        885
+      ],
+      "paletteColors16": 96,
+      "edgeDensity": 0.06399,
+      "lumaSpread": 172.08,
+      "previousTierIoU": 0.94556,
+      "detailScore": 0.32884,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Warehouse_t4",
+      "family": "Warehouse",
+      "tier": 4,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t4.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.08731,
+      "bboxCoverage": 0.15599,
+      "bbox": [
+        279,
+        534,
+        745,
+        885
+      ],
+      "paletteColors16": 101,
+      "edgeDensity": 0.06523,
+      "lumaSpread": 172.08,
+      "previousTierIoU": 0.97214,
+      "detailScore": 0.33277,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density",
+        "tier-silhouette-stagnation"
+      ]
+    },
+    {
+      "id": "Warehouse_t5",
+      "family": "Warehouse",
+      "tier": 5,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t5.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09243,
+      "bboxCoverage": 0.16577,
+      "bbox": [
+        279,
+        511,
+        745,
+        884
+      ],
+      "paletteColors16": 95,
+      "edgeDensity": 0.0682,
+      "lumaSpread": 176.29,
+      "previousTierIoU": 0.94474,
+      "detailScore": 0.33631,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Warehouse_t6",
+      "family": "Warehouse",
+      "tier": 6,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t6.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.09524,
+      "bboxCoverage": 0.16577,
+      "bbox": [
+        279,
+        511,
+        745,
+        884
+      ],
+      "paletteColors16": 90,
+      "edgeDensity": 0.06907,
+      "lumaSpread": 176.22,
+      "previousTierIoU": 0.95939,
+      "detailScore": 0.33578,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Warehouse_t7",
+      "family": "Warehouse",
+      "tier": 7,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.10048,
+      "bboxCoverage": 0.18176,
+      "bbox": [
+        279,
+        475,
+        745,
+        884
+      ],
+      "paletteColors16": 96,
+      "edgeDensity": 0.0723,
+      "lumaSpread": 185.84,
+      "previousTierIoU": 0.93079,
+      "detailScore": 0.34441,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Warehouse_t8",
+      "family": "Warehouse",
+      "tier": 8,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.10418,
+      "bboxCoverage": 0.18176,
+      "bbox": [
+        279,
+        475,
+        745,
+        884
+      ],
+      "paletteColors16": 102,
+      "edgeDensity": 0.07403,
+      "lumaSpread": 189.09,
+      "previousTierIoU": 0.94737,
+      "detailScore": 0.34802,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas",
+        "low-detail-density"
+      ]
+    },
+    {
+      "id": "Warehouse_t9",
+      "family": "Warehouse",
+      "tier": 9,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t9.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.11019,
+      "bboxCoverage": 0.19776,
+      "bbox": [
+        279,
+        439,
+        745,
+        884
+      ],
+      "paletteColors16": 107,
+      "edgeDensity": 0.07937,
+      "lumaSpread": 212.21,
+      "previousTierIoU": 0.93913,
+      "detailScore": 0.35862,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas"
+      ]
+    },
+    {
+      "id": "Warehouse_t10",
+      "family": "Warehouse",
+      "tier": 10,
+      "path": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t10.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaCoverage": 0.11356,
+      "bboxCoverage": 0.19776,
+      "bbox": [
+        279,
+        439,
+        745,
+        884
+      ],
+      "paletteColors16": 111,
+      "edgeDensity": 0.07875,
+      "lumaSpread": 214.0,
+      "previousTierIoU": 0.95789,
+      "detailScore": 0.35912,
+      "grade": "D",
+      "concerns": [
+        "excess-transparent-canvas"
+      ]
+    }
+  ],
+  "method": {
+    "palette": "16-bin RGB palette breadth",
+    "edge": "64x64 luminance edge density",
+    "silhouette": "64x64 alpha IoU against previous tier",
+    "rule": "S requires detailScore >= 0.78; any explicit concern keeps the asset flagged"
+  }
+}

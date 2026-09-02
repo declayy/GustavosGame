@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "unity-ortho-30-minus45-v1",
+  "status": "mathematical-reference-not-runtime-integrated",
+  "unityEulerDegrees": [
+    30,
+    -45,
+    0
+  ],
+  "orthographic": true,
+  "rollDegrees": 0,
+  "worldCoordinates": "Unity x,y,z; y up",
+  "screenCoordinates": "image x right, y down",
+  "cameraRight": [
+    0.7071067811865476,
+    0,
+    0.7071067811865476
+  ],
+  "cameraUp": [
+    -0.3535533905932738,
+    0.8660254037844386,
+    0.3535533905932738
+  ],
+  "cameraForward": [
+    -0.6123724356957945,
+    -0.5,
+    0.6123724356957945
+  ],
+  "framePixels": [
+    1024,
+    1024
+  ],
+  "pixelsPerWorldUnit": 112,
+  "groundOriginPixelsFromTopLeft": [
+    512,
+    768
+  ],
+  "groundPivotNormalizedFromBottomLeft": [
+    0.5,
+    0.25
+  ],
+  "orthographicSize": 4.571428571428571,
+  "cameraCenterOffsetAlongUp": 2.2857142857142856,
+  "groundEdgeAngleDegrees": 26.56505117707799,
+  "autoFit": false,
+  "autoCrop": false,
+  "perBuildingZoom": false,
+  "uniformPixelScaleRequired": true,
+  "gameCameraRotationAllowed": false,
+  "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+  "tolerances": {
+    "geometryNumericError": 1e-9,
+    "rasterLandmarkMaxDeviationPixels": 1,
+    "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+  },
+  "sources": [
+    "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+    "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "checks": "10 selected PNGs, level ranges, unique hashes, linked prompts, HTML image order, unchanged tier 10",
+  "runtimeReady": false,
+  "images": [
+    {
+      "tier": 1,
+      "file": "Headquarters_t1_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 2183151,
+      "sha256": "ded20b95a7653d137e66901724d560705c26bc0b603933deecadb956c8f570d4"
+    },
+    {
+      "tier": 2,
+      "file": "Headquarters_t2_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 2235390,
+      "sha256": "7d020e9abd65ff6bb576565c3fd1de293611cf5069290eaaa1cbbaa642a7b1f9"
+    },
+    {
+      "tier": 3,
+      "file": "Headquarters_t3_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 2196838,
+      "sha256": "4cd8b77fab9dfc52af07f10863b89dd96152861d121bb2aa017ae8b9782f1dd6"
+    },
+    {
+      "tier": 4,
+      "file": "Headquarters_t4_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 2227202,
+      "sha256": "1b12864f34c5a37a160f4381afc6532171f1709bf626bb90d4566579ae129095"
+    },
+    {
+      "tier": 5,
+      "file": "Headquarters_t5_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 2327992,
+      "sha256": "d9d2d66f63d75b265f1403a51bd90a8c2764a73437da2af69adfe1918b0153fa"
+    },
+    {
+      "tier": 6,
+      "file": "Headquarters_t6_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 2369799,
+      "sha256": "34fc55503d16ed015a7512895ce47d51366b5101b6dc4c601691a159494d226d"
+    },
+    {
+      "tier": 7,
+      "file": "Headquarters_t7_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 2401360,
+      "sha256": "bf2127ab2cd3248a477b6878230d8b0b6e54e20cd37b0ca5dbb7b456508d04ab"
+    },
+    {
+      "tier": 8,
+      "file": "Headquarters_t8_concept_v2.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 2457791,
+      "sha256": "34f5d970cbaa90101a59d525d33575b07b9d0fff7bda4ff1636833cc394dd37e"
+    },
+    {
+      "tier": 9,
+      "file": "Headquarters_t9_concept_v2.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 2602190,
+      "sha256": "ecb48bbc95a2d11208a029f522546e846e5ce06858b60234cba895065f69ffa9"
+    },
+    {
+      "tier": 10,
+      "file": "Headquarters_t10_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 2725765,
+      "sha256": "86ed5a99e137f0c8022a5831802933218c3ba9c54af2f9a333e765b163a87157"
+    }
+  ]
+}

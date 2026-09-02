@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "background": "art/production/base-underlay-v3/base_underlay_38slot_rectangular_elevated_candidate_v007.png",
+  "elevationOverlay": "art/production/base-underlay-v3/guide/base_underlay_elevation_overlay.png",
+  "status": "review-candidate",
+  "runtimeReady": false,
+  "cameraLock": "camera-lock.json",
+  "camera": {
+    "projection": "orthographic",
+    "unityEulerDegrees": [30.0, -45.0, 0.0],
+    "groundEdgeAngleDegrees": 26.5650511771,
+    "mirrored": false
+  },
+  "canvas": {
+    "candidatePixels": [1240, 864],
+    "guidePixels": [1240, 868],
+    "productionMasterPixels": [4960, 3472],
+    "runtimeDisplayModel": "portrait viewport pans across wide 1600x1120 base platform"
+  },
+  "slotCatalogSource": "guide/manifest.json",
+  "lotGeometry": { "type": "axis-aligned-rectangle", "vertexCount": 4, "allLotsFourSided": true },
+  "slotSummary": {
+    "totalMaximumBuildingLots": 38,
+    "singleBuildingLots": 8,
+    "repeatableLots": 30,
+    "repeatableTypes": { "Farm": 6, "Sawmill": 6, "SteelMill": 6, "Refinery": 6, "House": 6 }
+  },
+  "functionalTerraces": [
+    { "id": "high", "heightWorld": 0.82, "occupants": ["Headquarters", "Warehouse", "Embassy"] },
+    { "id": "mid", "heightWorld": 0.72, "occupants": ["Barracks", "ResearchLab", "Hospital"] },
+    { "id": "low", "heightWorld": 0.62, "occupants": ["ShootingRange", "VehicleDepot"] },
+    { "id": "utility", "heightWorld": 0.52, "occupants": ["Farm", "Sawmill", "SteelMill", "Refinery", "House"] }
+  ],
+  "familyAnchors": [
+    { "id": "Headquarters", "worldXZ": [-10.0, 7.0], "shape": "broad-chamfered-trapezoid", "footprint": [4, 4] },
+    { "id": "Barracks", "worldXZ": [-15.5, 1.5], "shape": "wide-rectangle-with-muster-apron", "footprint": [3, 3] },
+    { "id": "Farm", "worldXZ": [0.0, -10.0], "shape": "irrigated-soil-square", "footprint": [2, 2] },
+    { "id": "Hospital", "worldXZ": [-5.5, 1.5], "shape": "l-shape-with-ambulance-access", "footprint": [3, 3] },
+    { "id": "ResearchLab", "worldXZ": [-10.5, 1.5], "shape": "hexagonal-with-conduits", "footprint": [3, 3] },
+    { "id": "Embassy", "worldXZ": [-6.0, 6.5], "shape": "formal-rectangle", "footprint": [2, 3] },
+    { "id": "VehicleDepot", "worldXZ": [-9.5, -4.5], "shape": "wide-rectangle-with-two-ramps", "footprint": [3, 3] },
+    { "id": "Warehouse", "worldXZ": [-15.5, 6.5], "shape": "broad-rectangle-with-loading-edge", "footprint": [3, 3] },
+    { "id": "House", "worldXZ": [0.0, 6.0], "shape": "small-square", "footprint": [2, 2] },
+    { "id": "SteelMill", "worldXZ": [0.0, -6.0], "shape": "heavy-l-shape", "footprint": [2, 2] },
+    { "id": "Sawmill", "worldXZ": [0.0, -2.0], "shape": "long-work-yard", "footprint": [2, 2] },
+    { "id": "Refinery", "worldXZ": [0.0, 2.0], "shape": "chamfered-containment-pad", "footprint": [2, 2] },
+    { "id": "ShootingRange", "worldXZ": [-15.5, -4.5], "shape": "long-recessed-lane", "footprint": [3, 3] }
+  ],
+  "rules": {
+    "slotCount": 38,
+    "familyAnchorCount": 13,
+    "slotCountSource": "guide/manifest.json",
+    "backgroundContainsBuildings": false,
+    "buildingSpritesRemainSeparate": true,
+    "allWorldAssetsUseSameCamera": true,
+    "generativePassMayChangeProjection": false,
+    "basePlanMayRotateIntoCameraSpace": false,
+    "runtimeIntegrationPolicy": "review-only-until-server-placement-contract-is-mapped; do not change doMove, construction, login, licence or auth flows during art production"
+  }
+}

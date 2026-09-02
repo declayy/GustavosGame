@@ -1,0 +1,19 @@
+Use case: stylized-concept.
+Asset type: Headquarters T4 concept in one coherent T1-T10 strategy-game building family.
+Input image 1: native orthographic T4 geometry guide. It is the authoritative camera, footprint, ground position, building occupancy and large-volume reference for this tier.
+Input image 2: approved visual-direction T1 endpoint. Preserve its material language, entrance identity, beginner construction history and human scale.
+Input image 3: approved visual-direction T10 endpoint. Use it only as the far-future quality/style ceiling and family destination. Do not introduce systems that T4 has not unlocked.
+
+Tier phase: first-specialization.
+Complete architectural state: T3 bunker plus a low closed service wing with grouped air intakes, maintenance access, protected generator connection and coherent structural attachment to the core.
+The new visible change compared with T3: A substantial right-side service and power wing appears.
+Forbidden at T4: Left communications wing, full operations floor, high bastions or upper bridge.
+
+Create the complete T4 building, not a collage or before/after picture. It must visibly inherit the same centered entrance, dark blast door, horizontal blue-black command slit, worn warm-gray concrete, graphite structural armor, sparse amber worklights and one restrained dark-red identity strip. Construction should show accumulated phases: retained older repaired areas plus newer better-engineered additions. T4 must be clearly more capable than T3, clearly far below T10, and immediately distinguishable through large architecture at game scale. The facility is becoming broad and permanent, but must remain low and lack later command superstructure.
+
+Art direction: premium handcrafted stylized realism; reclaimed industrial enclave after collapse. Tactile chipped concrete, dark steel armor, purposeful repair plates, deep structural joints, believable load paths, grouped vents and restrained weathering. Strong large and medium forms; quiet surfaces between detail clusters. No generic office facade, toy-like clay, uniform micro-panel grid, gold trim, fantasy castle, neon sci-fi or giant weapon.
+
+Projection/framing: preserve input image 1. Orthographic Unity pitch 30 degrees, yaw minus 45 degrees, roll zero; front and right side visible. Same square canvas, same world scale, thin 4x4 footprint datum and ground anchor at normalized (0.5,0.75) from top left. Do not zoom, crop, rotate, recenter, enlarge to match the other reference images or add another platform. Doors and stairs keep the exact same human scale as T1/T10.
+
+Lighting: cool soft overcast key from upper left, subtle warm fill. Backdrop perfectly flat matte dark charcoal #20272b, no checkerboard, gradient, horizon, terrain or scenery. Opaque concept presentation.
+No people, vehicles, zombies, surrounding wall, other building, readable text, labels, tier numbers, logos or watermark. One building only.

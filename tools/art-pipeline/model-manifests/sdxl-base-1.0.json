@@ -1,0 +1,11 @@
+{
+  "id": "sdxl-base-1.0",
+  "source": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+  "file": "sd_xl_base_1.0.safetensors",
+  "runtime_path": "F:/GustavosTools/GustavosArt/models/checkpoints/sd_xl_base_1.0.safetensors",
+  "sha256": "31E35C80FC4829D14F90153F4C74CD59C90B779F6AFE05A74CD6120B893F7E5B",
+  "license": "Stability AI Community License / CreativeML Open RAIL++",
+  "use": "local non-commercial asset prototyping",
+  "downloaded_at": "2026-08-29",
+  "notes": "Base model only. Keep geometry and camera locked in Blender; use SDXL for material/detail passes and controlled variants."
+}

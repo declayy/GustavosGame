@@ -1,0 +1,114 @@
+{
+  "artifact": "GustavosGame T1 base vertical slice",
+  "runtimeReady": false,
+  "reviewOnly": true,
+  "background": {
+    "path": "Codebereich/base_scene.png",
+    "sha256": "3d808d834bac71a23c009093b5a9ed6a89b375c0f1818e42197f007c27240e36"
+  },
+  "canvas": [
+    1672,
+    941
+  ],
+  "camera": {
+    "projection": "orthographic",
+    "pitchDegrees": 30,
+    "yawDegrees": -45
+  },
+  "placements": [
+    {
+      "id": "Headquarters_t1",
+      "role": "anchor_hq",
+      "source": "art/production/buildings-s-tier/Headquarters/revisions/r004/native/Headquarters_t1_native.png",
+      "sourceSha256": "00e118719fd274653b6842f08e2004c42789137f179b502ea1376135377a125f",
+      "center": [
+        836,
+        190
+      ],
+      "targetWidth": 430,
+      "cropBottom": 0.7,
+      "renderedSize": [
+        430,
+        166
+      ],
+      "canvasRect": [
+        621,
+        107,
+        430,
+        166
+      ]
+    },
+    {
+      "id": "Hospital_t1",
+      "role": "anchor_support",
+      "source": "art/production/tier01-v1/output/Hospital_t1.png",
+      "sourceSha256": "916f7e32f0065ac82ad3c5e041e473a7a293ced319f1bf60483777f9a71344fe",
+      "center": [
+        455,
+        465
+      ],
+      "targetWidth": 285,
+      "cropBottom": 0.72,
+      "renderedSize": [
+        285,
+        129
+      ],
+      "canvasRect": [
+        312,
+        400,
+        285,
+        129
+      ]
+    },
+    {
+      "id": "Barracks_t1",
+      "role": "anchor_military",
+      "source": "art/production/buildings-s-tier/Barracks/revisions/r002/native/Barracks_t1_native.png",
+      "sourceSha256": "23bf4b44c303c3c950fdd56ed6f38e24cb2940a24f92b0b385ea62c1023411b7",
+      "center": [
+        1210,
+        465
+      ],
+      "targetWidth": 300,
+      "cropBottom": 0.72,
+      "renderedSize": [
+        300,
+        137
+      ],
+      "canvasRect": [
+        1060,
+        396,
+        300,
+        137
+      ]
+    },
+    {
+      "id": "Warehouse_t1",
+      "role": "anchor_economy",
+      "source": "art/production/tier01-v1/output/Warehouse_t1.png",
+      "sourceSha256": "18a21b516040d503432ba0c244a86f72c220f943da6b1444c517069cc223c3ca",
+      "center": [
+        465,
+        700
+      ],
+      "targetWidth": 285,
+      "cropBottom": 0.72,
+      "renderedSize": [
+        285,
+        135
+      ],
+      "canvasRect": [
+        322,
+        632,
+        285,
+        135
+      ]
+    }
+  ],
+  "next": [
+    "replace current Hospital/Warehouse v1 anchors with S-pass authored sources",
+    "add modular props and ambient figures as separate layers",
+    "integrate the reviewed layout through the Unity sprite composition path",
+    "add HUD and building radial selection only after composition review"
+  ]
+}

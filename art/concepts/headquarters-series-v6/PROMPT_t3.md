@@ -1,0 +1,14 @@
+# Stufe 3 – zweiter Flügel
+
+Werkzeug: eingebautes Imagegen. Referenz: neue v6-Stufe 2.
+
+```text
+Use case: precise-object-edit.
+Asset type: architectural concept for an early-tier HEADQUARTERS in GustavosGame, a mobile post-apocalyptic settlement strategy game.
+The headquarters must already be the settlement's most important building at level 1; the old tiny hut in a large vacant square is rejected. Keep the approved family identity and painterly realistic game-art style: reinforced weathered grey concrete, dark steel, amber occupied windows, muted worn red banners, sloped structural piers, a central protected double-door entrance.
+Presentation: same orthographic diagonal view of front and right facade, same square reserved 4x4 building plot, same world scale, same matte dark slate background. No text, numbers, people, UI or watermark. One complete isolated architectural concept on the dark background, not an alpha sprite. Full foundation and all roof details must fit inside the square canvas.
+Progression rules: ten tiers in total. Early headquarters is substantial but stays well below the eventual tall stacked command tower. The earliest stages consist of a broad ground-level main hall plus a SMALL LOW raised command clerestory on its roof, not a full tall occupied tower. The low clerestory is a distinctive central strip of warm observation windows under a flat armored cap, around half a normal storey tall. Side wings are added at later early tiers, a grand entrance at tier 4, and a full tall rectangular operations floor replaces the low clerestory at tier 5. Preserve the main hall and clerestory across early upgrades; do not reduce them or remove already-built components.
+Do not merely zoom the old building: change its actual massing within the SAME plot. Leave some reserved space for side wings but avoid a tiny shed surrounded by a huge empty platform. No fantasy castle, gold trim, radar megadish, giant weapons, sci-fi glow or random prop clutter.
+Image 1 is the NEW tier-2 edit target.
+REQUESTED: NEW TIER 3 (levels 7–9). Preserve ALL of Image 1's broad main hall, low raised roof command clerestory, current right wing, original entrance, stairs, piers, camera, palette, framing and foundation. Add ONE matching low LEFT SIDE WING on the viewer's left, attached to the main hall within the existing empty paving. It should visibly balance the right wing, with one occupied level, a flat reinforced roof, a few warm windows and matching sloped corner supports. Keep both side wings lower than the main roof, and keep the low central window clerestory exactly at its existing height. Do not enlarge the plot, add an upper floor, strengthen the front portal yet, or replace the main hall. The sole principal upgrade is the new left wing, making a substantial broad headquarters with a clearly dominant center.
+```

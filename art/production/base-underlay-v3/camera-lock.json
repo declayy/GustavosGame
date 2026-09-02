@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "gustavos-world-camera-v1",
+  "status": "binding-art-production-standard",
+  "projection": "orthographic",
+  "unityEulerDegrees": [30.0, -45.0, 0.0],
+  "pitchDegrees": 30.0,
+  "yawDegrees": -45.0,
+  "rollDegrees": 0.0,
+  "groundEdgeAngleDegrees": 26.5650511771,
+  "spritePixelsPerWorldUnit": 112,
+  "buildingPivotNormalized": [0.5, 0.25],
+  "cameraRotationAllowedAtRuntime": false,
+  "autoFitPerAsset": false,
+  "autoCropPerAsset": false,
+  "mirroringAllowed": false,
+  "appliesTo": [
+    "base-underlay",
+    "building-sprites",
+    "wall-sprites",
+    "world-base-exteriors",
+    "units-when-shown-on-world-ground",
+    "zombies-when-shown-on-world-ground"
+  ],
+  "productionRule": "Geometry is rendered with this camera before any material or detail pass. Generative passes may not alter silhouettes, ground contact, projection or camera.",
+  "sources": [
+    "Codebereich/Client/Assets/Scripts/World/VisualAssetRules.cs",
+    "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs",
+    "art/production/projection-v1/projection.json"
+  ]
+}

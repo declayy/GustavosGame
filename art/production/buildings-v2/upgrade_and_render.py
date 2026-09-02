@@ -1,0 +1,281 @@
+"""Structural T5-T10 pass from the reviewed T4 native geometry.
+
+No raster editing, per-building autofit, or cumulative import of T5 recipes.
+Unity coordinates are passed through the original kit; the exact camera stays.
+"""
+import argparse
+import json
+import math
+import sys
+from pathlib import Path
+import bpy
+import bmesh
+from mathutils import Vector
+from bpy_extras.object_utils import world_to_camera_view
+
+HERE = Path(__file__).resolve().parent
+BASE = HERE.parent/'tier04-v1'
+sys.path.insert(0, str(BASE))
+import kit as k
+from render import bounds, camera_error
+
+
+def fast_box(name,pos,size,mat='concrete',b=.02):
+    vertices=[(sx*size[0]/2,sy*size[1]/2,sz*size[2]/2)
+              for sx,sy,sz in ((-1,-1,-1),(-1,-1,1),(-1,1,-1),(-1,1,1),
+                              (1,-1,-1),(1,-1,1),(1,1,-1),(1,1,1))]
+    ob=k.mesh(name,vertices,[(0,4,6,2),(1,3,7,5),(0,1,5,4),(2,6,7,3),(0,2,3,1),(4,5,7,6)],mat)
+    ob.location=k.xyz(pos)
+    return k.bevel(ob,min(b,min(size)/4))
+
+
+def fast_cone(name,pos,radius,depth,mat='steel',vertices=16,tip=0):
+    points=[(r*math.cos(i*2*math.pi/vertices),y,r*math.sin(i*2*math.pi/vertices))
+            for y,r in ((-depth/2,radius),(depth/2,tip)) for i in range(vertices)]
+    faces=[tuple(range(vertices-1,-1,-1)),tuple(range(vertices,2*vertices))]
+    faces += [(i,(i+1)%vertices,(i+1)%vertices+vertices,i+vertices) for i in range(vertices)]
+    ob=k.mesh(name,points,faces,mat);ob.location=k.xyz(pos)
+    return k.bevel(ob,.008)
+
+
+def fast_cyl(name,pos,radius,depth,mat='steel',vertices=20):
+    return fast_cone(name,pos,radius,depth,mat,vertices,radius)
+
+
+def fast_plant(x,z,y=.13,s=.08):
+    data=bpy.data.meshes.new('Crop cluster')
+    bm=bmesh.new();bmesh.ops.create_icosphere(bm,subdivisions=1,radius=1);bm.to_mesh(data);bm.free()
+    for a in (0,1.8,3.7):
+        ob=bpy.data.objects.new('Crop leaf',data);k.COLLECTION.objects.link(ob)
+        ob.location=k.xyz((x+math.cos(a)*s*.25,y+s*.4,z+math.sin(a)*s*.25))
+        ob.scale=(s*.65,s*.3,s);ob.rotation_euler=(.2,math.sin(a)*.5,a)
+    data.materials.append(k.M['leaf'])
+
+
+# Direct mesh construction avoids thousands of bpy.ops dependency-graph rebuilds.
+k.box=fast_box;k.cyl=fast_cyl;k.cone=fast_cone;k.plant=fast_plant
+
+
+def floors(name, start, count, width, depth, step, mat='concrete', x=0, z=.2):
+    for index in range(count):
+        y = start + index*step
+        k.box(name+' structure', (x,y+step/2,z), (width,step,depth),mat)
+        k.box(name+' rim', (x,y+step,z), (width+.08,.055,depth+.08),'steel')
+        for dx in (-.3,0,.3):
+            k.window(x+dx*width,y+step*.53,z-depth/2-.03,w=width*.18,h=step*.46,mat='coolwindow')
+    return start+count*step
+
+
+def add_upgrade(name, tier):
+    n=tier-4
+    k.COLLECTION=bpy.data.collections[name]
+    if name=='Headquarters':
+        top=floors('Command citadel',3.0,n,2.08,1.48,.30,'steel',z=.2)
+        # Armoured side bastions and a broad command crown prevent an office-block silhouette.
+        for x in (-1.55,1.55):
+            h=2.35+n*.13
+            k.box('Citadel side bastion',(x,h/2,.25),(.68,h,1.54),'concrete')
+            k.box('Bastion armor cap',(x,h+.08,.25),(.81,.22,1.68),'steel')
+            k.window(x,h-.25,-.55,w=.46,h=.12)
+            k.box('Citadel red standard',(x,h-.86,-.55),(.28,.86,.035),'red')
+            for y in (.7,1.3,1.9): k.box('Bastion armor course',(x,y,-.57),(.54,.13,.10),'steel')
+        for x in (-1.10,1.10):
+            k.box('Command buttress',(x,(top+2.2)/2,.26),(.27,top-2.2,1.62),'concrete')
+            for i in range(n):
+                k.box('Flank armor course',(x*1.1,3.12+i*.3,.26),(.08,.16,1.4),'steel')
+        k.box('Crown lower rim',(0,top+.08,.2),(2.65,.18,1.95),'concrete')
+        k.box('Armored command bridge',(0,top+.30,.2),(2.36,.34,1.73),'steel')
+        for x in (-.72,-.24,.24,.72): k.window(x,top+.3,-.69,w=.32,h=.13,mat='window')
+        k.box('Crown parapet',(0,top+.52,.2),(2.76,.16,2.03),'concrete')
+        for x in (-1.16,1.16):
+            k.box('Command crown corner',(x,top+.69,.82),(.34,.32,.45),'steel')
+        k.beam('Command aerial',(.58,top+.6,.54),(.58,top+1.05,.54),.032,'silver')
+        k.cyl('Command beacon',(.58,top+1.07,.54),.085,.08,'window')
+        dish=k.cone('Command relay dish',(-.61,top+.79,.37),.32,.12,'silver',24,.07)
+        dish.rotation_euler=(.45,.32,0)
+        if tier>=8:
+            # Endgame HQ must read as a hardened command citadel at a glance,
+            # rather than a taller office block.  These large front plates,
+            # asymmetric power stacks and the command crest survive map-scale
+            # rendering where small windows do not.
+            k.box('Citadel front shield',(0,2.35+n*.30,-.93),(1.82,.78,.10),'steel')
+            k.box('Citadel shield inset',(0,2.38+n*.30,-.995),(1.18,.34,.025),'rust')
+            for x in (-.72,.72):
+                k.box('Citadel shield rib',(x,2.38+n*.30,-1.02),(.08,.55,.035),'silver')
+            k.box('Command crest',(0,top+.82,-1.03),(.62,.34,.035),'red')
+            k.box('Command crest bar',(0,top+.82,-1.055),(.38,.07,.018),'window')
+            for x,hx in ((-1.78,top+.45),(1.78,top+.72)):
+                k.box('Power stack',(x,hx/2,.63),(.28,hx,.34),'steel')
+                for yy in (.48,1.08,1.68,2.28):
+                    if yy<hx-.1: k.cyl('Power stack band',(x,yy,.63),.18,.055,'rust',16)
+                k.cyl('Power stack light',(x,hx+.07,.63),.07,.08,'window',12)
+    elif name=='Farm':
+        # Agricultural profile: vertical crop beds, not generic office storeys.
+        for x in (-.68,.68):
+            height=1.3+n*.13
+            k.box('Growhouse pillar',(x,height/2,.1),(.09,height,.12),'steel')
+            for i in range(n+1):
+                y=1.02+i*.13
+                k.box('Hydroponic tray',(x,y,.1),(.42,.055,.8),'pale')
+                for z in (-.12,.12,.36): k.plant(x,z,y+.04,.07)
+        k.box('Nutrient roof',(0,1.39+n*.13,.1),(1.75,.08,1.08),'glass')
+    elif name=='Sawmill':
+        h=1.97+n*.16
+        for x in (-.83,.83): k.box('Kiln gantry',(x,h/2,.61),(.11,h,.11),'rust')
+        k.beam('Log crane bridge',(-.83,h,.61),(.83,h,.61),.075,'steel',True)
+        k.beam('Log crane hook',(.3,h,.61),(.3,h-.38,.61),.023,'silver')
+        for i in range(n):
+            for z in (.35,.6):
+                obj=k.cyl('Seasoned timber',(-.52,.25+i*.16,z),.08,.62,'lightwood',12)
+                obj.rotation_euler[1]=1.5707963
+    elif name=='Warehouse':
+        for i in range(n):
+            x=-.63 if i%2==0 else .63
+            y=1.73+(i//2)*.37
+            k.box('Stacked cargo module',(x,y,.3),(.9,.34,.94),'rust' if i%2==0 else 'steel')
+            for dx in (-.3,0,.3): k.box('Cargo corrugation',(x+dx,y,-.18),(.035,.3,.025),'silver')
+        k.beam('Loading crane',(-1.12,1.85,-.82),(-1.12,2.05+n*.15,-.82),.06,'steel',True)
+        k.beam('Loading jib',(-1.12,2.05+n*.15,-.82),(.3,2.05+n*.15,-.82),.06,'steel',True)
+    elif name=='SteelMill':
+        h=2.22+n*.2
+        for x,r in ((-.4,.22),(.4,.15)):
+            k.cyl('Blast furnace riser',(x,1.35+(h-1.35)/2,.35),r,h-1.35,'steel')
+            for i in range(n+2): k.cyl('Furnace band',(x,1.44+i*.2,.35),r+.035,.06,'rust')
+            k.cone('Hot chimney rim',(x,h+.06,.35),r+.04,.12,'silver',20,r*.8)
+        k.box('Casting furnace glow',(0,.55,-.74),(.66,.2,.025),'window')
+    elif name=='Refinery':
+        h=2.1+n*.2
+        for x,z in ((-.58,.6),(.58,.6)):
+            k.cyl('Fractionating column',(x,1.1+(h-1.1)/2,z),.18,h-1.1,'silver')
+            for i in range(n+2): k.cyl('Refinery service ring',(x,1.25+i*.18,z),.24,.045,'rust')
+        k.beam('Refinery bridge',(-.58,h-.15,.6),(.58,h-.15,.6),.065,'steel',True)
+    elif name=='Barracks':
+        top=floors('Garrison block',1.45,n,1.05,.84,.23,'steel',x=-.1,z=.5)
+        k.box('Parade parapet',(-.1,top+.09,.04),(1.2,.18,.1),'concrete')
+        k.banner(-.1,-.63,1.35,.64,.32)
+    elif name=='ShootingRange':
+        top=floors('Ballistics control',1.72,n,.65,.65,.18,'steel',x=-.65,z=.65)
+        k.box('Range targeting visor',(-.65,top+.09,.23),(.9,.16,.14),'teal')
+        for i in range(min(n,4)):
+            k.box('Ballistic lane plate',(-.2+i*.3,.47,.97),(.21,.56,.1),'concrete')
+            target=k.cyl('Target disc',(-.2+i*.3,.59,.90),.085,.024,'red',20)
+            target.rotation_euler[0]=1.5707963
+    elif name=='VehicleDepot':
+        h=1.92+n*.15
+        for x in (-1.06,1.06): k.box('Heavy repair crane',(x,h/2,-.74),(.14,h,.17),'rust')
+        k.beam('Gantry crane',(-1.06,h,-.74),(1.06,h,-.74),.105,'steel',True)
+        k.box('Hoist trolley',(0,h-.17,-.74),(.42,.25,.3),'teal')
+        k.beam('Lift chain',(0,h-.3,-.74),(0,1.25,-.74),.024,'silver')
+        floors('Workshop service tower',1.4,n,.62,.66,.17,'steel',x=.57,z=.65)
+    elif name=='Hospital':
+        top=floors('Medical wing',1.76,n,1.12,.88,.22,'pale',z=.2)
+        k.box('Medical sign board',(0,top-.13,-.27),(.52,.38,.04),'teal')
+        k.box('Medical cross vertical',(0,top-.13,-.3),(.075,.24,.025),'pale')
+        k.box('Medical cross horizontal',(0,top-.13,-.3),(.24,.075,.025),'pale')
+    elif name=='ResearchLab':
+        h=2.08+n*.2
+        k.cyl('Analysis chamber',(.15,(h+1.65)/2,.36),.43,h-1.65,'glass',24)
+        for i in range(n+1): k.cyl('Reactor shield',(.15,1.8+i*.2,.36),.47,.07,'steel',24)
+        k.cone('Observation dome',(.15,h+.16,.36),.5,.32,'glass',24,.06)
+        k.beam('Sensor mast',(-.78,1.3,.65),(-.78,h+.2,.65),.035,'silver')
+    elif name=='Embassy':
+        top=floors('Council hall',1.98,n,1.13,.82,.18,'pale',z=.3)
+        k.box('Council cornice',(0,top+.07,.3),(1.4,.14,1.03),'concrete')
+        for x in (-.84,.84):
+            k.beam('Alliance mast',(x,1.2,-.66),(x,top+.4,-.66),.025,'silver')
+            k.banner(x,-.66,top+.12,.4,.25)
+    elif name=='House':
+        top=floors('Habitation',1.54,n,.77,.7,.145,'pale',x=-.1,z=.15)
+        k.roof('Habitation roof',-.1,.15,.94,.85,top+.04,.21,'rust')
+        k.box('Solar array',(.49,1.27,.55),(.48,.035,.58),'teal')
+    elif name=='Wall_straight':
+        h=1.3+n*.1
+        k.box('Wall armored course',(0,h/2,0),(1.94,h,.28),'concrete')
+        for x in (-.75,0,.75): k.box('Wall steel buttress',(x,h*.45,-.2),(.16,h*.9,.18),'steel')
+        k.box('Wall parapet',(0,h,0),(1.98,.16,.48),'steel')
+    elif name=='Wall_corner':
+        h=1.3+n*.1
+        for x,z,w,d in ((0,.72,1.94,.26),(.72,0,.26,1.94)):
+            k.box('Corner armored course',(x,h/2,z),(w,h,d),'concrete')
+            k.box('Corner parapet',(x,h,z),(w+.16 if w<d else w,.16,d+.16 if d<w else d),'steel')
+    elif name=='Wall_gate':
+        h=1.9+n*.14
+        for x in (-2.15,2.15):
+            k.box('Gate bastion',(x,h/2,0),(.67,h,.82),'concrete')
+            k.window(x,h-.35,-.43,w=.38,h=.18)
+        k.box('Gate command bridge',(0,h-.15,0),(4.25,.32,.55),'steel')
+        for x in (-.8,0,.8): k.box('Gate identification light',(x,h-.16,-.3),(.31,.08,.04),'window')
+    elif name=='Wall_tower':
+        h=2.26+n*.16
+        k.box('Watchtower riser',(0,(h+1.4)/2,0),(.6,h-1.4,.6),'concrete')
+        k.box('Tower observation deck',(0,h,0),(1.15,.16,1.15),'steel')
+        k.box('Watch cabin',(0,h+.2,0),(.9,.28,.9),'steel')
+        k.window(0,h+.23,-.47,w=.58,h=.12)
+        k.box('Tower canopy',(0,h+.4,0),(1.2,.1,1.2),'roof')
+
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--tiers',nargs='+',type=int,default=list(range(5,11)))
+    parser.add_argument('--only',nargs='*')
+    parser.add_argument('--samples',type=int,default=24)
+    args=parser.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
+    for tier in args.tiers:
+        assert 5<=tier<=10
+        bpy.ops.wm.open_mainfile(filepath=str(BASE/'output/source/tier04.blend'))
+        k.M={name:mat for name,mat in bpy.data.materials.items()}
+        scene=bpy.context.scene
+        scene.cycles.samples=args.samples
+        scene.render.use_freestyle=False
+        report=json.loads((BASE/'output/geometry-report.json').read_text(encoding='utf-8'))
+        assets=report['assets']
+        # Blender transform operators cannot act reliably on a newly linked
+        # object in a hidden collection. The saved source opens HQ-only.
+        for asset in assets:
+            collection=bpy.data.collections[asset['type']]
+            collection.hide_render=collection.hide_viewport=False
+        bpy.context.view_layer.update()
+        for asset in assets:
+            name=asset['type']
+            # --only restricts image exports, never the saved tier source.
+            # Otherwise an HQ-only touch-up silently replaces every other
+            # collection with T4 geometry in the T8/T9/T10 .blend file.
+            add_upgrade(name,tier)
+            bpy.context.view_layer.update()
+            b=bounds(bpy.data.collections[name])
+            for axis,extent in ((0,asset['footprint'][0]),(2,asset['footprint'][1])):
+                assert b['min'][axis]>=-extent/2-.035 and b['max'][axis]<=extent/2+.035,(name,b)
+            asset.update(file=f'{name}_t{tier}.png',boundsUnity=b,objects=len(bpy.data.collections[name].objects))
+            # Validate the full projected source, not merely nonempty exported files.
+            for obj in bpy.data.collections[name].objects:
+                if obj.type!='MESH':continue
+                for p in obj.bound_box:
+                    q=world_to_camera_view(scene,scene.camera,obj.matrix_world@Vector(p))
+                    assert .003<q.x<.997 and .003<q.y<.997,(name,'clipping',q[:])
+            print('UPGRADE_GEOMETRY',tier,name,flush=True)
+        hq=next(a for a in assets if a['type']=='Headquarters')
+        assert all(a['file'].endswith(f'_t{tier}.png') for a in assets), 'partial export left mixed-tier source geometry'
+        assert all(hq['boundsUnity']['max'][1]>a['boundsUnity']['max'][1] for a in assets if a!=hq)
+        error=camera_error(scene,scene.camera)
+        out=HERE/f'tier{tier:02}'
+        (out/'source').mkdir(parents=True,exist_ok=True)
+        report.update(tier=tier,gameLevels=[(tier-1)*3+1,tier*3],status='structural-upgrade-candidate',runtimeReady=False,artApproved=False)
+        report['camera']['maxProjectionErrorPixels']=error
+        (out/'geometry-report.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+        for asset in assets:
+            c=bpy.data.collections[asset['type']]
+            c.hide_render=c.hide_viewport=asset['type']!='Headquarters'
+        bpy.ops.wm.save_as_mainfile(filepath=str(out/'source'/f'tier{tier:02}.blend'),compress=True)
+        for asset in assets:
+            if args.only and asset['type'] not in args.only:continue
+            for other in assets:
+                c=bpy.data.collections[other['type']]
+                c.hide_render=c.hide_viewport=other['type']!=asset['type']
+            scene.render.filepath=str(out/asset['file'])
+            bpy.ops.render.render(write_still=True)
+            print('UPGRADE_READY',tier,asset['type'],flush=True)
+        (out/('partial-report.json' if args.only else 'report.json')).write_text(json.dumps(report,indent=2),encoding='utf-8')
+    print('UPGRADE_PASS_COMPLETE',flush=True)
+
+
+if __name__=='__main__':main()

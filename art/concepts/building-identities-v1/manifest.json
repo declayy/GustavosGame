@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-08-28",
+  "status": "concept-only",
+  "runtimeReady": false,
+  "tool": "built-in imagegen",
+  "notes": [
+    "Drei neue Grundstufen plus vorhandenes HQ als Vergleich.",
+    "Gleiche Bildbreite ist kein einheitlicher Weltmaßstab. Footprints sind Zielwerte aus config.ts.",
+    "Dunkle Hintergründe, keine Alpha-Freistellung oder Unity-Integration."
+  ],
+  "samples": [
+    {
+      "type": "Headquarters",
+      "title": "Hauptquartier",
+      "footprintTarget": [
+        4,
+        4
+      ],
+      "tier": 1,
+      "levels": "1–3",
+      "file": "../headquarters-series-v6/Headquarters_t1_concept.png",
+      "promptFile": "../headquarters-series-v6/PROMPT_t1.md",
+      "change": "Breite befestigte Kommandhalle mit niedriger Leitstandkappe. Die stärkste Grundform bleibt dem HQ vorbehalten.",
+      "newInThisSet": false
+    },
+    {
+      "type": "Farm",
+      "title": "Farm",
+      "footprintTarget": [
+        2,
+        2
+      ],
+      "tier": 1,
+      "levels": "1–3",
+      "file": "Farm_t1_concept.png",
+      "promptFile": "PROMPT_Farm_t1.md",
+      "change": "Gebogener Folientunnel, sichtbare Pflanzen, Arbeitsschuppen und Wasserversorgung.",
+      "newInThisSet": true
+    },
+    {
+      "type": "Barracks",
+      "title": "Kaserne",
+      "footprintTarget": [
+        3,
+        3
+      ],
+      "tier": 1,
+      "levels": "1–3",
+      "file": "Barracks_t1_concept.png",
+      "promptFile": "PROMPT_Barracks_t1.md",
+      "change": "Lange Unterkunft mit Blech-Satteldach, Ausrüstungsbereich und offenem Übungshof.",
+      "newInThisSet": true
+    },
+    {
+      "type": "Hospital",
+      "title": "Lazarett",
+      "footprintTarget": [
+        3,
+        3
+      ],
+      "tier": 1,
+      "levels": "1–3",
+      "file": "Hospital_t1_concept.png",
+      "promptFile": "PROMPT_Hospital_t1.md",
+      "change": "Heller Behandlungsblock mit Rampe und Sanitätszelt. Eigenes Schild-Verbandsymbol.",
+      "newInThisSet": true
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "building": "Barracks",
+  "displayName": "Kaserne",
+  "footprintWorld": [3, 3],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "pixelsPerWorldUnit": 112,
+  "pivot": [0.5, 0.25],
+  "silhouetteRule": "A long horizontal garrison of repeated human-scale dormitory bays around a muster court; never an HQ-like vertical office tower.",
+  "hierarchyRule": "At every tier the Barracks remains lower, less massive and less command-symbolic than the Headquarters of the same tier.",
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "geometryStage": 1,
+      "heightWorld": 1.28,
+      "occupiedFootprintFraction": 0.39,
+      "visibleChange": "A single salvaged dormitory shelter and open dirt muster strip establish the minimum garrison function.",
+      "completeState": "Small patched one-room bunk hall on the rear half of the plot, short canvas entry awning, two exterior weapon racks, water drum, improvised stove pipe, three unfinished expansion posts and a broad open dirt muster strip in front.",
+      "mustNotContain": "Permanent concrete dormitory, separate wash block, drill hall, armory wing, second floor, guard bastions or command tower."
+    },
+    {
+      "tier": 2,
+      "phase": "secured-survival",
+      "geometryStage": 2,
+      "heightWorld": 1.28,
+      "occupiedFootprintFraction": 0.44,
+      "visibleChange": "A protected locker vestibule and reinforced entrance make the improvised shelter defensible.",
+      "completeState": "T1 shelter plus a compact front locker and access vestibule, stronger corrugated roof straps, low controlled boundary at the muster strip and enclosed water and stove connections.",
+      "mustNotContain": "Full permanent dormitory replacement, separate wash block, drill hall, armory wing, upper personnel floor or high lookout."
+    },
+    {
+      "tier": 3,
+      "phase": "stable-core",
+      "geometryStage": 3,
+      "heightWorld": 1.62,
+      "occupiedFootprintFraction": 0.58,
+      "visibleChange": "A broad permanent dormitory core and separate wash block replace the improvised sleeping hut.",
+      "completeState": "Long low reinforced dormitory with repeated narrow bunk windows, human-scale central entrance, retained salvage repair plates, small attached wash and sanitation block, covered muster edge and a still-open training strip.",
+      "mustNotContain": "Dedicated drill hall, armory and readiness wing, second personnel floor, heavy blast revetments or commanding roof block."
+    },
+    {
+      "tier": 4,
+      "phase": "first-specialization",
+      "geometryStage": 4,
+      "heightWorld": 1.78,
+      "occupiedFootprintFraction": 0.68,
+      "visibleChange": "A substantial right-side drill and physical-training hall creates the first specialized wing.",
+      "completeState": "T3 dormitory plus a taller one-storey drill hall on the right, protected training gantry, equipment cage, broad service doors and a coherent covered connection to the dormitory.",
+      "mustNotContain": "Left armory wing, full U-shaped garrison, second personnel floor, heavy bastions or roof command gallery."
+    },
+    {
+      "tier": 5,
+      "phase": "broad-garrison",
+      "geometryStage": 5,
+      "heightWorld": 1.88,
+      "occupiedFootprintFraction": 0.77,
+      "visibleChange": "A visibly different left-side armory and readiness wing begins a protected U-shaped garrison.",
+      "completeState": "T4 complex plus a low armored readiness wing on the left with blast door, external weapon issue counter, locked equipment vents and a covered route into the central muster court; both wings remain functionally distinct.",
+      "mustNotContain": "Full second personnel floor, enclosed upper bridge, heavy stair bastions, continuous defensive gallery or large command crown."
+    },
+    {
+      "tier": 6,
+      "phase": "professional-garrison",
+      "geometryStage": 6,
+      "heightWorld": 2.42,
+      "occupiedFootprintFraction": 0.80,
+      "visibleChange": "A full central personnel and duty floor joins the dormitory, readiness and training zones.",
+      "completeState": "Professional U-shaped company barracks with a new second central personnel floor, duty room, mess and briefing band, protected internal circulation, enclosed muster court edges and repeated dormitory windows that preserve the horizontal identity.",
+      "mustNotContain": "Heavy blast stair bastions, upper defensive gallery, second rear dormitory bar, roof sentry ring or monumental fortress entrance."
+    },
+    {
+      "tier": 7,
+      "phase": "fortified-garrison",
+      "geometryStage": 7,
+      "heightWorld": 2.55,
+      "occupiedFootprintFraction": 0.84,
+      "visibleChange": "Armored stair cores, blast revetments and protected utilities make the company block crisis-resistant.",
+      "completeState": "T6 barracks with two low armored stair and guard cores, segmented blast walls around exposed sleeping areas, sheltered generator and water plant, protected inter-wing walkway and redundant emergency exits.",
+      "mustNotContain": "Large spanning upper dormitory bar, complete defensive gallery, roof watch ring, high command block or HQ-scale crown."
+    },
+    {
+      "tier": 8,
+      "phase": "dominant-garrison",
+      "geometryStage": 8,
+      "heightWorld": 3.02,
+      "occupiedFootprintFraction": 0.88,
+      "visibleChange": "A broad upper dormitory bar spans the rear complex and transforms the silhouette without becoming a tower.",
+      "completeState": "Fortified multi-company barracks with a long second dormitory bar across the rear, protected bridge links into both specialist wings, expanded indoor training volume, larger covered muster court and clearly repeated bunk-window rhythm.",
+      "mustNotContain": "Closed roof sentry ring, final garrison command hall, monumental twin gate bastions or HQ-like strategic crown."
+    },
+    {
+      "tier": 9,
+      "phase": "complete-garrison",
+      "geometryStage": 9,
+      "heightWorld": 3.28,
+      "occupiedFootprintFraction": 0.91,
+      "visibleChange": "A continuous armored watch gallery and compact garrison command room complete the defensive circulation.",
+      "completeState": "Nearly complete garrison with connected upper watch gallery, compact rear command and roll-call room, roof sentry posts, protected courtyard observation, closed logistics route and coherent armor around dormitory, readiness and training systems.",
+      "mustNotContain": "Final monumental entrance bastions, complete roof defense walk, legendary parade command mantle or any structure taller than the same-tier HQ."
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "geometryStage": 10,
+      "heightWorld": 3.35,
+      "occupiedFootprintFraction": 0.95,
+      "visibleChange": "Twin entrance bastions, a final spanning garrison hall and complete roof defense walk create the legendary fortress barracks.",
+      "completeState": "Ultra-powerful but horizontally organized fortress garrison: heavy twin human-scale entrance bastions, protected central muster court, three integrated accommodation and readiness layers, full training hall, final spanning roll-call and command hall, continuous roof defense walk, watch posts, redundant utilities and unmistakable long-bay barracks rhythm.",
+      "mustNotContain": "HQ operations bridge, strategic situation crown, giant communications centerpiece, skyscraper proportions or ornamental scale that overtakes the Headquarters."
+    }
+  ]
+}

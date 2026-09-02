@@ -1,5 +1,19 @@
 # APOCALYPTIC RISING — ASSET-BIBEL (Generator-Spezifikation)
 
+> **Neueste Nutzerkorrektur – Produktion nach Stufen statt nach Gebäuden:** Zuerst alle Gebäudetypen auf Optikstufe 1, bei gemeinsamem Winkel und Weltmaßstab prüfen, erst danach Stufe 2 für alle Typen. Das HQ ist schon ab Stufe 1 der größte und mächtigste Bau. Die höheren HQ-Konzepte sind vorerst nur Referenzen. Projektionsvorgabe und vollständige erste Produktionsliste: `art/production/projection-v1/`. Bisherige frei generierte Bilder sind nicht winkelgeprüft. Zehn Optikstufen für 30 Spiellevel bleiben bestehen.
+
+> **Aktueller Produktionsstand, 28.08.2026 – Vorrang vor den historischen Vorgaben unten:** Die neue HQ-Auswahl liegt in `art/concepts/headquarters-series-v6/`. Stufen 1–5 haben eine kräftigere Grundform; Stufen 6–10 wurden aus v5 übernommen. Nur die v4-Endstufe ist gestalterisch bestätigt. Alle zehn Bilder bleiben Konzepte mit dunklem Hintergrund, ohne Laufzeitfreigabe. Die verbindliche Nutzerkorrektur lautet: HQ schon am Anfang dominant, jeder andere Gebäudetyp eigenständig und funktional erkennbar, zehn sichtbare Stufen ohne pauschales Wachstum zu Türmen oder Palästen. Die neuen Themenentwürfe stehen in `docs/art/GEBAEUDE-PROFILE-2026-08-28.md`. Alte Gold-, Höhen- und 3D-Lieferformatregeln sind keine Produktionsvorgabe für diese neue Serie.
+
+## Historie der HQ-Entwürfe
+
+> **HQ-Konzeptserie v5:** Nach Bestätigung der v4-Endstufe liegen zehn ausgewählte Hauptquartier-Konzepte für Level 1–30 in `art/concepts/headquarters-series-v5/`. `comparison.html` zeigt die Reihe, `manifest.json` ordnet die Dateien zu. Stufen 8 und 9 verwenden jeweils einen korrigierten zweiten Entwurf. Dies sind Bilder auf dunklem Hintergrund, noch keine freigestellten oder im Spiel geprüften Sprites. Verbleibende Ausrichtungsabweichungen sind vor Serienfreigabe zu bereinigen. Andere Gebäudefamilien sind damit nicht fertiggestellt.
+
+> **Aktuellster HQ-Entwurf:** Auf Wunsch nach einer noch mächtigeren höchsten Stufe entstand `art/concepts/headquarters-progression-v4/`. Der höhere gestaffelte Kommandoturm ist ein neuer Stufe-10-Kandidat; seine Gestaltung und Einpassung sind noch nicht abgenommen. Frühere Höhenvorgaben und Entwürfe dienen nur als Entwicklungshistorie, soweit sie dieser Nutzerkorrektur widersprechen.
+
+> **Neueste HQ-Korrektur vom Nutzer:** Das Hauptquartier soll das mächtigste Gebäude der Siedlung sein. Es erhält mehr Breite, Volumen und einen höheren zentralen Kommandobereich als normale Gebäude; die zuvor sehr niedrige HQ-Endstufe ist überholt. Die neueste Interpretation steht in `art/concepts/headquarters-progression-v3/README.md`. Zehn erkennbare Stufen und die feste Baufläche bleiben bestehen. Dies erlaubt keine pauschale Rückkehr zu Goldpalästen oder endlosem Höhenwachstum für alle Gebäudetypen.
+
+> **Aktualisierung 27.08.2026 – Vorrang vor widersprüchlichen Altvorgaben:** Der Nutzer hat sämtliche bisherige Optik als Platzhalter verworfen. Neue Gebäudegrafiken werden für eine feste Kameraperspektive als Sprite-Serie geplant: zehn sichtbare Stufen für Level 1–30, erkennbare Formänderung alle drei Level, unveränderte Baufläche und begrenzte Höhe. Ausbaustufen dürfen nicht automatisch in monumentalen Türmen, Goldzier oder Palästen enden. Die alten Höhen-, Gold- und 3D-Lieferformatvorgaben unten sind deshalb keine gültigen Produktionsaufträge für die neue Sprite-Serie. Die ersten drei Hauptquartier-Konzepte und ihre offenen Prüfungen stehen in `art/concepts/headquarters-progression-v2/README.md`; die Bilder sind noch keine freigegebenen Laufzeit-Assets.
+
 > **Zweck:** Vollständige, hochdetaillierte Aussehensbeschreibung **jedes** Assets im Spiel — Gebäude,
 > Props, Charaktere, Gegner, Umgebung, Icons, VFX. Geschrieben als **Generator-Vertrag**: jedes Asset hat
 > feste Felder (ID/Datei, Maße, Silhouette, Details, Materialien mit Hex, Emissive, Stufen-Progression,
@@ -501,18 +515,19 @@ Bänke davor — sieht aus wie **Zuhause**.
 
 ---
 
-## B14. Wall — „Mauer" (Perimeter-System, modular!)
-`bld_Wall_*_t01..t10` · **Modulbreite 4 m (1 Kachel)** · Höhe **4 m → 12 m** · HQ 1 · Ring um die Basis
+## B14. Wall — „Mauer" (interne District-Trennung, modular)
+`bld_Wall_*_t01..t10` · **Modulbreite 4 m (1 Kachel)** · Höhe **4 m → 12 m** · HQ 1 · Trennung der Basisbezirke
 
 **WICHTIG:** Die Mauer ist **kein einzelnes Gebäude**, sondern ein **Modul-Set**, das der Generator als
-Bausteine liefern muss (der Code setzt sie zum Ring zusammen):
+Bausteine liefern muss. Sie verläuft ausschließlich intern zwischen Funktions- und Versorgungsbezirk;
+die Außenkanten bleiben offen:
 
 | Modul | Datei | Beschreibung |
 |---|---|---|
 | Gerades Segment | `bld_Wall_straight_tXX` | 4 m breit, Wehrgang oben, Zinnen |
 | Eckmodul | `bld_Wall_corner_tXX` | 90°-Innenecke, muss nahtlos an gerade Segmente passen |
-| **Eckturm** | `bld_Wall_tower_tXX` | 6×6 m, höher als die Mauer, Scheinwerfer, Plattform |
-| **Torhaus** | `bld_Wall_gate_tXX` | 12 m breit, Durchfahrt 5 m, zwei Türme, Schlagbaum/Tor |
+| **Eckturm** | `bld_Wall_tower_tXX` | optionaler interner Aussichtspunkt, nur an einem Linienende |
+| **Torhaus** | `bld_Wall_gate_tXX` | nicht im Untergrund verwendet; Durchgänge bleiben offen |
 | Verstärkungspfeiler | `prop_wall_buttress` | schräger Stützpfeiler außen |
 
 **Silhouette (Segment):** Massive Betonmauer mit **leichter Böschung** (unten breiter), oben **Wehrgang mit
@@ -530,9 +545,9 @@ Brüstung und Zinnen**, außen Verstärkungspfeiler.
 **Emissive:** Suchscheinwerfer `#FFB65C` (3.5, drehend, sichtbarer Kegel), Wehrgang-Lampen (1.8),
 rote Warnleuchten an den Türmen `#E0453A` (2.0, blinkend).
 
-**Progression:** **t1** Palisade aus Autowracks, Bauzäunen und Sandsäcken (4 m). **t4** durchgehende Betonmauer
-mit Wehrgang (6 m). **t7** hohe Mauer mit Zinnen, Türmen, Panzerplatten (9 m). **t10** Festungsmauer 12 m:
-doppelte Schale, Geschütztürme, Suchscheinwerferkränze, Gold-Zierbänder an den Türmen, monumentales Torhaus.
+**Progression:** **t1** niedrige Trennpalisade aus Bauzäunen und Sandsäcken (4 m). **t4** durchgehendes
+Betonsegment mit Wehrgang (6 m). **t7** verstärkte interne Trennmauer mit Panzerplatten (9 m).
+**t10** technische District-Barriere (12 m) mit Sensoren und Suchscheinwerfern; keine Außenringwirkung.
 
 **Prompt (EN):** `Post-apocalyptic fortress wall segment, massive battered concrete wall with visible casting seams and cracks showing rebar, improvised repairs using container walls and embedded car wrecks, top walkway with grating and railing and sandbag positions, crenellations, razor wire coils on the crown, anti-tank hedgehogs and sharpened stakes outside, searchlight, painted sector numbers, modular tileable 4m segment, stylized realistic game asset`
 

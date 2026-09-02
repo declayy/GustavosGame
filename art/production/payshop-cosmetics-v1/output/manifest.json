@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "runtimeReady": false,
+  "artApproved": false,
+  "gameplayNeutral": true,
+  "items": [
+    {
+      "contentId": "cosmetic_elite_building_v1",
+      "category": "elite",
+      "target": "building",
+      "file": "Cosmetic_elite_building_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_elite_unit_v1",
+      "category": "elite",
+      "target": "unit",
+      "file": "Cosmetic_elite_unit_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_elite_base_v1",
+      "category": "elite",
+      "target": "base",
+      "file": "Cosmetic_elite_base_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_elite_champion_v1",
+      "category": "elite",
+      "target": "champion",
+      "file": "Cosmetic_elite_champion_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_mythic_building_v1",
+      "category": "mythic",
+      "target": "building",
+      "file": "Cosmetic_mythic_building_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_mythic_unit_v1",
+      "category": "mythic",
+      "target": "unit",
+      "file": "Cosmetic_mythic_unit_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_mythic_base_v1",
+      "category": "mythic",
+      "target": "base",
+      "file": "Cosmetic_mythic_base_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_mythic_champion_v1",
+      "category": "mythic",
+      "target": "champion",
+      "file": "Cosmetic_mythic_champion_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_neon_building_v1",
+      "category": "neon",
+      "target": "building",
+      "file": "Cosmetic_neon_building_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_neon_unit_v1",
+      "category": "neon",
+      "target": "unit",
+      "file": "Cosmetic_neon_unit_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_neon_base_v1",
+      "category": "neon",
+      "target": "base",
+      "file": "Cosmetic_neon_base_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_neon_champion_v1",
+      "category": "neon",
+      "target": "champion",
+      "file": "Cosmetic_neon_champion_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_industrial_building_v1",
+      "category": "industrial",
+      "target": "building",
+      "file": "Cosmetic_industrial_building_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_industrial_unit_v1",
+      "category": "industrial",
+      "target": "unit",
+      "file": "Cosmetic_industrial_unit_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_industrial_base_v1",
+      "category": "industrial",
+      "target": "base",
+      "file": "Cosmetic_industrial_base_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_industrial_champion_v1",
+      "category": "industrial",
+      "target": "champion",
+      "file": "Cosmetic_industrial_champion_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_seasonal_building_v1",
+      "category": "seasonal",
+      "target": "building",
+      "file": "Cosmetic_seasonal_building_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_seasonal_unit_v1",
+      "category": "seasonal",
+      "target": "unit",
+      "file": "Cosmetic_seasonal_unit_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_seasonal_base_v1",
+      "category": "seasonal",
+      "target": "base",
+      "file": "Cosmetic_seasonal_base_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_seasonal_champion_v1",
+      "category": "seasonal",
+      "target": "champion",
+      "file": "Cosmetic_seasonal_champion_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_event_building_v1",
+      "category": "event",
+      "target": "building",
+      "file": "Cosmetic_event_building_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_event_unit_v1",
+      "category": "event",
+      "target": "unit",
+      "file": "Cosmetic_event_unit_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_event_base_v1",
+      "category": "event",
+      "target": "base",
+      "file": "Cosmetic_event_base_v1.png",
+      "gameplayNeutral": true
+    },
+    {
+      "contentId": "cosmetic_event_champion_v1",
+      "category": "event",
+      "target": "champion",
+      "file": "Cosmetic_event_champion_v1.png",
+      "gameplayNeutral": true
+    }
+  ]
+}

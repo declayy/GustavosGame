@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "tier": 1,
+  "gameLevels": [
+    1,
+    3
+  ],
+  "renderer": "5.2.0 LTS",
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ],
+    "maxProjectionErrorPixels": 0.00020142613414009247
+  },
+  "assets": [
+    {
+      "type": "Headquarters",
+      "name": "Kommandozentrale",
+      "file": "Headquarters_t1.png",
+      "footprint": [
+        4,
+        4
+      ],
+      "boundsUnity": {
+        "min": [
+          -1.9700000286102295,
+          0.0,
+          -1.9700000286102295
+        ],
+        "max": [
+          1.9700000286102295,
+          2.140000104904175,
+          1.9700000286102295
+        ]
+      },
+      "objects": 88
+    },
+    {
+      "type": "Farm",
+      "name": "Farm",
+      "file": "Farm_t1.png",
+      "footprint": [
+        2,
+        2
+      ],
+      "boundsUnity": {
+        "min": [
+          -0.9700000286102295,
+          0.0,
+          -0.9700000286102295
+        ],
+        "max": [
+          0.9700000286102295,
+          0.8674999475479126,
+          0.9700000286102295
+        ]
+      },
+      "objects": 219
+    },
+    {
+      "type": "Sawmill",
+      "name": "Sägewerk",
+      "file": "Sawmill_t1.png",
+      "footprint": [
+        2,
+        2
+      ],
+      "boundsUnity": {
+        "min": [
+          -0.9700000286102295,
+          0.0,
+          -0.9700000286102295
+        ],
+        "max": [
+          0.9700000286102295,
+          1.072586178779602,
+          0.9700000286102295
+        ]
+      },
+      "objects": 64
+    },
+    {
+      "type": "Warehouse",
+      "name": "Lager",
+      "file": "Warehouse_t1.png",
+      "footprint": [
+        3,
+        3
+      ],
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.2123348712921143,
+          1.4700000286102295
+        ]
+      },
+      "objects": 53
+    },
+    {
+      "type": "SteelMill",
+      "name": "Stahlwerk",
+      "file": "SteelMill_t1.png",
+      "footprint": [
+        2,
+        2
+      ],
+      "boundsUnity": {
+        "min": [
+          -0.9700000286102295,
+          0.0,
+          -0.9700000286102295
+        ],
+        "max": [
+          0.9700000286102295,
+          1.4200000762939453,
+          0.9700000286102295
+        ]
+      },
+      "objects": 21
+    },
+    {
+      "type": "Refinery",
+      "name": "Raffinerie",
+      "file": "Refinery_t1.png",
+      "footprint": [
+        2,
+        2
+      ],
+      "boundsUnity": {
+        "min": [
+          -0.9700000286102295,
+          0.0,
+          -0.9700000286102295
+        ],
+        "max": [
+          0.9700000286102295,
+          1.0499999523162842,
+          0.9700000286102295
+        ]
+      },
+      "objects": 34
+    },
+    {
+      "type": "Barracks",
+      "name": "Kaserne",
+      "file": "Barracks_t1.png",
+      "footprint": [
+        3,
+        3
+      ],
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.1319571733474731,
+          1.4700000286102295
+        ]
+      },
+      "objects": 68
+    },
+    {
+      "type": "ShootingRange",
+      "name": "Schützenstand",
+      "file": "ShootingRange_t1.png",
+      "footprint": [
+        3,
+        3
+      ],
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          0.9474999904632568,
+          1.4700000286102295
+        ]
+      },
+      "objects": 21
+    },
+    {
+      "type": "VehicleDepot",
+      "name": "Fahrzeughalle",
+      "file": "VehicleDepot_t1.png",
+      "footprint": [
+        3,
+        3
+      ],
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.2350001335144043,
+          1.4700000286102295
+        ]
+      },
+      "objects": 163
+    },
+    {
+      "type": "Hospital",
+      "name": "Lazarett",
+      "file": "Hospital_t1.png",
+      "footprint": [
+        3,
+        3
+      ],
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.032323956489563,
+          1.4700000286102295
+        ]
+      },
+      "objects": 68
+    },
+    {
+      "type": "ResearchLab",
+      "name": "Labor",
+      "file": "ResearchLab_t1.png",
+      "footprint": [
+        3,
+        3
+      ],
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.1411887407302856,
+          1.4700000286102295
+        ]
+      },
+      "objects": 46
+    },
+    {
+      "type": "Embassy",
+      "name": "Botschaft",
+      "file": "Embassy_t1.png",
+      "footprint": [
+        2,
+        3
+      ],
+      "boundsUnity": {
+        "min": [
+          -0.9700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          0.9700000286102295,
+          1.309999942779541,
+          1.4700000286102295
+        ]
+      },
+      "objects": 46
+    },
+    {
+      "type": "House",
+      "name": "Wohnhaus",
+      "file": "House_t1.png",
+      "footprint": [
+        2,
+        2
+      ],
+      "boundsUnity": {
+        "min": [
+          -0.9700000286102295,
+          0.0,
+          -0.9700000286102295
+        ],
+        "max": [
+          0.9700000286102295,
+          1.340000033378601,
+          0.9700000286102295
+        ]
+      },
+      "objects": 62
+    },
+    {
+      "type": "Wall_straight",
+      "name": "Mauer: gerades Element",
+      "file": "Wall_straight_t1.png",
+      "footprint": [
+        2,
+        0.7
+      ],
+      "boundsUnity": {
+        "min": [
+          -0.9700000286102295,
+          0.0,
+          -0.3199999928474426
+        ],
+        "max": [
+          0.9700000286102295,
+          0.8700000047683716,
+          0.3199999928474426
+        ]
+      },
+      "objects": 27
+    },
+    {
+      "type": "Wall_corner",
+      "name": "Mauer: Ecke",
+      "file": "Wall_corner_t1.png",
+      "footprint": [
+        2,
+        2
+      ],
+      "boundsUnity": {
+        "min": [
+          -0.9700000286102295,
+          0.0,
+          -0.9700000286102295
+        ],
+        "max": [
+          0.9700000286102295,
+          0.7900000214576721,
+          0.9700000286102295
+        ]
+      },
+      "objects": 25
+    },
+    {
+      "type": "Wall_gate",
+      "name": "Mauer: Tor",
+      "file": "Wall_gate_t1.png",
+      "footprint": [
+        6,
+        1.1
+      ],
+      "boundsUnity": {
+        "min": [
+          -2.9700000286102295,
+          0.0,
+          -0.5199999809265137
+        ],
+        "max": [
+          2.9700000286102295,
+          1.25,
+          0.5199999809265137
+        ]
+      },
+      "objects": 16
+    },
+    {
+      "type": "Wall_tower",
+      "name": "Mauer: Wachturm",
+      "file": "Wall_tower_t1.png",
+      "footprint": [
+        1.3,
+        1.3
+      ],
+      "boundsUnity": {
+        "min": [
+          -0.6200000047683716,
+          0.0,
+          -0.6200000047683716
+        ],
+        "max": [
+          0.6200000047683716,
+          1.5026953220367432,
+          0.6200000047683716
+        ]
+      },
+      "objects": 43
+    }
+  ],
+  "runtimeReady": false,
+  "artApproved": false,
+  "status": "first-3d-draft",
+  "notes": [
+    "Shared orthographic camera and fixed 112 pixels/world-unit; no per-asset fit.",
+    "Wall module dimensions differ from the logical 1x1 runtime wall anchor.",
+    "Source blend opens with Headquarters visible; enable one other collection at a time."
+  ]
+}

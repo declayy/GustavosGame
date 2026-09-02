@@ -1,0 +1,422 @@
+{
+  "schema": 1,
+  "status": "structural-family-pass-candidate",
+  "sourceSet": "Apocalypse/Buildings",
+  "candidateCount": 36,
+  "runtimeInstalled": false,
+  "runtimeVerified": false,
+  "families": [
+    "Barracks",
+    "ShootingRange",
+    "VehicleDepot",
+    "ResearchLab",
+    "Embassy",
+    "House"
+  ],
+  "tiers": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "assets": [
+    {
+      "id": "Barracks_t5",
+      "family": "Barracks",
+      "tier": 5,
+      "path": "art/production/buildings-v6/tier05/Barracks_t5.png",
+      "sha256": "57fcb7b90fa61ccd0052882b734f3c286e7a0216b3ac10d8922421422fa717af",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Embassy_t5",
+      "family": "Embassy",
+      "tier": 5,
+      "path": "art/production/buildings-v6/tier05/Embassy_t5.png",
+      "sha256": "2dd2dd3f5f98587d2bc6c8701903cfc51b627a668cac3655fd01e67fe41f77b3",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "House_t5",
+      "family": "House",
+      "tier": 5,
+      "path": "art/production/buildings-v6/tier05/House_t5.png",
+      "sha256": "5d3c9d803b0fc242c74c925643f0b6fbc082f71cf82c2882a52b25eb9878aa43",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ResearchLab_t5",
+      "family": "ResearchLab",
+      "tier": 5,
+      "path": "art/production/buildings-v6/tier05/ResearchLab_t5.png",
+      "sha256": "87703e8e12403ad14c60222d8bf8592f936dc7d3a9b04835f62c46bed5150255",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ShootingRange_t5",
+      "family": "ShootingRange",
+      "tier": 5,
+      "path": "art/production/buildings-v6/tier05/ShootingRange_t5.png",
+      "sha256": "afad8fd4daec147dbea8e97b6ee9d8ab22443fa92460eeeb488c4ae973f5ccc0",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "VehicleDepot_t5",
+      "family": "VehicleDepot",
+      "tier": 5,
+      "path": "art/production/buildings-v6/tier05/VehicleDepot_t5.png",
+      "sha256": "c0bddf0a61f91a4688bbc7a07f281e9caf1864f34d311bcea9fe7191bd909871",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Barracks_t6",
+      "family": "Barracks",
+      "tier": 6,
+      "path": "art/production/buildings-v6/tier06/Barracks_t6.png",
+      "sha256": "76ad6ffa3cdc834270336fcb6aac0a0679f8166757a3ec29e0930bf4ef32fc84",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Embassy_t6",
+      "family": "Embassy",
+      "tier": 6,
+      "path": "art/production/buildings-v6/tier06/Embassy_t6.png",
+      "sha256": "b24029fda3889b1c1ce2b5332c22f855fc5745cfa0e2392b271cff2d20b546cb",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "House_t6",
+      "family": "House",
+      "tier": 6,
+      "path": "art/production/buildings-v6/tier06/House_t6.png",
+      "sha256": "324c1697becb90c6ffa06d7516ab7eb4087f4f7f09f1fd0a8f230887c9b23b87",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ResearchLab_t6",
+      "family": "ResearchLab",
+      "tier": 6,
+      "path": "art/production/buildings-v6/tier06/ResearchLab_t6.png",
+      "sha256": "e1f58f69e82390ec046186d8ddf9a217205580c14f659ea7698cc1b2a0c1ff7c",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ShootingRange_t6",
+      "family": "ShootingRange",
+      "tier": 6,
+      "path": "art/production/buildings-v6/tier06/ShootingRange_t6.png",
+      "sha256": "993b133da3f797d2971f2077eadd48ab6c44335d509292dc9e88d5c86c343f45",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "VehicleDepot_t6",
+      "family": "VehicleDepot",
+      "tier": 6,
+      "path": "art/production/buildings-v6/tier06/VehicleDepot_t6.png",
+      "sha256": "2934fd26b584764c2a21776a2575e5a23950e75ad0831f1803ca1a3bf1c087bc",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Barracks_t7",
+      "family": "Barracks",
+      "tier": 7,
+      "path": "art/production/buildings-v6/tier07/Barracks_t7.png",
+      "sha256": "f79212e51ecfd99a298467966d22e5823f7680be91b177d991870771a137f18d",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Embassy_t7",
+      "family": "Embassy",
+      "tier": 7,
+      "path": "art/production/buildings-v6/tier07/Embassy_t7.png",
+      "sha256": "73cd971379af3c840795b8e8a8b4a0b4a308e2073db172eea78fa29906304013",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "House_t7",
+      "family": "House",
+      "tier": 7,
+      "path": "art/production/buildings-v6/tier07/House_t7.png",
+      "sha256": "bf9bb8faeaaee3c69e38b2ad0b58a854cdbd927d04a908e730ee8c30e2e07a99",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ResearchLab_t7",
+      "family": "ResearchLab",
+      "tier": 7,
+      "path": "art/production/buildings-v6/tier07/ResearchLab_t7.png",
+      "sha256": "119f1cd2403e1a1c7794f2ec5667de4f1747b766c60a4db82357a4607aa7d232",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ShootingRange_t7",
+      "family": "ShootingRange",
+      "tier": 7,
+      "path": "art/production/buildings-v6/tier07/ShootingRange_t7.png",
+      "sha256": "693e0a581e17d49b80dca64e68a302d8c77c988eef8190de60852d86af996ad4",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "VehicleDepot_t7",
+      "family": "VehicleDepot",
+      "tier": 7,
+      "path": "art/production/buildings-v6/tier07/VehicleDepot_t7.png",
+      "sha256": "42954e9ec230c4cd9c03aab3a00d0dfceff0a2c24bd1319d72b6f8045fe5ed23",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Barracks_t8",
+      "family": "Barracks",
+      "tier": 8,
+      "path": "art/production/buildings-v6/tier08/Barracks_t8.png",
+      "sha256": "089267d1fd90deab4aa83fc29469b110f5963d898798708ee0371430d9b19070",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Embassy_t8",
+      "family": "Embassy",
+      "tier": 8,
+      "path": "art/production/buildings-v6/tier08/Embassy_t8.png",
+      "sha256": "b5fd0224b42f67d6819fc57bd7485ae71dcf6cae5c682eae071980c61321faa1",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "House_t8",
+      "family": "House",
+      "tier": 8,
+      "path": "art/production/buildings-v6/tier08/House_t8.png",
+      "sha256": "f7b8cc4fc3afaa80fc5e442e1ec8fd761ec2ea2d7e3023a09dd1fc38d732bb61",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ResearchLab_t8",
+      "family": "ResearchLab",
+      "tier": 8,
+      "path": "art/production/buildings-v6/tier08/ResearchLab_t8.png",
+      "sha256": "9da806d78db3d2db1f61f02f8cb6e7185a666ae94dc2c8fa964b9a8c46f65a9c",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ShootingRange_t8",
+      "family": "ShootingRange",
+      "tier": 8,
+      "path": "art/production/buildings-v6/tier08/ShootingRange_t8.png",
+      "sha256": "3968378591b84db13ae7c07f35afb72bcb597446c63fcb3bea2fa925b18da25f",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "VehicleDepot_t8",
+      "family": "VehicleDepot",
+      "tier": 8,
+      "path": "art/production/buildings-v6/tier08/VehicleDepot_t8.png",
+      "sha256": "21520ffa8cb8795c0fe07b4df0b71041c5d6ca7f2ab4bb52bb11048107f7a56c",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Barracks_t9",
+      "family": "Barracks",
+      "tier": 9,
+      "path": "art/production/buildings-v6/tier09/Barracks_t9.png",
+      "sha256": "15618359811cf13af47adbfc07de965a45cf1672123074c38e60cfd5493f19d9",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Embassy_t9",
+      "family": "Embassy",
+      "tier": 9,
+      "path": "art/production/buildings-v6/tier09/Embassy_t9.png",
+      "sha256": "6fa734828ed277e2e071868b583e9dbb6b09527a8c9fdf78111286149e5ca91b",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "House_t9",
+      "family": "House",
+      "tier": 9,
+      "path": "art/production/buildings-v6/tier09/House_t9.png",
+      "sha256": "a74ee0a00246b91ade246fe73151e51a1c88e797faba0bd463f9d6d6394941ec",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ResearchLab_t9",
+      "family": "ResearchLab",
+      "tier": 9,
+      "path": "art/production/buildings-v6/tier09/ResearchLab_t9.png",
+      "sha256": "6b7a351befacb7cc2dbdd0e3f84c80cd1a3b5c882ba1331c5aba058ed863c483",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ShootingRange_t9",
+      "family": "ShootingRange",
+      "tier": 9,
+      "path": "art/production/buildings-v6/tier09/ShootingRange_t9.png",
+      "sha256": "cca3ff852861758856fb2888bc973f1787491ae68302f505fc65b19c2f813f46",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "VehicleDepot_t9",
+      "family": "VehicleDepot",
+      "tier": 9,
+      "path": "art/production/buildings-v6/tier09/VehicleDepot_t9.png",
+      "sha256": "74830e6b47d6c6a3ef241fd0f4e3706646c14a4c1291bb6cd570a54969afaf91",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Barracks_t10",
+      "family": "Barracks",
+      "tier": 10,
+      "path": "art/production/buildings-v6/tier10/Barracks_t10.png",
+      "sha256": "12c3d324d55e1f75fd797bedf8389b1bc964690edb8108718c99b0deaed6c45c",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Embassy_t10",
+      "family": "Embassy",
+      "tier": 10,
+      "path": "art/production/buildings-v6/tier10/Embassy_t10.png",
+      "sha256": "44ea150c6b5b9f23926220dfa010c52adc0d5e60eb521d0f80d09ad8ff8d9e1b",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "House_t10",
+      "family": "House",
+      "tier": 10,
+      "path": "art/production/buildings-v6/tier10/House_t10.png",
+      "sha256": "5dc23cab38799f8145405b01a4790af45bfcc1efdc17b025ec1f96beaba63577",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ResearchLab_t10",
+      "family": "ResearchLab",
+      "tier": 10,
+      "path": "art/production/buildings-v6/tier10/ResearchLab_t10.png",
+      "sha256": "43ba8d290c1914341cb68a16e02b4b33c9f081da315261877afb3269eca56b97",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "ShootingRange_t10",
+      "family": "ShootingRange",
+      "tier": 10,
+      "path": "art/production/buildings-v6/tier10/ShootingRange_t10.png",
+      "sha256": "7d6e871db8305b6e1c1fd123be90ac26583eaa0974c5a26a0c262a8c79013a64",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "VehicleDepot_t10",
+      "family": "VehicleDepot",
+      "tier": 10,
+      "path": "art/production/buildings-v6/tier10/VehicleDepot_t10.png",
+      "sha256": "dfcb051065340139bbee85f3f9cc5e84d0912991a931269c6839c46676cab2fd",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    }
+  ]
+}

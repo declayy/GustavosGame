@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Apocalypse Rising – Aufbau, Überleben und Kampf">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="TemplateData/icons/icon-192.png">
+  <title>{{{ PRODUCT_NAME }}}</title>
+  <link rel="stylesheet" href="TemplateData/style.css">
+</head>
+<body>
+  <main id="app-shell" aria-label="Apocalypse Rising">
+    <section id="unity-container" class="unity-desktop">
+      <canvas id="unity-canvas" tabindex="-1" aria-label="Spielbereich"></canvas>
+      <div id="unity-loading-bar" role="status" aria-live="polite">
+        <div class="loading-brand">APOCALYPSE <span>RISING</span></div>
+        <div class="loading-track"><div id="unity-progress-bar-full"></div></div>
+        <div id="unity-loading-label">Welt wird vorbereitet …</div>
+      </div>
+      <div id="unity-warning" role="alert"></div>
+      <div class="pwa-actions">
+        <button id="pwa-install" type="button" hidden>Installieren</button>
+        <span id="pwa-ios-hint" hidden>Safari-Menü → Zum Home-Bildschirm</span>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const container = document.querySelector('#unity-container');
+    const canvas = document.querySelector('#unity-canvas');
+    const loadingBar = document.querySelector('#unity-loading-bar');
+    const progressBar = document.querySelector('#unity-progress-bar-full');
+    const loadingLabel = document.querySelector('#unity-loading-label');
+    const warningBanner = document.querySelector('#unity-warning');
+
+    function unityShowBanner(message, type) {
+      const banner = document.createElement('div');
+      banner.textContent = message;
+      banner.className = type === 'error' ? 'unity-error' : 'unity-warning';
+      warningBanner.appendChild(banner);
+      if (type !== 'error') setTimeout(() => banner.remove(), 5000);
+    }
+
+    const buildUrl = 'Build';
+    const loaderUrl = buildUrl + '/{{{ LOADER_FILENAME }}}';
+    const config = {
+      dataUrl: buildUrl + '/{{{ DATA_FILENAME }}}',
+      frameworkUrl: buildUrl + '/{{{ FRAMEWORK_FILENAME }}}',
+      codeUrl: buildUrl + '/{{{ CODE_FILENAME }}}',
+      streamingAssetsUrl: 'StreamingAssets',
+      companyName: '{{{ COMPANY_NAME }}}',
+      productName: '{{{ PRODUCT_NAME }}}',
+      productVersion: '{{{ PRODUCT_VERSION }}}',
+      showBanner: unityShowBanner,
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2)
+    };
+
+    if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+      container.className = 'unity-mobile';
+      config.devicePixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
+    }
+
+    loadingBar.style.display = 'grid';
+    const loader = document.createElement('script');
+    loader.src = loaderUrl;
+    loader.onload = () => {
+      if (typeof createUnityInstance !== 'function') {
+        unityShowBanner('Unity-Loader konnte nicht gestartet werden.', 'error');
+        return;
+      }
+      createUnityInstance(canvas, config, (progress) => {
+        progressBar.style.width = `${Math.round(progress * 100)}%`;
+        loadingLabel.textContent = progress < 1 ? `Welt wird geladen … ${Math.round(progress * 100)}%` : 'Startbereit';
+      }).then((unityInstance) => {
+        window.apocalypseUnity = unityInstance;
+        loadingBar.style.display = 'none';
+      }).catch((message) => unityShowBanner(message, 'error'));
+    };
+    loader.onerror = () => unityShowBanner('Spiel-Build konnte nicht geladen werden.', 'error');
+    document.body.appendChild(loader);
+  </script>
+  <script src="TemplateData/pwa.js"></script>
+</body>
+</html>

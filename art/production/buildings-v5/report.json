@@ -1,0 +1,422 @@
+{
+  "schema": 1,
+  "status": "structural-family-pass-candidate",
+  "sourceSet": "Apocalypse/Buildings",
+  "candidateCount": 36,
+  "runtimeInstalled": false,
+  "runtimeVerified": false,
+  "families": [
+    "Farm",
+    "Sawmill",
+    "Warehouse",
+    "SteelMill",
+    "Refinery",
+    "Hospital"
+  ],
+  "tiers": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "assets": [
+    {
+      "id": "Farm_t5",
+      "family": "Farm",
+      "tier": 5,
+      "path": "art/production/buildings-v5/tier05/Farm_t5.png",
+      "sha256": "d3bbb16abd918c219e27cb94b30339c290c0c5a1056fdc4a913b447ed8c16c30",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Hospital_t5",
+      "family": "Hospital",
+      "tier": 5,
+      "path": "art/production/buildings-v5/tier05/Hospital_t5.png",
+      "sha256": "9b7e1ce0fe5c11484af90b76c5e3c425e45403184341bc7b6f2161158c35fe4e",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Refinery_t5",
+      "family": "Refinery",
+      "tier": 5,
+      "path": "art/production/buildings-v5/tier05/Refinery_t5.png",
+      "sha256": "372774a1a14b376bf58100845646dab2a0d2406e63a6b63e4b76e1457fa05bbb",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Sawmill_t5",
+      "family": "Sawmill",
+      "tier": 5,
+      "path": "art/production/buildings-v5/tier05/Sawmill_t5.png",
+      "sha256": "9324e9ef820fd7efb0cbdc3b6965b68cb87dc9989f5d31801ce98fa6d8ab5faf",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "SteelMill_t5",
+      "family": "SteelMill",
+      "tier": 5,
+      "path": "art/production/buildings-v5/tier05/SteelMill_t5.png",
+      "sha256": "6760f470e8bfc1634dd1630ac82903ae0c181abfb63821878858285a7fb015bc",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Warehouse_t5",
+      "family": "Warehouse",
+      "tier": 5,
+      "path": "art/production/buildings-v5/tier05/Warehouse_t5.png",
+      "sha256": "a73f72726ebddb7f14df7a2ba6e106d0a0a4886ca013b05f76a576e6e6871052",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Farm_t6",
+      "family": "Farm",
+      "tier": 6,
+      "path": "art/production/buildings-v5/tier06/Farm_t6.png",
+      "sha256": "58251110fb27d00e4fd17c3691930eac79ef3580edbaa6d0331b63734eb2372a",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Hospital_t6",
+      "family": "Hospital",
+      "tier": 6,
+      "path": "art/production/buildings-v5/tier06/Hospital_t6.png",
+      "sha256": "c7f4873e6f3477c4a3cdf0d7cc843713e311fe818cb2bd4ea82ad8fe8a8af696",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Refinery_t6",
+      "family": "Refinery",
+      "tier": 6,
+      "path": "art/production/buildings-v5/tier06/Refinery_t6.png",
+      "sha256": "aeefd8f9e6f9d8498d65ae0146236ae75cfe8ff3477c082ce084bc8712b27b6a",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Sawmill_t6",
+      "family": "Sawmill",
+      "tier": 6,
+      "path": "art/production/buildings-v5/tier06/Sawmill_t6.png",
+      "sha256": "cad7a780fc6be2fb7852fa81609b74959980a03b3f74fc6f8011e194bf001faa",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "SteelMill_t6",
+      "family": "SteelMill",
+      "tier": 6,
+      "path": "art/production/buildings-v5/tier06/SteelMill_t6.png",
+      "sha256": "599e62a66a8d7c305439b53e19417addc37c60360f4ddfea0706d2c8283f598c",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Warehouse_t6",
+      "family": "Warehouse",
+      "tier": 6,
+      "path": "art/production/buildings-v5/tier06/Warehouse_t6.png",
+      "sha256": "b4be5685a7dbec3491f97d06b61502242fb7beda76cf8f41bc742d3e1fe92c81",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Farm_t7",
+      "family": "Farm",
+      "tier": 7,
+      "path": "art/production/buildings-v5/tier07/Farm_t7.png",
+      "sha256": "6aa83633e6dd1b9c3341ef9ce0fd3e4560b4e46dcd0d374974a146e31d524f10",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Hospital_t7",
+      "family": "Hospital",
+      "tier": 7,
+      "path": "art/production/buildings-v5/tier07/Hospital_t7.png",
+      "sha256": "59944281f204922504051aa6e8e1f491ee496da5dca7925962bc9e55a1686459",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Refinery_t7",
+      "family": "Refinery",
+      "tier": 7,
+      "path": "art/production/buildings-v5/tier07/Refinery_t7.png",
+      "sha256": "0489a2714fef5a6494e1fc51e1e445f33f0297b8a2d008aba698b646d8280941",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Sawmill_t7",
+      "family": "Sawmill",
+      "tier": 7,
+      "path": "art/production/buildings-v5/tier07/Sawmill_t7.png",
+      "sha256": "d174361abf98667611424b9161b86bd9547f29af22c75984e2d8965b5d895b8f",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "SteelMill_t7",
+      "family": "SteelMill",
+      "tier": 7,
+      "path": "art/production/buildings-v5/tier07/SteelMill_t7.png",
+      "sha256": "09849601b0b5b91d012addc4916ee8791fa7947b3ee5633eb0affb3958b5b6e0",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Warehouse_t7",
+      "family": "Warehouse",
+      "tier": 7,
+      "path": "art/production/buildings-v5/tier07/Warehouse_t7.png",
+      "sha256": "2752719f3ae1aae4eaf432e04e6e803321089c69ac32ef27c4ad21a520b28c8a",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Farm_t8",
+      "family": "Farm",
+      "tier": 8,
+      "path": "art/production/buildings-v5/tier08/Farm_t8.png",
+      "sha256": "831c00143ee53bdb13e5a4b8e5f904f59e0329db9ae7ef4cb11100e591ee2ae0",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Hospital_t8",
+      "family": "Hospital",
+      "tier": 8,
+      "path": "art/production/buildings-v5/tier08/Hospital_t8.png",
+      "sha256": "65d0712cee2281e35efea99bd3cf5a470294d87da520e55547ef064911899dbd",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Refinery_t8",
+      "family": "Refinery",
+      "tier": 8,
+      "path": "art/production/buildings-v5/tier08/Refinery_t8.png",
+      "sha256": "9ab83d23421505c21f200ece0600426e4986baacc4352d0996c4fbc2ab4a0cb5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Sawmill_t8",
+      "family": "Sawmill",
+      "tier": 8,
+      "path": "art/production/buildings-v5/tier08/Sawmill_t8.png",
+      "sha256": "2041d10d24468c356068db660a00a9835e2a1e48e23cef01c9b97f7130bc9b1f",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "SteelMill_t8",
+      "family": "SteelMill",
+      "tier": 8,
+      "path": "art/production/buildings-v5/tier08/SteelMill_t8.png",
+      "sha256": "dd03b1fec15e53782874652196166a725a56eb66c97c1a610bae7d2a4fbeda0d",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Warehouse_t8",
+      "family": "Warehouse",
+      "tier": 8,
+      "path": "art/production/buildings-v5/tier08/Warehouse_t8.png",
+      "sha256": "7899267021e06d45f6914609eca7816f5804ad6ed7e6245ee385e2903e0164c5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Farm_t9",
+      "family": "Farm",
+      "tier": 9,
+      "path": "art/production/buildings-v5/tier09/Farm_t9.png",
+      "sha256": "ba7b5043b386022e06308dab50edb64e630a848c5e9dfe3d865977b047a8f8d7",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Hospital_t9",
+      "family": "Hospital",
+      "tier": 9,
+      "path": "art/production/buildings-v5/tier09/Hospital_t9.png",
+      "sha256": "acc88581c4791329ae49df90b48f2f5d2dd6686c2dd84471de2a5d3f6c4d817f",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Refinery_t9",
+      "family": "Refinery",
+      "tier": 9,
+      "path": "art/production/buildings-v5/tier09/Refinery_t9.png",
+      "sha256": "725b806f33a8568d86b994be903bd50f1280507aad1651cdcfe175f095ca4801",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Sawmill_t9",
+      "family": "Sawmill",
+      "tier": 9,
+      "path": "art/production/buildings-v5/tier09/Sawmill_t9.png",
+      "sha256": "30b048765bb5c2b8bd698b78cf10003d12775032af6f68530908e48466e082c3",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "SteelMill_t9",
+      "family": "SteelMill",
+      "tier": 9,
+      "path": "art/production/buildings-v5/tier09/SteelMill_t9.png",
+      "sha256": "6bcdb05b4fcd137fd11a5b9913332c9ff139469afff2036a536d7cf279367fd2",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Warehouse_t9",
+      "family": "Warehouse",
+      "tier": 9,
+      "path": "art/production/buildings-v5/tier09/Warehouse_t9.png",
+      "sha256": "9ef9f70257897a9838e87b7ed7743e61af52b919c2d38283c9d1fe71276e034e",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Farm_t10",
+      "family": "Farm",
+      "tier": 10,
+      "path": "art/production/buildings-v5/tier10/Farm_t10.png",
+      "sha256": "8df68bbf8fccd6999b076f12b5ab95bce2ea5e8b2fea5590bd5ca249a7e2be51",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Hospital_t10",
+      "family": "Hospital",
+      "tier": 10,
+      "path": "art/production/buildings-v5/tier10/Hospital_t10.png",
+      "sha256": "345cb2067d7e4af55ed751fff78e73158e002698631558ab8ecbb18a78d0f5cf",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Refinery_t10",
+      "family": "Refinery",
+      "tier": 10,
+      "path": "art/production/buildings-v5/tier10/Refinery_t10.png",
+      "sha256": "9a91c6739ca94494e457780634b88f558144b58970f0a108b766e3ce123522b5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Sawmill_t10",
+      "family": "Sawmill",
+      "tier": 10,
+      "path": "art/production/buildings-v5/tier10/Sawmill_t10.png",
+      "sha256": "945bdd41b05ccc9be1cab3ddd6b9cc6207638277e440d6c1b2e564800c6438d2",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "SteelMill_t10",
+      "family": "SteelMill",
+      "tier": 10,
+      "path": "art/production/buildings-v5/tier10/SteelMill_t10.png",
+      "sha256": "7c495f42ac2a4ac0175cd14db94de328b5716f86ddbaf596fad64082717a4f1c",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Warehouse_t10",
+      "family": "Warehouse",
+      "tier": 10,
+      "path": "art/production/buildings-v5/tier10/Warehouse_t10.png",
+      "sha256": "f0fbda4eb86910193fc129b27c43e28ee34dc0f74c32af47bebbed274b623e5f",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    }
+  ]
+}

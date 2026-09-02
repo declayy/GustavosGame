@@ -1,0 +1,12 @@
+{
+  "renderer": "Blender native scene",
+  "unityRuntimeVerified": false,
+  "sameCameraOrientationAsBuildings": true,
+  "textureAddressing": "mirrored",
+  "buildings": [
+    "Headquarters",
+    "Farm",
+    "Barracks",
+    "Warehouse"
+  ]
+}

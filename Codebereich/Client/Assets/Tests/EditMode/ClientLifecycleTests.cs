@@ -95,4 +95,31 @@ public sealed class ClientLifecycleTests
         gesture.Begin(true); gesture.Move(200); gesture.AddPointer(false);
         Assert.That(gesture.CanMove, Is.False); Assert.That(gesture.End(), Is.False);
     }
+
+    [Test]
+    public void SpriteFacingPreservesCameraRightAndDoesNotMirrorArt()
+    {
+        var type = game.GetType();
+        var facing = (Quaternion)type.GetField("IsoFacing", BindingFlags.Static | BindingFlags.NonPublic).GetValue(null);
+        var camera = Quaternion.Euler(30f, -45f, 0f);
+        Assert.That(Vector3.Dot(facing * Vector3.right, camera * Vector3.right), Is.GreaterThan(.9999f));
+        Assert.That(Vector3.Dot(facing * Vector3.up, camera * Vector3.up), Is.GreaterThan(.9999f));
+    }
+
+    [Test]
+    public void CameraUpdateLocksYawWhileProductionSpritesAreActive()
+    {
+        var camera = host.AddComponent<Camera>();
+        Set(game, "_cam", camera);
+        Set(game, "_yaw", 123f);
+        var mode = game.GetType().GetField("Use2DBuildings", BindingFlags.Public | BindingFlags.Static);
+        bool previous = (bool)mode.GetValue(null);
+        try
+        {
+            mode.SetValue(null, true);
+            Call(game, "UpdateCamera");
+            Assert.That((float)Get(game, "_yaw"), Is.EqualTo(-45f));
+        }
+        finally { mode.SetValue(null, previous); }
+    }
 }

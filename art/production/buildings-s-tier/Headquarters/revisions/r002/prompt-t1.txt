@@ -1,0 +1,19 @@
+Use case: stylized-concept.
+Asset type: Headquarters T1 concept for a premium post-collapse strategy game.
+Input image 1: native orthographic geometry guide for THIS tier. It is the authoritative composition, size, ground position, camera and large-volume reference. Preserve it.
+Input image 2: prior art-direction reference only. Use its sophisticated material rendering, construction depth and restrained survival mood; do not copy its geometry, tier size, framing artifacts or background.
+
+Tier phase: beginner-survival.
+Complete architectural state: Small repaired concrete cell, two salvaged entrance braces, corrugated canopy, narrow observation slit, simple radio mast, external power box, open future connection points and extensive unused footprint.
+The unique visible progression change at this tier is: Small improvised command shelter is established.
+Must not contain yet: Permanent full bunker shell, four massive buttresses, side wings, operations floor, bastions, bridge or crown.
+
+Visual direction: reclaimed industrial enclave after the collapse. Beautifully art-directed, expensive game-asset quality. Worn warm-gray reinforced concrete, charcoal graphite steel armor, deliberately mismatched salvaged repair metal where appropriate, deeply recessed smoky blue glass, sparse amber worklights and one restrained dark-red identity strip beside the entrance. Weathering follows joints, runoff and repairs. Large and medium architectural forms dominate; small functional details support them. Deep structural recesses, believable load transfer and tactile sculpted edges. No uniform tiny panel grid, no generic office facade, no toy-like clay surface, no gold fantasy ornament.
+
+Progression invariant: T1 must look like a beginner built it with scarce salvaged resources, while still being skillfully rendered. T10 must look like an ultra-powerful legendary endgame command fortress reached only after years. Never normalize their apparent size through zoom. Human doors and stairs retain the same scale at every tier.
+
+Camera and framing: preserve input image 1 exactly. Orthographic Unity pitch 30 degrees, yaw minus 45 degrees, roll zero; front and right side visible, parallel ground edges at plus/minus 26.565 degrees. Same square canvas and same world scale. Preserve the thin 4x4 footprint datum and ground anchor at normalized (0.5,0.75) from top left. No zoom, crop, recenter, rotation, perspective convergence or extra platform. The actual small shelter must occupy only roughly one third of its available footprint and leave extensive visible future expansion space. Do not enlarge it to fill the frame.
+
+Lighting: cool soft overcast key from upper left with subtle warm fill, bright enough to read all construction.
+Backdrop: perfectly flat matte dark charcoal #20272b, no checkerboard, gradient, horizon, terrain or scenery. This is an opaque concept presentation, not a production sprite.
+No people, vehicles, zombies, other buildings, surrounding wall, readable text, labels, logos, tier number or watermark. One building only.

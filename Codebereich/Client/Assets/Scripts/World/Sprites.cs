@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace GustavosGame.Client
@@ -15,19 +16,30 @@ namespace GustavosGame.Client
         const int W = 128, H = 200;
         static readonly Dictionary<string, Sprite> _cache = new Dictionary<string, Sprite>();
 
+        public static bool IsProductionBuilding(string type, int level) =>
+            ApocalypseArt.Load(VisualAssetRules.BuildingPath(type, level)) != null;
+
         public static Sprite Building(string type, int level)
         {
             level = Mathf.Max(1, level);
             string key = type + "_" + level;
             if (_cache.TryGetValue(key, out var s)) return s;
-            int tier = (level - 1) / 3 + 1;
+            var production = ApocalypseArt.Load(VisualAssetRules.BuildingPath(type, level));
+            if (production != null)
+            {
+                var sprite = Sprite.Create(production, new Rect(0, 0, production.width, production.height),
+                    new Vector2(.5f, VisualAssetRules.PivotY), VisualAssetRules.PixelsPerUnit);
+                _cache[key] = sprite;
+                return sprite;
+            }
+            int tier = VisualAssetRules.BuildingTier(level);
             // Override-Reihenfolge: level-genau → tier → generisch.
             var ov = UnityEngine.Resources.Load<Texture2D>("Buildings2D/" + type + "_l" + level)
                   ?? UnityEngine.Resources.Load<Texture2D>("Buildings2D/" + type + "_t" + tier)
                   ?? UnityEngine.Resources.Load<Texture2D>("Buildings2D/" + type);
             Sprite sp;
-            // Override-PNGs auflösungsunabhängig: ppu = Breite/2 → das Gebäude ist immer 2 Welt-Einheiten breit,
-            // egal ob 128px-Platzhalter oder hochauflösendes generiertes Asset (512px+).
+            // Legacy overrides keep their historical sizing; production assets above
+            // use the shared 112 PPU / (.5,.25) contract and are never resized here.
             if (ov != null) sp = Sprite.Create(ov, new Rect(0, 0, ov.width, ov.height), new Vector2(0.5f, 0f), ov.width / 2f);
             else sp = Sprite.Create(Procedural(type, level), new Rect(0, 0, W, H), new Vector2(0.5f, 0f), 64f);
             _cache[key] = sp; return sp;

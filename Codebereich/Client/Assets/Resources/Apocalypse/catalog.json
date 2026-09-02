@@ -1,0 +1,571 @@
+{
+  "entries": [
+    {
+      "resource": "Apocalypse/Terrain/BaseConcrete",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Terrain/AshEarth",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Terrain/BrokenAsphalt",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Terrain/ContaminatedSoil",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Zombies/zombie_t01",
+      "pivotX": 0.48883572567783096,
+      "pivotY": 0.055023923444976086,
+      "pixelsPerUnit": 633.5135135135134,
+      "tier": 1
+    },
+    {
+      "resource": "Apocalypse/Zombies/zombie_t02",
+      "pivotX": 0.517578125,
+      "pivotY": 0.041015625,
+      "pixelsPerUnit": 721.105527638191,
+      "tier": 2
+    },
+    {
+      "resource": "Apocalypse/Zombies/zombie_t03",
+      "pivotX": 0.5087719298245614,
+      "pivotY": 0.03508771929824561,
+      "pixelsPerUnit": 558.6854460093897,
+      "tier": 3
+    },
+    {
+      "resource": "Apocalypse/Zombies/zombie_t04",
+      "pivotX": 0.49800637958532695,
+      "pivotY": 0.011164274322169043,
+      "pixelsPerUnit": 538.7665198237886,
+      "tier": 4
+    },
+    {
+      "resource": "Apocalypse/Zombies/zombie_t05",
+      "pivotX": 0.5123604465709729,
+      "pivotY": 0.009569377990430672,
+      "pixelsPerUnit": 511.61825726141075,
+      "tier": 5
+    },
+    {
+      "resource": "Apocalypse/Zombies/zombie_t06",
+      "pivotX": 0.507177033492823,
+      "pivotY": 0.010366826156299802,
+      "pixelsPerUnit": 479.6078431372549,
+      "tier": 6
+    },
+    {
+      "resource": "Apocalypse/Zombies/zombie_t07",
+      "pivotX": 0.5,
+      "pivotY": 0.02472089314194581,
+      "pixelsPerUnit": 438.2899628252788,
+      "tier": 7
+    },
+    {
+      "resource": "Apocalypse/Zombies/zombie_t08",
+      "pivotX": 0.5027910685805422,
+      "pivotY": 0.01754385964912286,
+      "pixelsPerUnit": 428.2685512367491,
+      "tier": 8
+    },
+    {
+      "resource": "Apocalypse/Zombies/zombie_t09",
+      "pivotX": 0.501993620414673,
+      "pivotY": 0.009569377990430672,
+      "pixelsPerUnit": 416.8350168350168,
+      "tier": 9
+    },
+    {
+      "resource": "Apocalypse/Zombies/zombie_t10",
+      "pivotX": 0.5087719298245614,
+      "pivotY": 0.053429027113237604,
+      "pixelsPerUnit": 359.1639871382637,
+      "tier": 10
+    },
+    {
+      "resource": "Apocalypse/Champions/Champion_bastion_portrait",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Champions/Champion_vega_portrait",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Champions/Champion_diesel_portrait",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Champions/Champion_falke_portrait",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Champions/Champion_wall_portrait",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Champions/Champion_kolben_portrait",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Champions/Champion_schnitter_portrait",
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "pixelsPerUnit": 112,
+      "tier": 0
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Infantry_t01",
+      "pivotX": 0.51416015625,
+      "pivotY": 0.01106770833333337,
+      "pixelsPerUnit": 726.0869565217392,
+      "tier": 1
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Infantry_t02",
+      "pivotX": 0.5029635901778154,
+      "pivotY": 0.012012012012011963,
+      "pixelsPerUnit": 608.8785046728972,
+      "tier": 2
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Infantry_t03",
+      "pivotX": 0.50634765625,
+      "pivotY": 0.228515625,
+      "pixelsPerUnit": 101.35746606334841,
+      "tier": 3
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Infantry_t04",
+      "pivotX": 0.505859375,
+      "pivotY": 0.228515625,
+      "pixelsPerUnit": 98.24561403508771,
+      "tier": 4
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Infantry_t05",
+      "pivotX": 0.505859375,
+      "pivotY": 0.2275390625,
+      "pixelsPerUnit": 95.74468085106382,
+      "tier": 5
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Infantry_t06",
+      "pivotX": 0.50634765625,
+      "pivotY": 0.2275390625,
+      "pixelsPerUnit": 92.97520661157026,
+      "tier": 6
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Infantry_t07",
+      "pivotX": 0.50634765625,
+      "pivotY": 0.2265625,
+      "pixelsPerUnit": 90.76305220883533,
+      "tier": 7
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Infantry_t08",
+      "pivotX": 0.50634765625,
+      "pivotY": 0.2265625,
+      "pixelsPerUnit": 88.671875,
+      "tier": 8
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Infantry_t09",
+      "pivotX": 0.505859375,
+      "pivotY": 0.2255859375,
+      "pixelsPerUnit": 86.69201520912547,
+      "tier": 9
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Infantry_t10",
+      "pivotX": 0.505859375,
+      "pivotY": 0.224609375,
+      "pixelsPerUnit": 84.81481481481481,
+      "tier": 10
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Shooter_t01",
+      "pivotX": 0.50537109375,
+      "pivotY": 0.013671875,
+      "pixelsPerUnit": 856.0,
+      "tier": 1
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Shooter_t02",
+      "pivotX": 0.48974609375,
+      "pivotY": 0.02083333333333337,
+      "pixelsPerUnit": 817.7777777777777,
+      "tier": 2
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Shooter_t03",
+      "pivotX": 0.4970703125,
+      "pivotY": 0.24609375,
+      "pixelsPerUnit": 107.02702702702702,
+      "tier": 3
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Shooter_t04",
+      "pivotX": 0.4990234375,
+      "pivotY": 0.24609375,
+      "pixelsPerUnit": 104.21052631578948,
+      "tier": 4
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Shooter_t05",
+      "pivotX": 0.49853515625,
+      "pivotY": 0.24609375,
+      "pixelsPerUnit": 101.53846153846155,
+      "tier": 5
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Shooter_t06",
+      "pivotX": 0.498046875,
+      "pivotY": 0.24609375,
+      "pixelsPerUnit": 99.0,
+      "tier": 6
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Shooter_t07",
+      "pivotX": 0.498046875,
+      "pivotY": 0.24609375,
+      "pixelsPerUnit": 96.58536585365854,
+      "tier": 7
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Shooter_t08",
+      "pivotX": 0.49755859375,
+      "pivotY": 0.24609375,
+      "pixelsPerUnit": 94.28571428571428,
+      "tier": 8
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Shooter_t09",
+      "pivotX": 0.49755859375,
+      "pivotY": 0.24609375,
+      "pixelsPerUnit": 92.09302325581396,
+      "tier": 9
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Shooter_t10",
+      "pivotX": 0.4970703125,
+      "pivotY": 0.24609375,
+      "pixelsPerUnit": 89.99999999999999,
+      "tier": 10
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Vehicle_t01",
+      "pivotX": 0.5052083333333334,
+      "pivotY": 0.029296875,
+      "pixelsPerUnit": 582.6347305389222,
+      "tier": 1
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Vehicle_t02",
+      "pivotX": 0.5,
+      "pivotY": 0.2275390625,
+      "pixelsPerUnit": 78.77094972067039,
+      "tier": 2
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Vehicle_t03",
+      "pivotX": 0.5,
+      "pivotY": 0.2265625,
+      "pixelsPerUnit": 74.86910994764398,
+      "tier": 3
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Vehicle_t04",
+      "pivotX": 0.5,
+      "pivotY": 0.2255859375,
+      "pixelsPerUnit": 70.935960591133,
+      "tier": 4
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Vehicle_t05",
+      "pivotX": 0.5,
+      "pivotY": 0.224609375,
+      "pixelsPerUnit": 75.34883720930233,
+      "tier": 5
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Vehicle_t06",
+      "pivotX": 0.5,
+      "pivotY": 0.2236328125,
+      "pixelsPerUnit": 71.80616740088105,
+      "tier": 6
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Vehicle_t07",
+      "pivotX": 0.5,
+      "pivotY": 0.21875,
+      "pixelsPerUnit": 70.29288702928869,
+      "tier": 7
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Vehicle_t08",
+      "pivotX": 0.5,
+      "pivotY": 0.2177734375,
+      "pixelsPerUnit": 67.33067729083666,
+      "tier": 8
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Vehicle_t09",
+      "pivotX": 0.5,
+      "pivotY": 0.216796875,
+      "pixelsPerUnit": 64.63878326996198,
+      "tier": 9
+    },
+    {
+      "resource": "Apocalypse/Units/unit_Vehicle_t10",
+      "pivotX": 0.5,
+      "pivotY": 0.2158203125,
+      "pixelsPerUnit": 62.18181818181818,
+      "tier": 10
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t1",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 1
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t1",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 1
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t1",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 1
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t2",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 2
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t2",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 2
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t2",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 2
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t3",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 3
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t3",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 3
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t3",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 3
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t4",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 4
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t4",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 4
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t4",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 4
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t5",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 5
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t5",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 5
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t5",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 5
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t6",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 6
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t6",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 6
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t6",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 6
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t7",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 7
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t7",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 7
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t7",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 7
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t8",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 8
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t8",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 8
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t8",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 8
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t9",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 9
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t9",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 9
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t9",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 9
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t10",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 10
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t10",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 10
+    },
+    {
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t10",
+      "pivotX": 0.5,
+      "pivotY": 0.25,
+      "pixelsPerUnit": 224.0,
+      "tier": 10
+    }
+  ]
+}

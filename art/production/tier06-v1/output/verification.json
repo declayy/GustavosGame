@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "status": "checks-passed",
+  "filesChecked": 17,
+  "errors": [],
+  "images": [
+    {
+      "file": "Headquarters_t6.png",
+      "sha256": "695aa4c46570b8fe6e72e02b7699ce80b1874070d8ca547e59e0f25f3c4c286e",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        199,
+        400,
+        825,
+        924
+      ],
+      "type": "Headquarters"
+    },
+    {
+      "file": "Farm_t6.png",
+      "sha256": "543d25eb785b62708aef41acc4de8354e66d6b0cecb010e9dd8e089969086cef",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        358,
+        595,
+        666,
+        845
+      ],
+      "type": "Farm"
+    },
+    {
+      "file": "Sawmill_t6.png",
+      "sha256": "87b27b55d280aee7ac562ca0246349a142384c9a85de22881945017f5a2757c1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        358,
+        527,
+        666,
+        845
+      ],
+      "type": "Sawmill"
+    },
+    {
+      "file": "Warehouse_t6.png",
+      "sha256": "c33fc905d62928c32c24bb7b0c2ebeb192dda9805a52e72b73d4e99b8d094e7e",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        278,
+        533,
+        746,
+        885
+      ],
+      "type": "Warehouse"
+    },
+    {
+      "file": "SteelMill_t6.png",
+      "sha256": "d651207232c80516891810cea7c36f82c86c50844ec384da24fa4da80a95b0fc",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        358,
+        522,
+        666,
+        845
+      ],
+      "type": "SteelMill"
+    },
+    {
+      "file": "Refinery_t6.png",
+      "sha256": "7b244eca6d057cc091a6be29fba430891a74335f2a21d1a9175c61b150c0cc79",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        358,
+        564,
+        666,
+        845
+      ],
+      "type": "Refinery"
+    },
+    {
+      "file": "Barracks_t6.png",
+      "sha256": "4671f913a8d36c6f0873452936091eb1dc97a39078d018cf8712d4631335f727",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        278,
+        557,
+        746,
+        885
+      ],
+      "type": "Barracks"
+    },
+    {
+      "file": "ShootingRange_t6.png",
+      "sha256": "c2135e39f42f02bd613ca54f2d0cdc89429f0821bac1b6b5e612076291b5c2d1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        278,
+        526,
+        746,
+        885
+      ],
+      "type": "ShootingRange"
+    },
+    {
+      "file": "VehicleDepot_t6.png",
+      "sha256": "df32596bf03a2aa649fcc556d9d0504ab2774c6fdbde51d5154a836a5a3b8a1b",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        278,
+        577,
+        746,
+        885
+      ],
+      "type": "VehicleDepot"
+    },
+    {
+      "file": "Hospital_t6.png",
+      "sha256": "93098ee0ec9fd642b6db4d0bfaf3d318d55d411dc4cca645d0abd36c6b847057",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        278,
+        560,
+        746,
+        885
+      ],
+      "type": "Hospital"
+    },
+    {
+      "file": "ResearchLab_t6.png",
+      "sha256": "8eea821376530bf546f8502270741df352a9305c252aba83fb4c308cbb04c06d",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        278,
+        525,
+        746,
+        885
+      ],
+      "type": "ResearchLab"
+    },
+    {
+      "file": "Embassy_t6.png",
+      "sha256": "39191ed523e689897b9965773efb2f271840ea920082ee477f36c10b99933ed6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        318,
+        526,
+        706,
+        865
+      ],
+      "type": "Embassy"
+    },
+    {
+      "file": "House_t6.png",
+      "sha256": "9c84b128f66d55f985e994cc03042d0069ac9b3ad1ceaf9dc518f89b90cdee0b",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        358,
+        587,
+        666,
+        845
+      ],
+      "type": "House"
+    },
+    {
+      "file": "Wall_straight_t6.png",
+      "sha256": "28e1d91f28ececad5619417e308deed4b56861d571185cde7981fc167ff876fe",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        409,
+        606,
+        615,
+        819
+      ],
+      "type": "Wall_straight"
+    },
+    {
+      "file": "Wall_corner_t6.png",
+      "sha256": "21685cd25f5d3e8743d90c8dea45503cdf3124554fc4b2fdbd736f37fd73f089",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        358,
+        585,
+        666,
+        845
+      ],
+      "type": "Wall_corner"
+    },
+    {
+      "file": "Wall_gate_t6.png",
+      "sha256": "9e37b3f02f72566bc9ce70a337f496a0559cc42ee2f324357c09f851ccecf922",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        235,
+        494,
+        789,
+        907
+      ],
+      "type": "Wall_gate"
+    },
+    {
+      "file": "Wall_tower_t6.png",
+      "sha256": "2287fbbe988a9aa8801615c18ed7c327f7d1ec64036e319ee30273c91b38d18e",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "opaqueBounds": [
+        413,
+        527,
+        611,
+        818
+      ],
+      "type": "Wall_tower"
+    }
+  ],
+  "artApproval": false,
+  "runtimeApproved": false
+}

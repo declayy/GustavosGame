@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "status": "quality-review-complete",
+  "runtimeVerified": false,
+  "qualityGate": "blocked-by-units-buildings",
+  "categories": [
+    {
+      "category": "Base-Außenansichten",
+      "grade": "B-",
+      "status": "needs-premium-pass",
+      "sampleFiles": [
+        "art/production/s-pass/native/BaseExterior_front_gate_t1.png",
+        "art/production/s-pass/native/BaseExterior_front_gate_t5.png",
+        "art/production/s-pass/native/BaseExterior_front_gate_t10.png"
+      ],
+      "sampleStats": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        }
+      ],
+      "findings": [
+        "The native S-pass row is installed as an intermediate 2K set with distinct T2–T10 silhouettes, a clear HQ focal point, gatehouse, watchtowers and tier-dependent defenses.",
+        "It still reads as a low-poly diorama at close inspection: wall faces are broad and the perimeter lacks authored damage, decals and faction marks.",
+        "T10 is materially stronger than T1, but its detail density is still below the champion/zombie reference quality.",
+        "At map zoom, small support structures and props disappear; the silhouette carries the scene and needs stronger large-scale landmarks."
+      ],
+      "requiredAction": "Add authored damage, decals and two or three unmistakable faction landmarks per tier, then run the Unity import and world-map acceptance pass."
+    },
+    {
+      "category": "Gebäude T1-T10",
+      "grade": "C",
+      "status": "needs-style-pass",
+      "sampleFiles": [
+        "art/production/tier01-v1/output/sprites/Headquarters_t1.png",
+        "art/production/buildings-v2/tier05/Headquarters_t5.png",
+        "art/production/buildings-v2/tier10/Headquarters_t10.png"
+      ],
+      "sampleStats": [
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        }
+      ],
+      "findings": [
+        "Tier progression is structurally present and HQ is the largest building.",
+        "HQ still reads as a pale office tower with repeated windows instead of a brutal endgame command fortress.",
+        "Most rows use box-heavy silhouettes and rely on small windows for detail; damage, cables, signage and asymmetry are sparse.",
+        "The building family is more coherent than the base exterior, but it does not yet match the painterly quality of the character art."
+      ],
+      "requiredAction": "Give each family a material and silhouette pass; rebuild HQ T8-T10 around stepped armored masses, a dominant command bridge and readable dark/rust contrast."
+    },
+    {
+      "category": "Units",
+      "grade": "D",
+      "status": "replacement-required",
+      "sampleFiles": [
+        "art/production/units-v2/sprites/unit_Shooter_t01.png",
+        "art/production/units-v2/sprites/unit_Infantry_t02.png",
+        "art/production/units-v2/sprites/unit_Infantry_t10.png",
+        "art/production/units-v2/sprites/unit_Vehicle_t10.png"
+      ],
+      "sampleStats": [
+        {
+          "size": [
+            1024,
+            1536
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        },
+        {
+          "size": [
+            1181,
+            1332
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        }
+      ],
+      "findings": [
+        "Generated T1/T2 units have a strong isolated-painting finish.",
+        "T3-T10 are native fallback renders: tiny block primitives with limited anatomy, armor breakup and vehicle identity.",
+        "The same category therefore changes style abruptly after T2; this is visible in a single roster screen.",
+        "Tank and vehicle silhouettes are not yet distinctive enough for ten readable tiers."
+      ],
+      "requiredAction": "Replace native-fallback rows with authored high-detail sprites or a substantially richer 3D render pass before calling the unit set final."
+    },
+    {
+      "category": "Zombies",
+      "grade": "A-",
+      "status": "art-direction-pass",
+      "sampleFiles": [
+        "art/production/zombies-v2/sprites/zombie_t01.png",
+        "art/production/zombies-v2/sprites/zombie_t05.png",
+        "art/production/zombies-v2/sprites/zombie_t10.png"
+      ],
+      "sampleStats": [
+        {
+          "size": [
+            1254,
+            1254
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        },
+        {
+          "size": [
+            1254,
+            1254
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        },
+        {
+          "size": [
+            1254,
+            1254
+          ],
+          "bitDepth": 8,
+          "colorType": 6,
+          "alphaPresent": true
+        }
+      ],
+      "findings": [
+        "Strong silhouettes, readable escalation and transparent cutouts.",
+        "Painterly detail is visibly ahead of buildings and native units, creating a style mismatch.",
+        "A final pass should unify outline/lighting language with the rest of the roster."
+      ],
+      "requiredAction": "Keep the silhouettes, then harmonize palette, rim light and shadow treatment after the building/unit replacement pass."
+    },
+    {
+      "category": "Champions",
+      "grade": "A-",
+      "status": "art-direction-pass",
+      "sampleFiles": [
+        "art/production/champions-v2/portraits/Champion_bastion_portrait.png",
+        "art/production/champions-v2/portraits/Champion_vega_portrait.png",
+        "art/production/champions-v2/portraits/Champion_schnitter_portrait.png"
+      ],
+      "sampleStats": [
+        {
+          "size": [
+            1254,
+            1254
+          ],
+          "bitDepth": 8,
+          "colorType": 2,
+          "alphaPresent": false
+        },
+        {
+          "size": [
+            1254,
+            1254
+          ],
+          "bitDepth": 8,
+          "colorType": 2,
+          "alphaPresent": false
+        },
+        {
+          "size": [
+            1254,
+            1254
+          ],
+          "bitDepth": 8,
+          "colorType": 2,
+          "alphaPresent": false
+        }
+      ],
+      "findings": [
+        "Portraits are the strongest finished-looking assets and have clear role silhouettes.",
+        "Their painterly portrait treatment is not yet shared by the low-poly building/unit rows."
+      ],
+      "requiredAction": "Use these portraits as the visual quality bar and derive a shared palette, edge and lighting guide."
+    },
+    {
+      "category": "Terrain",
+      "grade": "B+",
+      "status": "usable-with-props",
+      "sampleFiles": [
+        "art/production/environment-v2/textures/BaseConcrete.png",
+        "art/production/environment-v2/textures/AshEarth.png",
+        "art/production/environment-v2/textures/BrokenAsphalt.png"
+      ],
+      "sampleStats": [
+        {
+          "size": [
+            1254,
+            1254
+          ],
+          "bitDepth": 8,
+          "colorType": 2,
+          "alphaPresent": false
+        },
+        {
+          "size": [
+            1254,
+            1254
+          ],
+          "bitDepth": 8,
+          "colorType": 2,
+          "alphaPresent": false
+        },
+        {
+          "size": [
+            1254,
+            1254
+          ],
+          "bitDepth": 8,
+          "colorType": 2,
+          "alphaPresent": false
+        }
+      ],
+      "findings": [
+        "Material values and texture contrast read well at ground scale.",
+        "The world still lacks enough debris, decals, vegetation and landmark props to ground the simple base geometry."
+      ],
+      "requiredAction": "Keep the textures; add a small reusable prop/decal library and scatter it around bases and roads."
+    }
+  ],
+  "rule": "file completeness is not a quality pass"
+}

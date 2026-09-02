@@ -1,0 +1,2305 @@
+{
+  "targetQuality": "S",
+  "allRequestedWorkComplete": false,
+  "items": [
+    {
+      "id": "BaseConcrete",
+      "group": "Terrain",
+      "tier": 0,
+      "status": "candidate-in-review",
+      "sApproved": false,
+      "currentSource": "art/production/environment-v2/textures/BaseConcrete.png",
+      "candidate": "art/production/s-pass/terrain/BaseConcrete.png"
+    },
+    {
+      "id": "AshEarth",
+      "group": "Terrain",
+      "tier": 0,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/environment-v2/textures/AshEarth.png",
+      "candidate": null
+    },
+    {
+      "id": "BrokenAsphalt",
+      "group": "Terrain",
+      "tier": 0,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/environment-v2/textures/BrokenAsphalt.png",
+      "candidate": null
+    },
+    {
+      "id": "ContaminatedSoil",
+      "group": "Terrain",
+      "tier": 0,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/environment-v2/textures/ContaminatedSoil.png",
+      "candidate": null
+    },
+    {
+      "id": "zombie_t01",
+      "group": "Zombies",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/zombies-v2/sprites/zombie_t01.png",
+      "candidate": null
+    },
+    {
+      "id": "zombie_t02",
+      "group": "Zombies",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/zombies-v2/sprites/zombie_t02.png",
+      "candidate": null
+    },
+    {
+      "id": "zombie_t03",
+      "group": "Zombies",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/zombies-v2/sprites/zombie_t03.png",
+      "candidate": null
+    },
+    {
+      "id": "zombie_t04",
+      "group": "Zombies",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/zombies-v2/sprites/zombie_t04.png",
+      "candidate": null
+    },
+    {
+      "id": "zombie_t05",
+      "group": "Zombies",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/zombies-v2/sprites/zombie_t05.png",
+      "candidate": null
+    },
+    {
+      "id": "zombie_t06",
+      "group": "Zombies",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/zombies-v2/sprites/zombie_t06.png",
+      "candidate": null
+    },
+    {
+      "id": "zombie_t07",
+      "group": "Zombies",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/zombies-v2/sprites/zombie_t07.png",
+      "candidate": null
+    },
+    {
+      "id": "zombie_t08",
+      "group": "Zombies",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/zombies-v2/sprites/zombie_t08.png",
+      "candidate": null
+    },
+    {
+      "id": "zombie_t09",
+      "group": "Zombies",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/zombies-v2/sprites/zombie_t09.png",
+      "candidate": null
+    },
+    {
+      "id": "zombie_t10",
+      "group": "Zombies",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/zombies-v2/sprites/zombie_t10.png",
+      "candidate": null
+    },
+    {
+      "id": "Champion_bastion_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/champions-v2/portraits/Champion_bastion_portrait.png",
+      "candidate": null
+    },
+    {
+      "id": "Champion_vega_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/champions-v2/portraits/Champion_vega_portrait.png",
+      "candidate": null
+    },
+    {
+      "id": "Champion_diesel_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/champions-v2/portraits/Champion_diesel_portrait.png",
+      "candidate": null
+    },
+    {
+      "id": "Champion_falke_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/champions-v2/portraits/Champion_falke_portrait.png",
+      "candidate": null
+    },
+    {
+      "id": "Champion_wall_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/champions-v2/portraits/Champion_wall_portrait.png",
+      "candidate": null
+    },
+    {
+      "id": "Champion_kolben_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/champions-v2/portraits/Champion_kolben_portrait.png",
+      "candidate": null
+    },
+    {
+      "id": "Champion_schnitter_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/champions-v2/portraits/Champion_schnitter_portrait.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Infantry_t01",
+      "group": "Units",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Infantry_t01.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Infantry_t02",
+      "group": "Units",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Infantry_t02.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Infantry_t03",
+      "group": "Units",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Infantry_t03.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Infantry_t04",
+      "group": "Units",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Infantry_t04.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Infantry_t05",
+      "group": "Units",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Infantry_t05.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Infantry_t06",
+      "group": "Units",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Infantry_t06.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Infantry_t07",
+      "group": "Units",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Infantry_t07.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Infantry_t08",
+      "group": "Units",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Infantry_t08.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Infantry_t09",
+      "group": "Units",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Infantry_t09.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Infantry_t10",
+      "group": "Units",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Infantry_t10.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Shooter_t01",
+      "group": "Units",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Shooter_t01.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Shooter_t02",
+      "group": "Units",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Shooter_t02.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Shooter_t03",
+      "group": "Units",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Shooter_t03.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Shooter_t04",
+      "group": "Units",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Shooter_t04.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Shooter_t05",
+      "group": "Units",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Shooter_t05.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Shooter_t06",
+      "group": "Units",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Shooter_t06.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Shooter_t07",
+      "group": "Units",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Shooter_t07.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Shooter_t08",
+      "group": "Units",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Shooter_t08.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Shooter_t09",
+      "group": "Units",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Shooter_t09.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Shooter_t10",
+      "group": "Units",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Shooter_t10.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Vehicle_t01",
+      "group": "Units",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Vehicle_t01.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Vehicle_t02",
+      "group": "Units",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Vehicle_t02.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Vehicle_t03",
+      "group": "Units",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Vehicle_t03.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Vehicle_t04",
+      "group": "Units",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Vehicle_t04.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Vehicle_t05",
+      "group": "Units",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Vehicle_t05.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Vehicle_t06",
+      "group": "Units",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Vehicle_t06.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Vehicle_t07",
+      "group": "Units",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Vehicle_t07.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Vehicle_t08",
+      "group": "Units",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Vehicle_t08.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Vehicle_t09",
+      "group": "Units",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Vehicle_t09.png",
+      "candidate": null
+    },
+    {
+      "id": "unit_Vehicle_t10",
+      "group": "Units",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "art/production/units-v2/sprites/unit_Vehicle_t10.png",
+      "candidate": null
+    },
+    {
+      "id": "BaseExterior_front_gate_t1",
+      "group": "Bases",
+      "tier": 1,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_front_gate_t1.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_front_gate_t1.png"
+    },
+    {
+      "id": "BaseExterior_left_flank_t1",
+      "group": "Bases",
+      "tier": 1,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_left_flank_t1.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_left_flank_t1.png"
+    },
+    {
+      "id": "BaseExterior_rear_service_t1",
+      "group": "Bases",
+      "tier": 1,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_rear_service_t1.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_rear_service_t1.png"
+    },
+    {
+      "id": "BaseExterior_front_gate_t2",
+      "group": "Bases",
+      "tier": 2,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_front_gate_t2.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_front_gate_t2.png"
+    },
+    {
+      "id": "BaseExterior_left_flank_t2",
+      "group": "Bases",
+      "tier": 2,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_left_flank_t2.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_left_flank_t2.png"
+    },
+    {
+      "id": "BaseExterior_rear_service_t2",
+      "group": "Bases",
+      "tier": 2,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_rear_service_t2.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_rear_service_t2.png"
+    },
+    {
+      "id": "BaseExterior_front_gate_t3",
+      "group": "Bases",
+      "tier": 3,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_front_gate_t3.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_front_gate_t3.png"
+    },
+    {
+      "id": "BaseExterior_left_flank_t3",
+      "group": "Bases",
+      "tier": 3,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_left_flank_t3.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_left_flank_t3.png"
+    },
+    {
+      "id": "BaseExterior_rear_service_t3",
+      "group": "Bases",
+      "tier": 3,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_rear_service_t3.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_rear_service_t3.png"
+    },
+    {
+      "id": "BaseExterior_front_gate_t4",
+      "group": "Bases",
+      "tier": 4,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_front_gate_t4.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_front_gate_t4.png"
+    },
+    {
+      "id": "BaseExterior_left_flank_t4",
+      "group": "Bases",
+      "tier": 4,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_left_flank_t4.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_left_flank_t4.png"
+    },
+    {
+      "id": "BaseExterior_rear_service_t4",
+      "group": "Bases",
+      "tier": 4,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_rear_service_t4.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_rear_service_t4.png"
+    },
+    {
+      "id": "BaseExterior_front_gate_t5",
+      "group": "Bases",
+      "tier": 5,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_front_gate_t5.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_front_gate_t5.png"
+    },
+    {
+      "id": "BaseExterior_left_flank_t5",
+      "group": "Bases",
+      "tier": 5,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_left_flank_t5.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_left_flank_t5.png"
+    },
+    {
+      "id": "BaseExterior_rear_service_t5",
+      "group": "Bases",
+      "tier": 5,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_rear_service_t5.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_rear_service_t5.png"
+    },
+    {
+      "id": "BaseExterior_front_gate_t6",
+      "group": "Bases",
+      "tier": 6,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_front_gate_t6.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_front_gate_t6.png"
+    },
+    {
+      "id": "BaseExterior_left_flank_t6",
+      "group": "Bases",
+      "tier": 6,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_left_flank_t6.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_left_flank_t6.png"
+    },
+    {
+      "id": "BaseExterior_rear_service_t6",
+      "group": "Bases",
+      "tier": 6,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_rear_service_t6.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_rear_service_t6.png"
+    },
+    {
+      "id": "BaseExterior_front_gate_t7",
+      "group": "Bases",
+      "tier": 7,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_front_gate_t7.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_front_gate_t7.png"
+    },
+    {
+      "id": "BaseExterior_left_flank_t7",
+      "group": "Bases",
+      "tier": 7,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_left_flank_t7.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_left_flank_t7.png"
+    },
+    {
+      "id": "BaseExterior_rear_service_t7",
+      "group": "Bases",
+      "tier": 7,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_rear_service_t7.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_rear_service_t7.png"
+    },
+    {
+      "id": "BaseExterior_front_gate_t8",
+      "group": "Bases",
+      "tier": 8,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_front_gate_t8.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_front_gate_t8.png"
+    },
+    {
+      "id": "BaseExterior_left_flank_t8",
+      "group": "Bases",
+      "tier": 8,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_left_flank_t8.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_left_flank_t8.png"
+    },
+    {
+      "id": "BaseExterior_rear_service_t8",
+      "group": "Bases",
+      "tier": 8,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_rear_service_t8.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_rear_service_t8.png"
+    },
+    {
+      "id": "BaseExterior_front_gate_t9",
+      "group": "Bases",
+      "tier": 9,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_front_gate_t9.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_front_gate_t9.png"
+    },
+    {
+      "id": "BaseExterior_left_flank_t9",
+      "group": "Bases",
+      "tier": 9,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_left_flank_t9.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_left_flank_t9.png"
+    },
+    {
+      "id": "BaseExterior_rear_service_t9",
+      "group": "Bases",
+      "tier": 9,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_rear_service_t9.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_rear_service_t9.png"
+    },
+    {
+      "id": "BaseExterior_front_gate_t10",
+      "group": "Bases",
+      "tier": 10,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_front_gate_t10.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_front_gate_t10.png"
+    },
+    {
+      "id": "BaseExterior_left_flank_t10",
+      "group": "Bases",
+      "tier": 10,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_left_flank_t10.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_left_flank_t10.png"
+    },
+    {
+      "id": "BaseExterior_rear_service_t10",
+      "group": "Bases",
+      "tier": 10,
+      "status": "installed-intermediate",
+      "sApproved": false,
+      "currentSource": "art/production/s-pass/native/BaseExterior_rear_service_t10.png",
+      "candidate": "art/production/s-pass/native/BaseExterior_rear_service_t10.png"
+    },
+    {
+      "id": "Barracks_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t1.png"
+    },
+    {
+      "id": "Barracks_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t10.png"
+    },
+    {
+      "id": "Barracks_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t2.png"
+    },
+    {
+      "id": "Barracks_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t3.png"
+    },
+    {
+      "id": "Barracks_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t4.png"
+    },
+    {
+      "id": "Barracks_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t5.png"
+    },
+    {
+      "id": "Barracks_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t6.png"
+    },
+    {
+      "id": "Barracks_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t7.png"
+    },
+    {
+      "id": "Barracks_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t8.png"
+    },
+    {
+      "id": "Barracks_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Barracks_t9.png"
+    },
+    {
+      "id": "Embassy_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t1.png"
+    },
+    {
+      "id": "Embassy_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t10.png"
+    },
+    {
+      "id": "Embassy_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t2.png"
+    },
+    {
+      "id": "Embassy_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t3.png"
+    },
+    {
+      "id": "Embassy_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t4.png"
+    },
+    {
+      "id": "Embassy_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t5.png"
+    },
+    {
+      "id": "Embassy_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t6.png"
+    },
+    {
+      "id": "Embassy_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t7.png"
+    },
+    {
+      "id": "Embassy_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t8.png"
+    },
+    {
+      "id": "Embassy_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Embassy_t9.png"
+    },
+    {
+      "id": "Farm_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t1.png"
+    },
+    {
+      "id": "Farm_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t10.png"
+    },
+    {
+      "id": "Farm_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t2.png"
+    },
+    {
+      "id": "Farm_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t3.png"
+    },
+    {
+      "id": "Farm_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t4.png"
+    },
+    {
+      "id": "Farm_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t5.png"
+    },
+    {
+      "id": "Farm_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t6.png"
+    },
+    {
+      "id": "Farm_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t7.png"
+    },
+    {
+      "id": "Farm_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t8.png"
+    },
+    {
+      "id": "Farm_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Farm_t9.png"
+    },
+    {
+      "id": "Headquarters_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t1.png"
+    },
+    {
+      "id": "Headquarters_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t10.png"
+    },
+    {
+      "id": "Headquarters_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t2.png"
+    },
+    {
+      "id": "Headquarters_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t3.png"
+    },
+    {
+      "id": "Headquarters_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t4.png"
+    },
+    {
+      "id": "Headquarters_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t5.png"
+    },
+    {
+      "id": "Headquarters_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t6.png"
+    },
+    {
+      "id": "Headquarters_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t7.png"
+    },
+    {
+      "id": "Headquarters_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t8.png"
+    },
+    {
+      "id": "Headquarters_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Headquarters_t9.png"
+    },
+    {
+      "id": "Hospital_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t1.png"
+    },
+    {
+      "id": "Hospital_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t10.png"
+    },
+    {
+      "id": "Hospital_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t2.png"
+    },
+    {
+      "id": "Hospital_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t3.png"
+    },
+    {
+      "id": "Hospital_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t4.png"
+    },
+    {
+      "id": "Hospital_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t5.png"
+    },
+    {
+      "id": "Hospital_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t6.png"
+    },
+    {
+      "id": "Hospital_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t7.png"
+    },
+    {
+      "id": "Hospital_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t8.png"
+    },
+    {
+      "id": "Hospital_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Hospital_t9.png"
+    },
+    {
+      "id": "House_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t1.png"
+    },
+    {
+      "id": "House_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t10.png"
+    },
+    {
+      "id": "House_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t2.png"
+    },
+    {
+      "id": "House_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t3.png"
+    },
+    {
+      "id": "House_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t4.png"
+    },
+    {
+      "id": "House_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t5.png"
+    },
+    {
+      "id": "House_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t6.png"
+    },
+    {
+      "id": "House_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t7.png"
+    },
+    {
+      "id": "House_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t8.png"
+    },
+    {
+      "id": "House_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/House_t9.png"
+    },
+    {
+      "id": "Refinery_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t1.png"
+    },
+    {
+      "id": "Refinery_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t10.png"
+    },
+    {
+      "id": "Refinery_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t2.png"
+    },
+    {
+      "id": "Refinery_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t3.png"
+    },
+    {
+      "id": "Refinery_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t4.png"
+    },
+    {
+      "id": "Refinery_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t5.png"
+    },
+    {
+      "id": "Refinery_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t6.png"
+    },
+    {
+      "id": "Refinery_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t7.png"
+    },
+    {
+      "id": "Refinery_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t8.png"
+    },
+    {
+      "id": "Refinery_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Refinery_t9.png"
+    },
+    {
+      "id": "ResearchLab_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t1.png"
+    },
+    {
+      "id": "ResearchLab_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t10.png"
+    },
+    {
+      "id": "ResearchLab_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t2.png"
+    },
+    {
+      "id": "ResearchLab_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t3.png"
+    },
+    {
+      "id": "ResearchLab_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t4.png"
+    },
+    {
+      "id": "ResearchLab_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t5.png"
+    },
+    {
+      "id": "ResearchLab_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t6.png"
+    },
+    {
+      "id": "ResearchLab_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t7.png"
+    },
+    {
+      "id": "ResearchLab_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t8.png"
+    },
+    {
+      "id": "ResearchLab_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ResearchLab_t9.png"
+    },
+    {
+      "id": "Sawmill_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t1.png"
+    },
+    {
+      "id": "Sawmill_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t10.png"
+    },
+    {
+      "id": "Sawmill_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t2.png"
+    },
+    {
+      "id": "Sawmill_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t3.png"
+    },
+    {
+      "id": "Sawmill_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t4.png"
+    },
+    {
+      "id": "Sawmill_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t5.png"
+    },
+    {
+      "id": "Sawmill_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t6.png"
+    },
+    {
+      "id": "Sawmill_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t7.png"
+    },
+    {
+      "id": "Sawmill_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t8.png"
+    },
+    {
+      "id": "Sawmill_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Sawmill_t9.png"
+    },
+    {
+      "id": "ShootingRange_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t1.png"
+    },
+    {
+      "id": "ShootingRange_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t10.png"
+    },
+    {
+      "id": "ShootingRange_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t2.png"
+    },
+    {
+      "id": "ShootingRange_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t3.png"
+    },
+    {
+      "id": "ShootingRange_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t4.png"
+    },
+    {
+      "id": "ShootingRange_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t5.png"
+    },
+    {
+      "id": "ShootingRange_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t6.png"
+    },
+    {
+      "id": "ShootingRange_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t7.png"
+    },
+    {
+      "id": "ShootingRange_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t8.png"
+    },
+    {
+      "id": "ShootingRange_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/ShootingRange_t9.png"
+    },
+    {
+      "id": "SteelMill_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t1.png"
+    },
+    {
+      "id": "SteelMill_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t10.png"
+    },
+    {
+      "id": "SteelMill_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t2.png"
+    },
+    {
+      "id": "SteelMill_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t3.png"
+    },
+    {
+      "id": "SteelMill_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t4.png"
+    },
+    {
+      "id": "SteelMill_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t5.png"
+    },
+    {
+      "id": "SteelMill_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t6.png"
+    },
+    {
+      "id": "SteelMill_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t7.png"
+    },
+    {
+      "id": "SteelMill_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t8.png"
+    },
+    {
+      "id": "SteelMill_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/SteelMill_t9.png"
+    },
+    {
+      "id": "VehicleDepot_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t1.png"
+    },
+    {
+      "id": "VehicleDepot_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t10.png"
+    },
+    {
+      "id": "VehicleDepot_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t2.png"
+    },
+    {
+      "id": "VehicleDepot_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t3.png"
+    },
+    {
+      "id": "VehicleDepot_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t4.png"
+    },
+    {
+      "id": "VehicleDepot_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t5.png"
+    },
+    {
+      "id": "VehicleDepot_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t6.png"
+    },
+    {
+      "id": "VehicleDepot_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t7.png"
+    },
+    {
+      "id": "VehicleDepot_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t8.png"
+    },
+    {
+      "id": "VehicleDepot_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/VehicleDepot_t9.png"
+    },
+    {
+      "id": "Wall_corner_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t1.png"
+    },
+    {
+      "id": "Wall_corner_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t10.png"
+    },
+    {
+      "id": "Wall_corner_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t2.png"
+    },
+    {
+      "id": "Wall_corner_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t3.png"
+    },
+    {
+      "id": "Wall_corner_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t4.png"
+    },
+    {
+      "id": "Wall_corner_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t5.png"
+    },
+    {
+      "id": "Wall_corner_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t6.png"
+    },
+    {
+      "id": "Wall_corner_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t7.png"
+    },
+    {
+      "id": "Wall_corner_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t8.png"
+    },
+    {
+      "id": "Wall_corner_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_corner_t9.png"
+    },
+    {
+      "id": "Wall_gate_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t1.png"
+    },
+    {
+      "id": "Wall_gate_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t10.png"
+    },
+    {
+      "id": "Wall_gate_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t2.png"
+    },
+    {
+      "id": "Wall_gate_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t3.png"
+    },
+    {
+      "id": "Wall_gate_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t4.png"
+    },
+    {
+      "id": "Wall_gate_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t5.png"
+    },
+    {
+      "id": "Wall_gate_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t6.png"
+    },
+    {
+      "id": "Wall_gate_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t7.png"
+    },
+    {
+      "id": "Wall_gate_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t8.png"
+    },
+    {
+      "id": "Wall_gate_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_gate_t9.png"
+    },
+    {
+      "id": "Wall_straight_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t1.png"
+    },
+    {
+      "id": "Wall_straight_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t10.png"
+    },
+    {
+      "id": "Wall_straight_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t2.png"
+    },
+    {
+      "id": "Wall_straight_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t3.png"
+    },
+    {
+      "id": "Wall_straight_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t4.png"
+    },
+    {
+      "id": "Wall_straight_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t5.png"
+    },
+    {
+      "id": "Wall_straight_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t6.png"
+    },
+    {
+      "id": "Wall_straight_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t7.png"
+    },
+    {
+      "id": "Wall_straight_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t8.png"
+    },
+    {
+      "id": "Wall_straight_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_straight_t9.png"
+    },
+    {
+      "id": "Wall_tower_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t1.png"
+    },
+    {
+      "id": "Wall_tower_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t10.png"
+    },
+    {
+      "id": "Wall_tower_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t2.png"
+    },
+    {
+      "id": "Wall_tower_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t3.png"
+    },
+    {
+      "id": "Wall_tower_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t4.png"
+    },
+    {
+      "id": "Wall_tower_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t5.png"
+    },
+    {
+      "id": "Wall_tower_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t6.png"
+    },
+    {
+      "id": "Wall_tower_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t7.png"
+    },
+    {
+      "id": "Wall_tower_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t8.png"
+    },
+    {
+      "id": "Wall_tower_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Wall_tower_t9.png"
+    },
+    {
+      "id": "Warehouse_t1",
+      "group": "Buildings",
+      "tier": 1,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t1.png"
+    },
+    {
+      "id": "Warehouse_t10",
+      "group": "Buildings",
+      "tier": 10,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t10.png"
+    },
+    {
+      "id": "Warehouse_t2",
+      "group": "Buildings",
+      "tier": 2,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t2.png"
+    },
+    {
+      "id": "Warehouse_t3",
+      "group": "Buildings",
+      "tier": 3,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t3.png"
+    },
+    {
+      "id": "Warehouse_t4",
+      "group": "Buildings",
+      "tier": 4,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t4.png"
+    },
+    {
+      "id": "Warehouse_t5",
+      "group": "Buildings",
+      "tier": 5,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t5.png"
+    },
+    {
+      "id": "Warehouse_t6",
+      "group": "Buildings",
+      "tier": 6,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t6.png"
+    },
+    {
+      "id": "Warehouse_t7",
+      "group": "Buildings",
+      "tier": 7,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t7.png"
+    },
+    {
+      "id": "Warehouse_t8",
+      "group": "Buildings",
+      "tier": 8,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t8.png"
+    },
+    {
+      "id": "Warehouse_t9",
+      "group": "Buildings",
+      "tier": 9,
+      "status": "pending",
+      "sApproved": false,
+      "currentSource": "Codebereich/Client/Assets/Resources/Apocalypse/Buildings/Warehouse_t9.png"
+    },
+    {
+      "id": "Cosmetic_elite_base_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_elite_base_v1.png"
+    },
+    {
+      "id": "Cosmetic_elite_building_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_elite_building_v1.png"
+    },
+    {
+      "id": "Cosmetic_elite_champion_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_elite_champion_v1.png"
+    },
+    {
+      "id": "Cosmetic_elite_unit_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_elite_unit_v1.png"
+    },
+    {
+      "id": "Cosmetic_event_base_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_event_base_v1.png"
+    },
+    {
+      "id": "Cosmetic_event_building_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_event_building_v1.png"
+    },
+    {
+      "id": "Cosmetic_event_champion_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_event_champion_v1.png"
+    },
+    {
+      "id": "Cosmetic_event_unit_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_event_unit_v1.png"
+    },
+    {
+      "id": "Cosmetic_industrial_base_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_industrial_base_v1.png"
+    },
+    {
+      "id": "Cosmetic_industrial_building_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_industrial_building_v1.png"
+    },
+    {
+      "id": "Cosmetic_industrial_champion_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_industrial_champion_v1.png"
+    },
+    {
+      "id": "Cosmetic_industrial_unit_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_industrial_unit_v1.png"
+    },
+    {
+      "id": "Cosmetic_mythic_base_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_mythic_base_v1.png"
+    },
+    {
+      "id": "Cosmetic_mythic_building_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_mythic_building_v1.png"
+    },
+    {
+      "id": "Cosmetic_mythic_champion_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_mythic_champion_v1.png"
+    },
+    {
+      "id": "Cosmetic_mythic_unit_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_mythic_unit_v1.png"
+    },
+    {
+      "id": "Cosmetic_neon_base_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_neon_base_v1.png"
+    },
+    {
+      "id": "Cosmetic_neon_building_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_neon_building_v1.png"
+    },
+    {
+      "id": "Cosmetic_neon_champion_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_neon_champion_v1.png"
+    },
+    {
+      "id": "Cosmetic_neon_unit_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_neon_unit_v1.png"
+    },
+    {
+      "id": "Cosmetic_seasonal_base_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_seasonal_base_v1.png"
+    },
+    {
+      "id": "Cosmetic_seasonal_building_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_seasonal_building_v1.png"
+    },
+    {
+      "id": "Cosmetic_seasonal_champion_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_seasonal_champion_v1.png"
+    },
+    {
+      "id": "Cosmetic_seasonal_unit_v1",
+      "group": "Cosmetics",
+      "tier": 0,
+      "status": "replacement-required",
+      "sApproved": false,
+      "currentSource": "art/production/payshop-cosmetics-v1/output/Cosmetic_seasonal_unit_v1.png"
+    },
+    {
+      "id": "Champion full-body variants",
+      "group": "AdditionalVisuals",
+      "status": "inventory-and-upgrade-pending",
+      "sApproved": false
+    },
+    {
+      "id": "UI icons and panels",
+      "group": "AdditionalVisuals",
+      "status": "inventory-and-upgrade-pending",
+      "sApproved": false
+    },
+    {
+      "id": "World props and effects",
+      "group": "AdditionalVisuals",
+      "status": "inventory-and-upgrade-pending",
+      "sApproved": false
+    }
+  ]
+}

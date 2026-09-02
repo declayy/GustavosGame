@@ -1,0 +1,235 @@
+{
+  "status": "generated",
+  "champions": [
+    [
+      "bastion",
+      "Bastion",
+      [
+        "Miliz"
+      ],
+      [
+        191,
+        76,
+        70
+      ],
+      "shield"
+    ],
+    [
+      "vega",
+      "Vega",
+      [
+        "Schützen"
+      ],
+      [
+        70,
+        137,
+        205
+      ],
+      "scope"
+    ],
+    [
+      "diesel",
+      "Diesel",
+      [
+        "Fahrzeuge"
+      ],
+      [
+        212,
+        139,
+        55
+      ],
+      "engine"
+    ],
+    [
+      "falke",
+      "Falke",
+      [
+        "Schützen",
+        "Fahrzeuge"
+      ],
+      [
+        103,
+        91,
+        191
+      ],
+      "wing"
+    ],
+    [
+      "wall",
+      "Wall",
+      [
+        "Miliz",
+        "Schützen"
+      ],
+      [
+        61,
+        164,
+        139
+      ],
+      "formation"
+    ],
+    [
+      "kolben",
+      "Kolben",
+      [
+        "Miliz",
+        "Fahrzeuge"
+      ],
+      [
+        164,
+        91,
+        62
+      ],
+      "ram"
+    ],
+    [
+      "schnitter",
+      "Schnitter",
+      [
+        "Zombie-Jäger"
+      ],
+      [
+        169,
+        74,
+        139
+      ],
+      "scythe"
+    ]
+  ],
+  "files": [
+    {
+      "id": "bastion",
+      "name": "Bastion",
+      "classes": [
+        "Miliz"
+      ],
+      "mode": "portrait",
+      "file": "Champion_bastion_portrait.png"
+    },
+    {
+      "id": "bastion",
+      "name": "Bastion",
+      "classes": [
+        "Miliz"
+      ],
+      "mode": "idle",
+      "file": "Champion_bastion_idle.png"
+    },
+    {
+      "id": "vega",
+      "name": "Vega",
+      "classes": [
+        "Schützen"
+      ],
+      "mode": "portrait",
+      "file": "Champion_vega_portrait.png"
+    },
+    {
+      "id": "vega",
+      "name": "Vega",
+      "classes": [
+        "Schützen"
+      ],
+      "mode": "idle",
+      "file": "Champion_vega_idle.png"
+    },
+    {
+      "id": "diesel",
+      "name": "Diesel",
+      "classes": [
+        "Fahrzeuge"
+      ],
+      "mode": "portrait",
+      "file": "Champion_diesel_portrait.png"
+    },
+    {
+      "id": "diesel",
+      "name": "Diesel",
+      "classes": [
+        "Fahrzeuge"
+      ],
+      "mode": "idle",
+      "file": "Champion_diesel_idle.png"
+    },
+    {
+      "id": "falke",
+      "name": "Falke",
+      "classes": [
+        "Schützen",
+        "Fahrzeuge"
+      ],
+      "mode": "portrait",
+      "file": "Champion_falke_portrait.png"
+    },
+    {
+      "id": "falke",
+      "name": "Falke",
+      "classes": [
+        "Schützen",
+        "Fahrzeuge"
+      ],
+      "mode": "idle",
+      "file": "Champion_falke_idle.png"
+    },
+    {
+      "id": "wall",
+      "name": "Wall",
+      "classes": [
+        "Miliz",
+        "Schützen"
+      ],
+      "mode": "portrait",
+      "file": "Champion_wall_portrait.png"
+    },
+    {
+      "id": "wall",
+      "name": "Wall",
+      "classes": [
+        "Miliz",
+        "Schützen"
+      ],
+      "mode": "idle",
+      "file": "Champion_wall_idle.png"
+    },
+    {
+      "id": "kolben",
+      "name": "Kolben",
+      "classes": [
+        "Miliz",
+        "Fahrzeuge"
+      ],
+      "mode": "portrait",
+      "file": "Champion_kolben_portrait.png"
+    },
+    {
+      "id": "kolben",
+      "name": "Kolben",
+      "classes": [
+        "Miliz",
+        "Fahrzeuge"
+      ],
+      "mode": "idle",
+      "file": "Champion_kolben_idle.png"
+    },
+    {
+      "id": "schnitter",
+      "name": "Schnitter",
+      "classes": [
+        "Zombie-Jäger"
+      ],
+      "mode": "portrait",
+      "file": "Champion_schnitter_portrait.png"
+    },
+    {
+      "id": "schnitter",
+      "name": "Schnitter",
+      "classes": [
+        "Zombie-Jäger"
+      ],
+      "mode": "idle",
+      "file": "Champion_schnitter_idle.png"
+    }
+  ],
+  "runtimeReady": false,
+  "artApproved": false
+}

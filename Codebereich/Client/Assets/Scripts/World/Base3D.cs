@@ -63,7 +63,7 @@ namespace GustavosGame.Client
         JObject _serverState;   // letzter Server-Snapshot (für HUD-Rohstoffe/Limit/Macht)
         HashSet<string> _unlocked;   // bereits freigeschaltete Typen (für Tutorial-Ankündigung)
 
-        // Basis-Grenzen (aus echten Gebäuden) für Innenhof, Mauerring & Bau-Grid
+        // Basis-Grenzen (aus echten Gebäuden) für Innenhof, Trennmauer & Bau-Grid
         int _baseX0, _baseX1, _baseZ0, _baseZ1;
         Transform _gridRoot;
         Transform _envRoot;   // Wurzel für Boden/Mauer/Trümmer/Grid – bei Umbau komplett neu
@@ -155,8 +155,8 @@ namespace GustavosGame.Client
 
             _baseRoot = new GameObject("Base").transform;   // Wurzel für alles Basis-bezogene (Env + Gebäude)
 
-            // Umgebung (Boden/Mauer/Grid) wird NACH dem Laden aus den echten Gebäuden gebaut,
-            // damit der Mauerring immer exakt um die tatsächliche Basis passt.
+            // Umgebung (Boden/Trennmauer/Grid) wird NACH dem Laden aus den echten Gebäuden gebaut,
+            // damit die Basisgrenzen exakt zum tatsächlichen Server-Plot passen.
             ConnectAndLoad();   // verbindet mit Nakama & lädt echte Basis (Fallback: lokal)
         }
 
@@ -349,7 +349,7 @@ namespace GustavosGame.Client
 
         void FocusOnBuildings()
         {
-            // Die ganze Festung rahmen (Innenhof + Mauerring), nicht nur die Gebäude.
+            // Die ganze Basis rahmen (Innenhof + District-Trennmauer), nicht nur die Gebäude.
             var pivot = new Vector3((_baseX0 + _baseX1) / 2f, 0f, (_baseZ0 + _baseZ1) / 2f);
             float span = Mathf.Max(_baseX1 - _baseX0, _baseZ1 - _baseZ0);
             float size = Mathf.Clamp(span * 0.46f, MinSize, MaxSize);
@@ -659,7 +659,7 @@ namespace GustavosGame.Client
             if (!_worldMode) FocusOnBuildings();
         }
 
-        // Basis-Rechteck = festes Server-Plot (viele Bau-Kacheln); Mauer knapp außerhalb.
+        // Basis-Rechteck = festes Server-Plot (viele Bau-Kacheln).
         void ComputeBaseBounds()
         {
             if (_serverState != null && _serverState["plot"] != null)
@@ -695,27 +695,24 @@ namespace GustavosGame.Client
             return b;
         }
 
-        // Marker: dieses Objekt ist die Außenmauer (Klick wählt die Mauer zum Ausbauen).
+        // Marker: dieses Objekt ist die innere District-Trennmauer (Klick wählt sie zum Ausbauen).
         class WallHandle : MonoBehaviour { }
         void AddWallCollider(GameObject go) { if (go != null && go.GetComponent<Collider>() == null) go.AddComponent<BoxCollider>(); }
         int WallLevel() { return _serverState != null && _serverState["wallLevel"] != null ? (int)_serverState["wallLevel"] : 1; }
-        bool _wallSelected;   // Außenmauer ausgewählt (kein Gebäude – eigenes Panel)
-        // Liegt der Bodenpunkt nahe am Perimeter-Ring (Außenmauer)? Toleranz M deckt auch Klicks knapp außerhalb ab.
+        bool _wallSelected;   // District-Trennmauer ausgewählt (kein Gebäude – eigenes Panel)
+        // Liegt der Bodenpunkt nahe der inneren Trennmauer? Außenkanten sind offen.
         bool NearPerimeter(float x, float z)
         {
-            const float M = 3.2f;
-            float x0 = _baseX0, x1 = _baseX1, z0 = _baseZ0, z1 = _baseZ1;
-            bool inZ = z >= z0 - M && z <= z1 + M, inX = x >= x0 - M && x <= x1 + M;
-            bool nearVert = inZ && (Mathf.Abs(x - x0) <= M || Mathf.Abs(x - x1) <= M);
-            bool nearHorz = inX && (Mathf.Abs(z - z0) <= M || Mathf.Abs(z - z1) <= M);
-            return nearVert || nearHorz;
+            const float M = 1.15f;
+            float divider = (_baseX0 + _baseX1) * 0.5f - 2.8f;
+            return z >= _baseZ0 - M && z <= _baseZ1 + M && Mathf.Abs(x - divider) <= M;
         }
 
         static void EnsureTextures()
         {
             // Wasteland-Palette: totes Olivgras + staubige Erde (statt grellem Grün) – passt zum düster-apokalyptischen Ton.
-            if (_grassTex == null) _grassTex = NoiseTex(64, Hex("5a5e3a"), Hex("6b6d44"), 3);
-            if (_dirtTex == null) _dirtTex = NoiseTex(64, Hex("5f553b"), Hex("6e6142"), 7);
+            if (_grassTex == null) _grassTex = ApocalypseArt.Terrain("AshEarth") ?? NoiseTex(64, Hex("5a5e3a"), Hex("6b6d44"), 3);
+            if (_dirtTex == null) _dirtTex = ApocalypseArt.Terrain("AshEarth") ?? NoiseTex(64, Hex("5f553b"), Hex("6e6142"), 7);
         }
 
         void BuildGround()
@@ -732,7 +729,7 @@ namespace GustavosGame.Client
             outer.transform.localScale = new Vector3(cw + 320f, 0.2f, cd + 320f);
             outer.transform.position = new Vector3(cx, -0.62f, cz);
             ApplyTex(outer, _dirtTex, (cw + 320f) / 10f, (cd + 320f) / 10f);
-            SetColor(outer, Hex("2b2822"));   // dunkles totes Erdreich, geht in den Sturm-Nebel über
+            // Preserve the generated material's exposure; fog supplies distance fade.
 
             // Ödland-Saum mit Erd-Textur.
             var waste = GameObject.CreatePrimitive(PrimitiveType.Cube);
@@ -748,72 +745,39 @@ namespace GustavosGame.Client
             yard.transform.SetParent(_envRoot, false);
             yard.transform.localScale = new Vector3(cw, 0.4f, cd);
             yard.transform.position = new Vector3(cx, -0.2f, cz);
-            ApplyTex(yard, _grassTex, cw / 5f, cd / 5f);
+            ApplyTex(yard, ApocalypseArt.Terrain("BaseConcrete") ?? _grassTex, cw / 12f, cd / 12f);
         }
 
-        // Geschlossene Festungsmauer mit Zinnenkappe, vier Ecktürmen und einem Tor (Süd-Kante).
+        // Eine interne District-Trennmauer; die Außenkanten bleiben offen.
         void BuildPerimeter()
         {
-            var root = new GameObject("Perimeter").transform;
-            root.SetParent(_envRoot, false);
-            root.gameObject.AddComponent<WallHandle>();   // Klick auf die Mauer wählt sie zum Ausbauen
-            float x0 = _baseX0, x1 = _baseX1, z0 = _baseZ0, z1 = _baseZ1;
-            float w = x1 - x0, d = z1 - z0, cx = (x0 + x1) / 2f, cz = (z0 + z1) / 2f;
+            // Only one internal wall divides functional buildings from the
+            // utility district. The base exterior stays open.
+            var dividerRoot = new GameObject("DistrictDivider").transform;
+            dividerRoot.SetParent(_envRoot, false);
+            dividerRoot.gameObject.AddComponent<WallHandle>();
+            float z0 = _baseZ0, z1 = _baseZ1, d = z1 - z0;
+            float divider = (_baseX0 + _baseX1) * 0.5f - 2.8f;
             int wallLvl = WallLevel();
-            float H = 1.7f + 0.09f * Mathf.Min(24, Mathf.Max(0, wallLvl - 1)), T = 0.55f + 0.012f * Mathf.Min(24, wallLvl - 1), gate = 5f;   // höhere Stufe = höhere/dickere Mauer
-            Color wall = Hex("6b6f5c"), cap = Hex("4b4e3c"), twr = Hex("585c46");
-
-            // Mauerläufe: Nord (voll), Süd (mit Tor-Lücke), West & Ost. Colliders für Klick-Auswahl.
-            AddWallCollider(Box(root, cx, z1, w + T, T, H, wall));
-            float seg = (w - gate) / 2f;
-            AddWallCollider(Box(root, x0 + seg / 2f, z0, seg, T, H, wall));
-            AddWallCollider(Box(root, x1 - seg / 2f, z0, seg, T, H, wall));
-            AddWallCollider(Box(root, x0, cz, T, d, H, wall));
-            AddWallCollider(Box(root, x1, cz, T, d, H, wall));
-
-            // Zinnenkappe auf allen Mauerläufen.
-            Box(root, cx, z1, w + T + 0.1f, T + 0.1f, 0.22f, cap, H);
-            Box(root, x0 + seg / 2f, z0, seg, T + 0.1f, 0.22f, cap, H);
-            Box(root, x1 - seg / 2f, z0, seg, T + 0.1f, 0.22f, cap, H);
-            Box(root, x0, cz, T + 0.1f, d, 0.22f, cap, H);
-            Box(root, x1, cz, T + 0.1f, d, 0.22f, cap, H);
-
-            // Zinnen (Merlons) obenauf – jede zweite „Lücke" bleibt frei.
-            float mtop = H + 0.22f;
-            for (float x = x0 + 0.6f; x <= x1 - 0.6f; x += 1.5f) Box(root, x, z1, 0.55f, T + 0.14f, 0.34f, cap, mtop);
-            for (float x = x0 + 0.6f; x <= cx - gate / 2f - 0.4f; x += 1.5f) Box(root, x, z0, 0.55f, T + 0.14f, 0.34f, cap, mtop);
-            for (float x = cx + gate / 2f + 0.4f; x <= x1 - 0.6f; x += 1.5f) Box(root, x, z0, 0.55f, T + 0.14f, 0.34f, cap, mtop);
-            for (float z = z0 + 0.6f; z <= z1 - 0.6f; z += 1.5f) { Box(root, x0, z, T + 0.14f, 0.55f, 0.34f, cap, mtop); Box(root, x1, z, T + 0.14f, 0.55f, 0.34f, cap, mtop); }
-
-            // Innerer Wehrgang (Steg) entlang der Mauern.
-            Color walk = Hex("50543f");
-            Box(root, cx, z1 - 0.45f, w, 0.5f, 0.12f, walk, H - 0.15f);
-            Box(root, cx, z0 + 0.45f, w, 0.5f, 0.12f, walk, H - 0.15f);
-            Box(root, x0 + 0.45f, cz, 0.5f, d, 0.12f, walk, H - 0.15f);
-            Box(root, x1 - 0.45f, cz, 0.5f, d, 0.12f, walk, H - 0.15f);
-
-            // Ecktürme: Körper, Steinband, leuchtende Fenster, Kappe, Dach, Fahne.
-            const float TH = 2.7f, TS = 1.6f;
-            Color roofc = Hex("3a3d30"), flagc = Hex("c8502e"), pole = Hex("2a2c22"), win = Hex("ffcf7a"), band = Hex("4b4e3c");
-            foreach (var c in new[] { new Vector2(x0, z0), new Vector2(x1, z0), new Vector2(x0, z1), new Vector2(x1, z1) })
-            {
-                Box(root, c.x, c.y, TS, TS, TH, twr);
-                Box(root, c.x, c.y, TS + 0.06f, TS + 0.06f, 0.22f, band, TH * 0.35f);            // Steinband
-                Glow(Box(root, c.x, c.y, TS + 0.04f, TS + 0.04f, 0.26f, win, TH * 0.62f), win, 1.5f);  // leuchtende Fenster
-                Box(root, c.x, c.y, TS + 0.25f, TS + 0.25f, 0.3f, cap, TH - 0.1f);
-                Box(root, c.x, c.y, TS * 0.82f, TS * 0.82f, 0.5f, roofc, TH + 0.2f);             // Dachaufbau
-                Box(root, c.x, c.y, 0.09f, 0.09f, 1.4f, pole, TH + 0.7f);                        // Fahnenmast
-                Glow(Box(root, c.x + 0.36f, c.y, 0.62f, 0.04f, 0.42f, flagc, TH + 1.55f), flagc, 1f);   // Fahne
-            }
-
-            // Torpfeiler + Sturz + herabhängendes Banner.
-            Box(root, cx - gate / 2f, z0, 1f, 1f, TH * 0.85f, twr);
-            Box(root, cx + gate / 2f, z0, 1f, 1f, TH * 0.85f, twr);
-            Box(root, cx, z0, gate + 1.4f, T + 0.3f, 0.4f, cap, TH * 0.85f);
-            Box(root, cx, z0 - 0.12f, gate * 0.62f, 0.05f, 0.85f, flagc, TH * 0.85f - 0.85f);   // Banner
+            float wallHeight = 1.7f + 0.09f * Mathf.Min(24, Mathf.Max(0, wallLvl - 1));
+            float wallThickness = 0.55f + 0.012f * Mathf.Min(24, Mathf.Max(0, wallLvl - 1));
+            Color wallColor = Hex("6b6f5c"), capColor = Hex("4b4e3c");
+            float gap = 5f;
+            float segment = (d - gap) / 2f;
+            float lowerCenter = z0 + segment / 2f;
+            float upperCenter = z0 + segment + gap + segment / 2f;
+            AddWallCollider(Box(dividerRoot, divider, lowerCenter, wallThickness, segment, wallHeight, wallColor));
+            AddWallCollider(Box(dividerRoot, divider, upperCenter, wallThickness, segment, wallHeight, wallColor));
+            Box(dividerRoot, divider, lowerCenter, wallThickness + 0.1f, segment, 0.22f, capColor, wallHeight);
+            Box(dividerRoot, divider, upperCenter, wallThickness + 0.1f, segment, 0.22f, capColor, wallHeight);
+            float merlonTop = wallHeight + 0.22f;
+            for (float z = z0 + 0.6f; z <= z0 + segment - 0.5f; z += 1.5f)
+                Box(dividerRoot, divider, z, wallThickness + 0.14f, 0.55f, 0.34f, capColor, merlonTop);
+            for (float z = z0 + segment + gap + 0.6f; z <= z1 - 0.5f; z += 1.5f)
+                Box(dividerRoot, divider, z, wallThickness + 0.14f, 0.55f, 0.34f, capColor, merlonTop);
         }
 
-        // Innerer Ring-Weg entlang der Mauer + Tor-Zufahrt – gliedert den Innenhof.
+        // Innerer Ring-Weg entlang der Basis + offene Süd-Zufahrt – gliedert den Innenhof.
         void BuildRoads()
         {
             Color road = Hex("6b6c52");
@@ -823,7 +787,7 @@ namespace GustavosGame.Client
             RoadStrip(mx, z1, x1 - x0, 1.5f, road);   // Nord
             RoadStrip(x0, mz, 1.5f, z1 - z0, road);   // West
             RoadStrip(x1, mz, 1.5f, z1 - z0, road);   // Ost
-            // Tor-Zufahrt: vom Süd-Tor in den Ring.
+            // Offene Süd-Zufahrt: vom Außenrand in den Ring.
             RoadStrip((_baseX0 + _baseX1) / 2f, (_baseZ0 + z0) / 2f, 2f, z0 - _baseZ0 + 1.5f, road);
         }
 
@@ -835,9 +799,11 @@ namespace GustavosGame.Client
             q.transform.localScale = new Vector3(sx, 0.06f, sz);
             q.transform.position = new Vector3(cx, 0.01f, cz);   // knapp über dem Hof
             SetColor(q, c);
+            var asphalt = ApocalypseArt.Terrain("BrokenAsphalt");
+            if (asphalt != null) ApplyTex(q, asphalt, sx / 6f, sz / 6f);
         }
 
-        // Deko-Props am Tor-Platz: parkender Truck, Fässer, Kistenstapel – die Basis „lebt".
+        // Deko-Props am zentralen Logistikplatz: Truck, Fässer und Kisten – die Basis „lebt".
         void BuildProps()
         {
             var root = new GameObject("Props").transform;
@@ -1044,7 +1010,7 @@ namespace GustavosGame.Client
             var tag = hb.AddComponent<BuildingTag>();
             tag.Type = lot.Type; tag.I = lot.I; tag.J = lot.J; tag.W = lot.W; tag.H = lot.H; tag.Level = level; tag.Rot = 0;
             if (_baseRoot != null) hb.transform.SetParent(_baseRoot, true);   // zum Ausblenden im Weltmodus
-            // Mauer: reiner Logik-Tag (auswählbar/ausbaubar), kein Körper – die Perimeter-Mauer stellt sie dar.
+            // Mauer: reiner Logik-Tag (auswählbar/ausbaubar), kein Körper – die District-Trennmauer stellt sie dar.
             if (lot.Type == "Wall") { _tags.Add(tag); return tag; }
             var bc = hb.AddComponent<BoxCollider>();
             bc.size = new Vector3(lot.W * 0.95f, 3.2f, lot.H * 0.95f);
@@ -1094,8 +1060,9 @@ namespace GustavosGame.Client
         static Quaternion ComputeIsoFacing()
         {
             var rot = Quaternion.Euler(CamPitch, -45f, 0f);     // Standard-Kameraorientierung
-            Vector3 f = rot * Vector3.forward, u = rot * Vector3.up;
-            return Quaternion.LookRotation(-f, u);              // Karte zeigt zur Kamera, gekippt = kein Stauchen
+            // Sprite local right/up must equal camera right/up. LookRotation(-f, u)
+            // reverses the right axis and mirrors all asymmetric production assets.
+            return rot;
         }
 
         GameObject BuildSpriteVisual(Lot lot, int level)
@@ -1108,7 +1075,7 @@ namespace GustavosGame.Client
             var sr = go.AddComponent<SpriteRenderer>();
             sr.sprite = Sprites.Building(lot.Type, level);   // Optik ändert sich pro Level
             // Gebäude füllt die eigene Kachel (Faktor 1.0), ohne in Nachbarn überzulaufen.
-            float scale = (lot.W * 1.0f) / 2f * GrowScale(level);
+            float scale = Sprites.IsProductionBuilding(lot.Type, level) ? 1f : (lot.W * 1.0f) / 2f * GrowScale(level);
             go.transform.localScale = Vector3.one * scale;
             go.transform.position = new Vector3(lot.I + lot.W / 2f, 0.1f, lot.J + lot.H / 2f);
             // FEST im Standard-Iso-Winkel ausrichten (kein Per-Frame-Billboard) → wirkt wie ein solides Gebäude,
@@ -1134,7 +1101,7 @@ namespace GustavosGame.Client
 
         GameObject BuildVisual(Lot lot, int level, int rot)
         {
-            if (lot.Type == "Wall") return null;   // Mauer = Außenmauer/Perimeter, kein platziertes Gebäude
+            if (lot.Type == "Wall") return null;   // Mauer = District-Trennmauer, kein platziertes Gebäude
             if (Use2DBuildings) return BuildSpriteVisual(lot, level);
             // Neutraler Root (Scale 1) – Modell + Deko hängen darunter, damit Props korrekt groß bleiben.
             var root = new GameObject(lot.Type + "_vis");
@@ -1263,7 +1230,7 @@ namespace GustavosGame.Client
         // Gebäude um 90° drehen.
         void Rotate(BuildingTag tag)
         {
-            if (tag.Type == "Wall") return;   // Außenmauer dreht nicht
+            if (tag.Type == "Wall") return;   // District-Trennmauer dreht nicht
             tag.Rot = (tag.Rot + 1) % 4;
             if (tag.Visual != null) Destroy(tag.Visual);
             tag.Visual = BuildVisual(LotOf(tag), tag.Level, tag.Rot);
@@ -1536,6 +1503,7 @@ namespace GustavosGame.Client
 
         void UpdateCamera()
         {
+            _yaw = VisualAssetRules.CameraYaw(_yaw, Use2DBuildings);
             var rot = Quaternion.Euler(CamPitch, _yaw, 0f);
             _cam.transform.SetPositionAndRotation(_pivot - rot * Vector3.forward * CamDist, rot);
         }
@@ -1579,14 +1547,14 @@ namespace GustavosGame.Client
                 var occ = BuildingAt(gi, gj);
                 if (occ != null) { CloseAllPopups(); Select(occ); return; }
             }
-            // 1b) Klick auf/nahe die Außenmauer (Perimeter-Ring) → Mauer-Panel öffnen (geometrisch, robust).
+            // 1b) Klick auf/nahe die District-Trennmauer → Mauer-Panel öffnen (geometrisch, robust).
             if (gi != int.MinValue && NearPerimeter(gx, gz))
             {
                 CloseAllPopups(); _wallSelected = true; _selected = null;
                 if (_marker != null) _marker.SetActive(false);
                 return;
             }
-            // 2) Fallback: hoher Gebäudekörper über leerem Grund dahinter → Collider. Auch: Klick auf die Außenmauer.
+            // 2) Fallback: hoher Gebäudekörper über leerem Grund dahinter → Collider. Auch: Klick auf die Trennmauer.
             if (Physics.Raycast(ray, out var hit, 500f))
             {
                 if (hit.collider.GetComponentInParent<WallHandle>() != null)
@@ -2029,7 +1997,7 @@ namespace GustavosGame.Client
                     else _status = "Offline – kein echtes Spiel. Verbinde dich mit dem Server (oben 'Neu verbinden'), um mit Timern & Balancing zu bauen.";
                 }
 
-                if (_selected.Type != "Wall")   // Außenmauer: nicht drehen/verschieben
+                if (_selected.Type != "Wall")   // District-Trennmauer: nicht drehen/verschieben
                 {
                     if (GUI.Button(new Rect(x + 18, y + 162, w - 36, 44), "Drehen (90°)", _btn))
                         Rotate(_selected);
@@ -2064,7 +2032,7 @@ namespace GustavosGame.Client
             // Baumenü (leere Kachel angetippt).
             if (_buildMenu) DrawBuildMenu();
 
-            // Außenmauer-Panel.
+            // District-Trennmauer-Panel.
             if (_wallSelected && _serverState != null) DrawWallPanel();
         }
 
@@ -2080,7 +2048,7 @@ namespace GustavosGame.Client
             _wallRect = new Rect(x, y, w, h);
             GUI.Box(_wallRect, GUIContent.none);
             int fortifyPct = Mathf.RoundToInt(Mathf.Min(0.5f, 0.015f * lvl) * 100f);   // spiegelt wallFortifyPct() im Server
-            GUI.Label(new Rect(x + 18, y + 12, w - 36, 30), "<b>Außenmauer</b>   <color=#e0bc5a>Lv " + lvl + "</color>", _lbl);
+            GUI.Label(new Rect(x + 18, y + 12, w - 36, 30), "<b>District-Trennmauer</b>   <color=#e0bc5a>Lv " + lvl + "</color>", _lbl);
             GUI.Label(new Rect(x + 18, y + 48, w - 36, 22), "<color=#9a9>Türme <b>" + might + "</b> · <color=#7fd0a0>+" + fortifyPct + "% Garnison-Zähigkeit</color> · Fallen-Limit " + maxTr + "</color>", _small);
 
             var brect = new Rect(x + 18, y + 82, w - 36, 46);
@@ -2405,11 +2373,20 @@ namespace GustavosGame.Client
             _marchUnits.Clear();
             for (int i = 0; i < 6; i++)
             {
-                var u = GameObject.CreatePrimitive(PrimitiveType.Capsule);
-                Destroy(u.GetComponent<Collider>());
+                var u = new GameObject("MarchUnit_" + i);
                 u.transform.SetParent(_marchRoot, false);
-                u.transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
-                SetColor(u, Hex("d8e0ea"));
+                var sprite = ApocalypseArt.Character(VisualAssetRules.UnitPath("Infantry", 1));
+                if (sprite != null)
+                {
+                    var sr = u.AddComponent<SpriteRenderer>(); sr.sprite = sprite; sr.sortingOrder = 4 + i;
+                    u.transform.localRotation = IsoFacing;
+                }
+                else
+                {
+                    var fallback = GameObject.CreatePrimitive(PrimitiveType.Capsule);
+                    fallback.transform.SetParent(u.transform, false); Destroy(fallback.GetComponent<Collider>());
+                    fallback.transform.localScale = new Vector3(.5f,.5f,.5f); SetColor(fallback, Hex("d8e0ea"));
+                }
                 _marchUnits.Add(u.transform);
             }
         }
@@ -2443,7 +2420,10 @@ namespace GustavosGame.Client
             {
                 float tt = Mathf.Clamp01(t - i * 0.03f);
                 _marchUnits[i].position = Vector3.Lerp(from, to, tt) + perp * ((i - 2.5f) * 0.5f);
-                _marchUnits[i].rotation = Quaternion.LookRotation(ph == "outbound" ? dir : -dir);
+                if (_marchUnits[i].GetComponent<SpriteRenderer>() == null)
+                    _marchUnits[i].rotation = Quaternion.LookRotation(ph == "outbound" ? dir : -dir);
+                else
+                    _marchUnits[i].rotation = IsoFacing;
             }
         }
 
@@ -2459,6 +2439,11 @@ namespace GustavosGame.Client
         {
             var root = new GameObject("W_" + kind).transform;
             root.SetParent(_worldRoot, false); root.position = pos; root.localScale = Vector3.one * scale;
+            if (TryBuildBaseSprite(root, level))
+            {
+                AddNode(root, kind, level, label, new Vector3(4.5f, 3.5f, 4.5f));
+                return;
+            }
             Kid(root, new Vector3(0f, 0.15f, 0f), new Vector3(4f, 0.3f, 4f), Hex("454b38"), PrimitiveType.Cube);
             Color wall = Hex("5a5f48");
             Kid(root, new Vector3(0f, 0.5f, 1.9f), new Vector3(4f, 1f, 0.25f), wall, PrimitiveType.Cube);
@@ -2480,6 +2465,11 @@ namespace GustavosGame.Client
         {
             var root = new GameObject("W_Zombie").transform;
             root.SetParent(_worldRoot, false); root.position = pos; root.localScale = Vector3.one * scale;
+            if (TryBuildZombieSprite(root, level))
+            {
+                AddNode(root, WorldNode.Kind.Zombie, level, "Zombie-Nest", new Vector3(3.4f, 3.6f, 3.4f));
+                return;
+            }
             Kid(root, new Vector3(0f, 0.4f, 0f), new Vector3(3f, 0.8f, 3f), Hex("3a2f2a"), PrimitiveType.Cube);
             Kid(root, new Vector3(0f, 1.1f, 0f), new Vector3(1.6f, 1.4f, 1.6f), Hex("5a2f2f"), PrimitiveType.Cube);
             for (int s = 0; s < 4; s++)
@@ -2502,7 +2492,12 @@ namespace GustavosGame.Client
             var root = new GameObject("W_Res_" + ResFieldName[resType]).transform;
             root.SetParent(_worldRoot, false); root.position = pos; root.localScale = Vector3.one * scale;
             Color ground = resType == 0 ? Hex("4a6a30") : resType == 1 ? Hex("5a5230") : resType == 2 ? Hex("47525c") : Hex("52463a");
-            Kid(root, new Vector3(0f, 0.1f, 0f), new Vector3(3.6f, 0.2f, 3.6f), ground, PrimitiveType.Cube);
+            var field = Kid(root, new Vector3(0f, 0.1f, 0f), new Vector3(3.6f, 0.2f, 3.6f), ground, PrimitiveType.Cube);
+            Texture2D fieldTexture = resType == 0 ? ApocalypseArt.Terrain("ContaminatedSoil")
+                : resType == 1 ? ApocalypseArt.Terrain("AshEarth")
+                : resType == 2 ? ApocalypseArt.Terrain("BrokenAsphalt")
+                : ApocalypseArt.Terrain("ContaminatedSoil");
+            if (fieldTexture != null) ApplyTex(field, fieldTexture, .7f, .7f);
             var rng = new System.Random(tier * 11 + resType * 7 + 1);
             for (int s = 0; s < 7; s++)
             {
@@ -2530,6 +2525,15 @@ namespace GustavosGame.Client
         void AddNode(Transform root, WorldNode.Kind kind, int level, string label, Vector3 colSize)
         {
             var bc = root.gameObject.AddComponent<BoxCollider>();
+            var sprite = root.GetComponentInChildren<SpriteRenderer>();
+            if (sprite != null)
+            {
+                // The T10 crown is taller than the old placeholder hitbox. Use
+                // the actual baked bounds so clicks still work at every tier.
+                var bounds = sprite.bounds;
+                colSize = new Vector3(Mathf.Max(colSize.x, bounds.size.x + .35f),
+                    Mathf.Max(colSize.y, bounds.size.y + .35f), Mathf.Max(colSize.z, bounds.size.z + .35f));
+            }
             bc.center = new Vector3(0f, colSize.y / 2f, 0f);
             bc.size = colSize;
             var n = root.gameObject.AddComponent<WorldNode>();

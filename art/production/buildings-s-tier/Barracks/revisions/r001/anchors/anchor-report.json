@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "status": "native-barracks-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "schemaVersion": 1,
+    "building": "Barracks",
+    "revision": "r001",
+    "purpose": "native-composition-anchor",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "resolution": [
+      1024,
+      1024
+    ],
+    "colorMode": "RGBA",
+    "transparentFilm": true,
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "autoFit": false,
+    "samples": 64,
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "colorManagement": "AgX",
+    "runtimeInstalled": false,
+    "artApproved": false,
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 3.68,
+      "forbiddenSilhouette": "narrow vertical apartment or HQ command tower",
+      "requiredSilhouette": "broad horizontal garrison around a muster court"
+    }
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "activeRuntimeBaseline": {
+    "Barracks_t1.png": "55b54e9760fa63aea62721fae8600e083a1fb463cfed448ab34093a8b5158f47",
+    "Barracks_t1.png.meta": "459bd985a09877cd4cddcc83618a337af8648de5c5c0038650cb25f1491cc8a0",
+    "Barracks_t10.png": "12c3d324d55e1f75fd797bedf8389b1bc964690edb8108718c99b0deaed6c45c",
+    "Barracks_t10.png.meta": "28601f87f6598d593ae88e817844181f1bf3a010be7cb2aecd9f6f1bcc41c81b",
+    "Barracks_t2.png": "2e867602e539f7d1d468a21086108847b5be8b57a3dff1a28c58b1185860f877",
+    "Barracks_t2.png.meta": "848d3fd753a28b5e81d2d921c67412a61bdd44179538010128b1e2e6326a3196",
+    "Barracks_t3.png": "d2a5344edb61088bf2d8a9ac860f9018a3ca063988484a2e512074fdb996d3a1",
+    "Barracks_t3.png.meta": "bdbd02f619f4f212462e77c0c14239ae45bf4b88c7fa2f217dacfc556135f2c1",
+    "Barracks_t4.png": "d8c03cd9fb35c69c8a74bdb0e29dd37d4658af2f150accfeec47c55e009f7645",
+    "Barracks_t4.png.meta": "6c6a386303326928e50d8f7b4e38d9ed7029a4c643f842a080aa42f0a35d1b9f",
+    "Barracks_t5.png": "57fcb7b90fa61ccd0052882b734f3c286e7a0216b3ac10d8922421422fa717af",
+    "Barracks_t5.png.meta": "8dea5809ac861b213ac65a71937a71fc61e8c4d3101516999b30056beef27beb",
+    "Barracks_t6.png": "76ad6ffa3cdc834270336fcb6aac0a0679f8166757a3ec29e0930bf4ef32fc84",
+    "Barracks_t6.png.meta": "680fbd75567bdba6b8704c268df8f5db18f6f38936a3d7b6bd997429a87c0b75",
+    "Barracks_t7.png": "f79212e51ecfd99a298467966d22e5823f7680be91b177d991870771a137f18d",
+    "Barracks_t7.png.meta": "700f5e965103be69e34585499b9ed7fd10d309699692f6b909c37fd5c5db6ef6",
+    "Barracks_t8.png": "089267d1fd90deab4aa83fc29469b110f5963d898798708ee0371430d9b19070",
+    "Barracks_t8.png.meta": "a5f6a5bee9040c2099be9ebd4c6fffb95f4e86d25b57235f9622f5274f4af9d7",
+    "Barracks_t9.png": "15618359811cf13af47adbfc07de965a45cf1672123074c38e60cfd5493f19d9",
+    "Barracks_t9.png.meta": "7599798b26025bdcfb3bf97ea26624d5bc1515d5d39487b8a8447319a295ecec"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Barracks\\source\\build_native_r001.py": "4e31dbc2e5f144cd1911769e97dc455c62d1523be8ba8abbac2b27e1e2d60753",
+    "art\\production\\buildings-s-tier\\Barracks\\source\\native-r001-spec.json": "3a5f78099500ed26a52d89c46ed983f4d8f1b812ea871f7aa09c7e71014d4aa4",
+    "art\\production\\buildings-s-tier\\Barracks\\source\\tier-spec-r001.json": "226dd66a0c07b9f8c47e8873376d4ea7bf011266c49ae022d635aec151a1aeb5",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "A single salvaged dormitory shelter and open dirt muster strip establish the minimum garrison function.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.2700001001358032,
+          1.4700000286102295
+        ]
+      },
+      "objects": 54,
+      "image": "Barracks_t1_native.png",
+      "imageSha256": "555b513999dd229d07a8c376e92a9400a0a55495cbc47533fa20a1178805af01"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "Twin entrance bastions, a final spanning garrison hall and complete roof defense walk create the legendary fortress barracks.",
+      "boundsUnity": {
+        "min": [
+          -1.4850000143051147,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4850000143051147,
+          3.6399998664855957,
+          1.4700000286102295
+        ]
+      },
+      "objects": 154,
+      "image": "Barracks_t10_native.png",
+      "imageSha256": "6e455eff9bfb99648e927e4aae55fb222d0467f0d5162d0b877e566025feead2"
+    }
+  ],
+  "source": "Barracks_anchors_r001.blend",
+  "sourceSha256": "b095e111185a28e77fa2f1eb97869166407d07cef6118db5c3ec2fd53aab7ea2"
+}

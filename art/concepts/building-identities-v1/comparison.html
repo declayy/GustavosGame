@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vier Gebäudethemen – Grundstufen</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #151d25; color: #e8edf2; }
+    body { margin: 0; padding: 28px; }
+    main { max-width: 1320px; margin: auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(24px, 3vw, 34px); }
+    .intro { max-width: 90ch; color: #b9c6d0; line-height: 1.55; }
+    .notice { padding: 12px 16px; background: #252a2e; border-left: 3px solid #cc9c63; color: #d8cfbf; line-height: 1.5; }
+    .controls { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 22px 0; }
+    input { width: 240px; accent-color: #78b3b7; }
+    output { min-width: 64px; font-variant-numeric: tabular-nums; }
+    .grid { --image-size: 224px; display: grid; grid-template-columns: repeat(auto-fill, var(--image-size)); justify-content: center; gap: 26px 18px; }
+    figure { margin: 0; min-width: 0; }
+    .tier { font-size: 18px; font-weight: 700; }
+    .tier span { display: block; font-size: 12px; color: #91b9bd; font-weight: 500; margin-top: 3px; }
+    img { display: block; width: 100%; height: auto; margin: 10px 0 12px; background: #202a33; }
+    figcaption strong { display: block; font-size: 14px; }
+    figcaption p { color: #adbdc9; font-size: 12px; line-height: 1.5; margin: 6px 0; }
+    .foot { color: #91a2af; font-size: 12px; line-height: 1.5; margin-top: 28px; }
+    a { color: #a4d9da; }
+    @media (max-width: 440px) { body { padding: 16px; } .grid { grid-template-columns: minmax(0, min(var(--image-size), 100%)); } }
+  </style>
+</head>
+<body>
+<main id="hq-ten-tier-review">
+  <h1>Vier Funktionen. Vier Bauformen.</h1>
+  <p class="intro">HQ, Farm, Kaserne und Lazarett auf Stufe 1. Neue Konzepte für eine gemeinsame Welt: unterschiedliche Dachformen und Funktionsbereiche statt derselben umgefärbten Gebäudeform.</p>
+  <p class="notice">Konzeptserie: dunkler Bildhintergrund, keine freigestellten Spiel-Sprites. Bauplatte, Bodenposition und Maßstab sind noch nicht exakt angeglichen. Die Bilder zeigen keine laufende Unity-Szene.</p>
+  <div class="controls">
+    <label for="image-size">Bildbreite</label>
+    <input id="image-size" type="range" min="128" max="352" step="8" value="224">
+    <output id="size-value" for="image-size">224 px</output>
+  </div>
+  <section class="grid" id="tier-grid" aria-label="Vergleich der vier Gebäudetypen">
+<figure data-type="Headquarters"><div class="tier">Hauptquartier<span>Stufe 1 · Level 1–3 · Ziel 4×4</span></div><img src="../headquarters-series-v6/Headquarters_t1_concept.png" alt="Hauptquartier: Breite befestigte Kommandhalle mit niedriger Leitstandkappe. Die stärkste Grundform bleibt dem HQ vorbehalten." width="1254" height="1254"><figcaption><strong>Hauptquartier</strong><p>Breite befestigte Kommandhalle mit niedriger Leitstandkappe. Die stärkste Grundform bleibt dem HQ vorbehalten.</p></figcaption></figure>
+<figure data-type="Farm"><div class="tier">Farm<span>Stufe 1 · Level 1–3 · Ziel 2×2</span></div><img src="Farm_t1_concept.png" alt="Farm: Gebogener Folientunnel, sichtbare Pflanzen, Arbeitsschuppen und Wasserversorgung." width="1254" height="1254"><figcaption><strong>Farm</strong><p>Gebogener Folientunnel, sichtbare Pflanzen, Arbeitsschuppen und Wasserversorgung.</p></figcaption></figure>
+<figure data-type="Barracks"><div class="tier">Kaserne<span>Stufe 1 · Level 1–3 · Ziel 3×3</span></div><img src="Barracks_t1_concept.png" alt="Kaserne: Lange Unterkunft mit Blech-Satteldach, Ausrüstungsbereich und offenem Übungshof." width="1254" height="1254"><figcaption><strong>Kaserne</strong><p>Lange Unterkunft mit Blech-Satteldach, Ausrüstungsbereich und offenem Übungshof.</p></figcaption></figure>
+<figure data-type="Hospital"><div class="tier">Lazarett<span>Stufe 1 · Level 1–3 · Ziel 3×3</span></div><img src="Hospital_t1_concept.png" alt="Lazarett: Heller Behandlungsblock mit Rampe und Sanitätszelt. Eigenes Schild-Verbandsymbol." width="1254" height="1254"><figcaption><strong>Lazarett</strong><p>Heller Behandlungsblock mit Rampe und Sanitätszelt. Eigenes Schild-Verbandsymbol.</p></figcaption></figure>
+</section>
+  <p class="foot">Gleiche Pixelbreite dient dem Vergleich von Form und Material, nicht der Simulation des Spielmaßstabs. Die Farm hat im Spiel eine kleinere Baufläche als das HQ. Die Dominanz in einer gemeinsamen Stadtansicht ist noch zu prüfen. <a href="README.md">Prüfstand</a> · <a href="manifest.json">Dateizuordnung</a> · <a href="../headquarters-series-v6/comparison.html">HQ: zehn Stufen</a></p>
+</main>
+<script>
+  const root = document.getElementById('hq-ten-tier-review');
+  const slider = root.querySelector('#image-size');
+  const output = root.querySelector('#size-value');
+  const grid = root.querySelector('#tier-grid');
+  function updateSize() {
+    const size = Number(slider.value);
+    grid.style.setProperty('--image-size', `${size}px`);
+    output.value = `${size} px`;
+  }
+  slider.addEventListener('input', updateSize);
+  updateSize();
+</script>
+</body>
+</html>

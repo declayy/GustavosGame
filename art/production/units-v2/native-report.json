@@ -1,0 +1,426 @@
+{
+  "assets": [
+    {
+      "id": "unit_Infantry_t01",
+      "class": "Infantry",
+      "tier": 1,
+      "resource": "Apocalypse/Units/unit_Infantry_t01",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Infantry_t02",
+      "class": "Infantry",
+      "tier": 2,
+      "resource": "Apocalypse/Units/unit_Infantry_t02",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Infantry_t03",
+      "class": "Infantry",
+      "tier": 3,
+      "resource": "Apocalypse/Units/unit_Infantry_t03",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Infantry_t04",
+      "class": "Infantry",
+      "tier": 4,
+      "resource": "Apocalypse/Units/unit_Infantry_t04",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Infantry_t05",
+      "class": "Infantry",
+      "tier": 5,
+      "resource": "Apocalypse/Units/unit_Infantry_t05",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Infantry_t06",
+      "class": "Infantry",
+      "tier": 6,
+      "resource": "Apocalypse/Units/unit_Infantry_t06",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Infantry_t07",
+      "class": "Infantry",
+      "tier": 7,
+      "resource": "Apocalypse/Units/unit_Infantry_t07",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Infantry_t08",
+      "class": "Infantry",
+      "tier": 8,
+      "resource": "Apocalypse/Units/unit_Infantry_t08",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Infantry_t09",
+      "class": "Infantry",
+      "tier": 9,
+      "resource": "Apocalypse/Units/unit_Infantry_t09",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Infantry_t10",
+      "class": "Infantry",
+      "tier": 10,
+      "resource": "Apocalypse/Units/unit_Infantry_t10",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Shooter_t01",
+      "class": "Shooter",
+      "tier": 1,
+      "resource": "Apocalypse/Units/unit_Shooter_t01",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Shooter_t02",
+      "class": "Shooter",
+      "tier": 2,
+      "resource": "Apocalypse/Units/unit_Shooter_t02",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Shooter_t03",
+      "class": "Shooter",
+      "tier": 3,
+      "resource": "Apocalypse/Units/unit_Shooter_t03",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Shooter_t04",
+      "class": "Shooter",
+      "tier": 4,
+      "resource": "Apocalypse/Units/unit_Shooter_t04",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Shooter_t05",
+      "class": "Shooter",
+      "tier": 5,
+      "resource": "Apocalypse/Units/unit_Shooter_t05",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Shooter_t06",
+      "class": "Shooter",
+      "tier": 6,
+      "resource": "Apocalypse/Units/unit_Shooter_t06",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Shooter_t07",
+      "class": "Shooter",
+      "tier": 7,
+      "resource": "Apocalypse/Units/unit_Shooter_t07",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Shooter_t08",
+      "class": "Shooter",
+      "tier": 8,
+      "resource": "Apocalypse/Units/unit_Shooter_t08",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Shooter_t09",
+      "class": "Shooter",
+      "tier": 9,
+      "resource": "Apocalypse/Units/unit_Shooter_t09",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Shooter_t10",
+      "class": "Shooter",
+      "tier": 10,
+      "resource": "Apocalypse/Units/unit_Shooter_t10",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Vehicle_t01",
+      "class": "Vehicle",
+      "tier": 1,
+      "resource": "Apocalypse/Units/unit_Vehicle_t01",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Vehicle_t02",
+      "class": "Vehicle",
+      "tier": 2,
+      "resource": "Apocalypse/Units/unit_Vehicle_t02",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Vehicle_t03",
+      "class": "Vehicle",
+      "tier": 3,
+      "resource": "Apocalypse/Units/unit_Vehicle_t03",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Vehicle_t04",
+      "class": "Vehicle",
+      "tier": 4,
+      "resource": "Apocalypse/Units/unit_Vehicle_t04",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Vehicle_t05",
+      "class": "Vehicle",
+      "tier": 5,
+      "resource": "Apocalypse/Units/unit_Vehicle_t05",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Vehicle_t06",
+      "class": "Vehicle",
+      "tier": 6,
+      "resource": "Apocalypse/Units/unit_Vehicle_t06",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Vehicle_t07",
+      "class": "Vehicle",
+      "tier": 7,
+      "resource": "Apocalypse/Units/unit_Vehicle_t07",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Vehicle_t08",
+      "class": "Vehicle",
+      "tier": 8,
+      "resource": "Apocalypse/Units/unit_Vehicle_t08",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Vehicle_t09",
+      "class": "Vehicle",
+      "tier": 9,
+      "resource": "Apocalypse/Units/unit_Vehicle_t09",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    },
+    {
+      "id": "unit_Vehicle_t10",
+      "class": "Vehicle",
+      "tier": 10,
+      "resource": "Apocalypse/Units/unit_Vehicle_t10",
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "camera": "unity-ortho-30-minus45-v1",
+      "source": "native-fallback-v1",
+      "runtimeVerified": false
+    }
+  ],
+  "status": "file-checks-passed",
+  "runtimeVerified": false
+}

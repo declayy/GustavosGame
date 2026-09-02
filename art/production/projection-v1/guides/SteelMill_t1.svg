@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" data-pixels-per-unit="112" role="img" aria-label="Projektionslehre 2 mal 2; Hoehenbudget 1">
+  <style>.grid{stroke:#365065;stroke-width:2}.boundary{stroke:#84b9db;stroke-width:4}.mass{stroke:#dbb074;stroke-width:3;stroke-dasharray:12 8}.x{stroke:#e77e70;stroke-width:5}.z{stroke:#7acf9c;stroke-width:5}.up{stroke:#e7bc78;stroke-width:4}</style>
+  <line x1="353.608081" y1="768.000000" x2="512.000000" y2="688.804041" class="grid"/>
+<line x1="432.804041" y1="807.597980" x2="591.195959" y2="728.402020" class="grid"/>
+<line x1="512.000000" y1="847.195959" x2="670.391919" y2="768.000000" class="grid"/>
+<line x1="353.608081" y1="768.000000" x2="512.000000" y2="847.195959" class="grid"/>
+<line x1="432.804041" y1="728.402020" x2="591.195959" y2="807.597980" class="grid"/>
+<line x1="512.000000" y1="688.804041" x2="670.391919" y2="768.000000" class="grid"/>
+<line x1="353.608081" y1="768.000000" x2="512.000000" y2="847.195959" class="boundary"/>
+<line x1="512.000000" y1="847.195959" x2="670.391919" y2="768.000000" class="boundary"/>
+<line x1="670.391919" y1="768.000000" x2="512.000000" y2="688.804041" class="boundary"/>
+<line x1="512.000000" y1="688.804041" x2="353.608081" y2="768.000000" class="boundary"/>
+<line x1="382.118626" y1="768.000000" x2="382.118626" y2="671.005155" class="mass"/>
+<line x1="382.118626" y1="671.005155" x2="512.000000" y2="735.945842" class="mass"/>
+<line x1="512.000000" y1="832.940687" x2="512.000000" y2="735.945842" class="mass"/>
+<line x1="512.000000" y1="735.945842" x2="641.881374" y2="671.005155" class="mass"/>
+<line x1="641.881374" y1="768.000000" x2="641.881374" y2="671.005155" class="mass"/>
+<line x1="641.881374" y1="671.005155" x2="512.000000" y2="606.064468" class="mass"/>
+<line x1="512.000000" y1="703.059313" x2="512.000000" y2="606.064468" class="mass"/>
+<line x1="512.000000" y1="606.064468" x2="382.118626" y2="671.005155" class="mass"/>
+<line x1="512.000000" y1="768.000000" x2="591.195959" y2="807.597980" class="x"/>
+<line x1="512.000000" y1="768.000000" x2="591.195959" y2="728.402020" class="z"/>
+<line x1="512.000000" y1="768.000000" x2="512.000000" y2="671.005155" class="up"/>
+  <circle cx="512" cy="768" r="7" fill="#ffffff"/>
+  </svg>

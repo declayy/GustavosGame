@@ -1,0 +1,534 @@
+{
+  "status": "projection-guide-not-final-art",
+  "runtimeReady": false,
+  "cameraLock": {
+    "schemaVersion": 1,
+    "id": "gustavos-world-camera-v1",
+    "status": "binding-art-production-standard",
+    "projection": "orthographic",
+    "unityEulerDegrees": [
+      30.0,
+      -45.0,
+      0.0
+    ],
+    "pitchDegrees": 30.0,
+    "yawDegrees": -45.0,
+    "rollDegrees": 0.0,
+    "groundEdgeAngleDegrees": 26.5650511771,
+    "spritePixelsPerWorldUnit": 112,
+    "buildingPivotNormalized": [
+      0.5,
+      0.25
+    ],
+    "cameraRotationAllowedAtRuntime": false,
+    "autoFitPerAsset": false,
+    "autoCropPerAsset": false,
+    "mirroringAllowed": false,
+    "appliesTo": [
+      "base-underlay",
+      "building-sprites",
+      "wall-sprites",
+      "world-base-exteriors",
+      "units-when-shown-on-world-ground",
+      "zombies-when-shown-on-world-ground"
+    ],
+    "productionRule": "Geometry is rendered with this camera before any material or detail pass. Generative passes may not alter silhouettes, ground contact, projection or camera.",
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/VisualAssetRules.cs",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs",
+      "art/production/projection-v1/projection.json"
+    ]
+  },
+  "render": {
+    "masterResolution": [
+      4960,
+      3472
+    ],
+    "guideResolution": [
+      1240,
+      868
+    ],
+    "masterPixelsPerWorldUnit": 112,
+    "orthographicScale": 31.0
+  },
+  "lotCount": 38,
+  "singleBuildingLots": 8,
+  "repeatableLots": 30,
+  "repeatableTypes": {
+    "Farm": 6,
+    "Sawmill": 6,
+    "SteelMill": 6,
+    "Refinery": 6,
+    "House": 6
+  },
+  "lotGeometry": {
+    "type": "axis-aligned-rectangle",
+    "vertexCount": 4,
+    "allLotsFourSided": true
+  },
+  "lots": [
+    {
+      "id": "Headquarters",
+      "worldXZ": [
+        -10.0,
+        7.0
+      ],
+      "footprint": [
+        4,
+        4
+      ],
+      "instance": 1
+    },
+    {
+      "id": "Warehouse",
+      "worldXZ": [
+        -15.5,
+        6.5
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "instance": 1
+    },
+    {
+      "id": "Embassy",
+      "worldXZ": [
+        -6.0,
+        6.5
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "instance": 1
+    },
+    {
+      "id": "Barracks",
+      "worldXZ": [
+        -15.5,
+        1.5
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "instance": 1
+    },
+    {
+      "id": "ResearchLab",
+      "worldXZ": [
+        -10.5,
+        1.5
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "instance": 1
+    },
+    {
+      "id": "Hospital",
+      "worldXZ": [
+        -5.5,
+        1.5
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "instance": 1
+    },
+    {
+      "id": "ShootingRange",
+      "worldXZ": [
+        -15.5,
+        -4.5
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "instance": 1
+    },
+    {
+      "id": "VehicleDepot",
+      "worldXZ": [
+        -9.5,
+        -4.5
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "instance": 1
+    },
+    {
+      "id": "Farm_01",
+      "worldXZ": [
+        0.0,
+        -10.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 1
+    },
+    {
+      "id": "Farm_02",
+      "worldXZ": [
+        3.0,
+        -10.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 2
+    },
+    {
+      "id": "Farm_03",
+      "worldXZ": [
+        6.0,
+        -10.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 3
+    },
+    {
+      "id": "Farm_04",
+      "worldXZ": [
+        9.0,
+        -10.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 4
+    },
+    {
+      "id": "Farm_05",
+      "worldXZ": [
+        12.0,
+        -10.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 5
+    },
+    {
+      "id": "Farm_06",
+      "worldXZ": [
+        15.0,
+        -10.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 6
+    },
+    {
+      "id": "Sawmill_01",
+      "worldXZ": [
+        0.0,
+        -6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 1
+    },
+    {
+      "id": "Sawmill_02",
+      "worldXZ": [
+        3.0,
+        -6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 2
+    },
+    {
+      "id": "Sawmill_03",
+      "worldXZ": [
+        6.0,
+        -6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 3
+    },
+    {
+      "id": "Sawmill_04",
+      "worldXZ": [
+        9.0,
+        -6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 4
+    },
+    {
+      "id": "Sawmill_05",
+      "worldXZ": [
+        12.0,
+        -6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 5
+    },
+    {
+      "id": "Sawmill_06",
+      "worldXZ": [
+        15.0,
+        -6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 6
+    },
+    {
+      "id": "SteelMill_01",
+      "worldXZ": [
+        0.0,
+        -2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 1
+    },
+    {
+      "id": "SteelMill_02",
+      "worldXZ": [
+        3.0,
+        -2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 2
+    },
+    {
+      "id": "SteelMill_03",
+      "worldXZ": [
+        6.0,
+        -2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 3
+    },
+    {
+      "id": "SteelMill_04",
+      "worldXZ": [
+        9.0,
+        -2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 4
+    },
+    {
+      "id": "SteelMill_05",
+      "worldXZ": [
+        12.0,
+        -2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 5
+    },
+    {
+      "id": "SteelMill_06",
+      "worldXZ": [
+        15.0,
+        -2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 6
+    },
+    {
+      "id": "Refinery_01",
+      "worldXZ": [
+        0.0,
+        2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 1
+    },
+    {
+      "id": "Refinery_02",
+      "worldXZ": [
+        3.0,
+        2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 2
+    },
+    {
+      "id": "Refinery_03",
+      "worldXZ": [
+        6.0,
+        2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 3
+    },
+    {
+      "id": "Refinery_04",
+      "worldXZ": [
+        9.0,
+        2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 4
+    },
+    {
+      "id": "Refinery_05",
+      "worldXZ": [
+        12.0,
+        2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 5
+    },
+    {
+      "id": "Refinery_06",
+      "worldXZ": [
+        15.0,
+        2.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 6
+    },
+    {
+      "id": "House_01",
+      "worldXZ": [
+        0.0,
+        6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 1
+    },
+    {
+      "id": "House_02",
+      "worldXZ": [
+        3.0,
+        6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 2
+    },
+    {
+      "id": "House_03",
+      "worldXZ": [
+        6.0,
+        6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 3
+    },
+    {
+      "id": "House_04",
+      "worldXZ": [
+        9.0,
+        6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 4
+    },
+    {
+      "id": "House_05",
+      "worldXZ": [
+        12.0,
+        6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 5
+    },
+    {
+      "id": "House_06",
+      "worldXZ": [
+        15.0,
+        6.0
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "instance": 6
+    }
+  ],
+  "files": {
+    "blend": "base_underlay_projection_guide.blend",
+    "png": "base_underlay_projection_guide.png",
+    "elevationOverlayPng": "base_underlay_elevation_overlay.png",
+    "blendSha256": "e04bcadcd61b85d1e7ec78df33d72b21b93f249a6d0d37cc309b502864be0f51",
+    "pngSha256": "ccb549822842fe3e9ed91e91ac7b2df50c537cfd6a2c187a076e0ba1ca303851"
+  }
+}

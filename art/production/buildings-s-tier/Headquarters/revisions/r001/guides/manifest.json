@@ -1,0 +1,113 @@
+{
+  "status": "native-composition-guides-not-final-art",
+  "runtimeInstalled": false,
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_guides.py": "a3b42cb38bb7e2c7f3ed786e22f0a4929248629b5fdff0aba47875a95e5bf29b",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "boundsUnity": {
+        "min": [
+          -1.940000057220459,
+          0.0,
+          -1.965000033378601
+        ],
+        "max": [
+          1.940000057220459,
+          2.190000057220459,
+          1.940000057220459
+        ]
+      },
+      "source": "Headquarters_t1_guide.blend",
+      "sourceSha256": "9b99f2a4e1ce47c3a1b53ea7e2da7406034a99412ab28e13f640d2dd8558144a",
+      "image": "Headquarters_t1_guide.png",
+      "imageSha256": "eeb0af98ebeb2abafd3c1f99be7ff91f0762954661298de36cc8adc6b2e9248a"
+    },
+    {
+      "tier": 10,
+      "boundsUnity": {
+        "min": [
+          -1.9500000476837158,
+          0.0,
+          -1.965000033378601
+        ],
+        "max": [
+          1.9725000858306885,
+          5.150000095367432,
+          1.940000057220459
+        ]
+      },
+      "source": "Headquarters_t10_guide.blend",
+      "sourceSha256": "0b4623847a18526c37813b69b097f4f02c1e1f47e2e755aed42e1ccd64675d82",
+      "image": "Headquarters_t10_guide.png",
+      "imageSha256": "6b859e3c563b2479281e27306a2de7b7e9fa18c5cbc7a289fba44ecb5d79a1e2"
+    }
+  ]
+}

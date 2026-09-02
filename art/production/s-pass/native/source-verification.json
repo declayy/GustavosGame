@@ -1,0 +1,252 @@
+{
+  "tiers": [
+    {
+      "tier": 1,
+      "sourceSha256": "b768d1d91f02b26d685dbc0cf4df084fdf91371317fc1602c6a3b1944db7b663",
+      "views": 3,
+      "milestones": [
+        "Command foundations"
+      ],
+      "meshObjects": 1555,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6340804696083069
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.2199997901916504,
+        "support": 1.7975423336029053
+      }
+    },
+    {
+      "tier": 2,
+      "sourceSha256": "778bd1bac1032cee7cdf2dc1e3eb41f036519d835a0f7ab540627afdf4dd5ae0",
+      "views": 3,
+      "milestones": [
+        "Command foundations",
+        "Command entrance armored brow"
+      ],
+      "meshObjects": 1587,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6366379857063293
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.3400001525878906,
+        "support": 1.82454252243042
+      }
+    },
+    {
+      "tier": 3,
+      "sourceSha256": "86060a94aad8f5b402ba1e2ae161670acd3c842c10b2bc7830bbd35c09e98818",
+      "views": 3,
+      "milestones": [
+        "Command foundations",
+        "Command entrance armored brow",
+        "Upper command chamber"
+      ],
+      "meshObjects": 1648,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6480295062065125
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 3.9000000953674316,
+        "support": 1.8515424728393555
+      }
+    },
+    {
+      "tier": 4,
+      "sourceSha256": "5c6aa120177f464b3b3f730daaac2b6ed02c7c38734139e2796cc33c58064390",
+      "views": 3,
+      "milestones": [
+        "Command foundations",
+        "Command entrance armored brow",
+        "Upper command chamber",
+        "Gatehouse command booth"
+      ],
+      "meshObjects": 1636,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6688682436943054
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.119999885559082,
+        "support": 1.8785425424575806
+      }
+    },
+    {
+      "tier": 5,
+      "sourceSha256": "81ed832e7429805da5cd9026febc539a2d7b847ea8464b8e32be8a3ff4ab0a1a",
+      "views": 3,
+      "milestones": [
+        "Command foundations",
+        "Command entrance armored brow",
+        "Upper command chamber",
+        "Gatehouse command booth",
+        "Gate angled armor cheek"
+      ],
+      "meshObjects": 1736,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6783403754234314
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.21999979019165,
+        "support": 1.9055424928665161
+      }
+    },
+    {
+      "tier": 6,
+      "sourceSha256": "288beb550efa7358f5a9224540303ff2236bfc2f0f3be31b9b7397b2adddd487",
+      "views": 3,
+      "milestones": [
+        "Command foundations",
+        "Command entrance armored brow",
+        "Upper command chamber",
+        "Gatehouse command booth",
+        "Gate angled armor cheek",
+        "Command flank bastion"
+      ],
+      "meshObjects": 1817,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6878125667572021
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.320000171661377,
+        "support": 1.9325424432754517
+      }
+    },
+    {
+      "tier": 7,
+      "sourceSha256": "e25e5f0ed7dfeef3ac7052d67b19851dbcca73c357f2da122480b8a069b48093",
+      "views": 3,
+      "milestones": [
+        "Command foundations",
+        "Command entrance armored brow",
+        "Upper command chamber",
+        "Gatehouse command booth",
+        "Gate angled armor cheek",
+        "Command flank bastion",
+        "Shielded energy stack"
+      ],
+      "meshObjects": 1847,
+      "frameBounds": [
+        0.06817513704299927,
+        0.04236145690083504,
+        0.9318248629570007,
+        0.6972846984863281
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.420000076293945,
+        "support": 1.9595425128936768
+      }
+    },
+    {
+      "tier": 8,
+      "sourceSha256": "afd490e6b31aaf904c36c32fbf0a1d550c3f6ab372fa1aaa4638233868b162bc",
+      "views": 3,
+      "milestones": [
+        "Command foundations",
+        "Command entrance armored brow",
+        "Upper command chamber",
+        "Gatehouse command booth",
+        "Gate angled armor cheek",
+        "Command flank bastion",
+        "Shielded energy stack",
+        "Strategic command shoulder"
+      ],
+      "meshObjects": 1881,
+      "frameBounds": [
+        0.0706004872918129,
+        0.04236145690083504,
+        0.9293994903564453,
+        0.7067568302154541
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 4.519999980926514,
+        "support": 2.2269999980926514
+      }
+    },
+    {
+      "tier": 9,
+      "sourceSha256": "24dbcb7ea31ff95474d48856ed3a56bcbfe30bdd361260c105fdf9779aacec9b",
+      "views": 3,
+      "milestones": [
+        "Command foundations",
+        "Command entrance armored brow",
+        "Upper command chamber",
+        "Gatehouse command booth",
+        "Gate angled armor cheek",
+        "Command flank bastion",
+        "Shielded energy stack",
+        "Strategic command shoulder",
+        "Crown bridge"
+      ],
+      "meshObjects": 1943,
+      "frameBounds": [
+        0.0706004872918129,
+        0.04236145690083504,
+        0.9293994903564453,
+        0.7654842138290405
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 5.139999866485596,
+        "support": 2.253999948501587
+      }
+    },
+    {
+      "tier": 10,
+      "sourceSha256": "812df5296433fb38e9f0e03946fdc9e7e5a8e94e51e41e9b421948ad6d760cfd",
+      "views": 3,
+      "milestones": [
+        "Command foundations",
+        "Command entrance armored brow",
+        "Upper command chamber",
+        "Gatehouse command booth",
+        "Gate angled armor cheek",
+        "Command flank bastion",
+        "Shielded energy stack",
+        "Strategic command shoulder",
+        "Crown bridge",
+        "Citadel crown wing"
+      ],
+      "meshObjects": 1983,
+      "frameBounds": [
+        0.0706004872918129,
+        0.04236145690083504,
+        0.9293994903564453,
+        0.776791512966156
+      ],
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "heightHierarchy": {
+        "headquarters": 5.239999771118164,
+        "support": 2.2809998989105225
+      }
+    }
+  ],
+  "allRequestedTiersVerified": true,
+  "runtimeVerified": false,
+  "qualityApproved": false
+}

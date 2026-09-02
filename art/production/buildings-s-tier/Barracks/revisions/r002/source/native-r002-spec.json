@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "building": "Barracks",
+  "revision": "r002",
+  "correctsRevision": "r001",
+  "resolution": [1024, 1024],
+  "colorMode": "RGBA",
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "pixelsPerWorldUnit": 112,
+  "pivot": [0.5, 0.25],
+  "autoFit": false,
+  "tier10": {
+    "maximumHeightWorld": 3.35,
+    "finalHallWidthWorld": 2.38,
+    "entranceBastionHeightWorld": 2.24,
+    "visibleSideBunkBays": 3,
+    "horizontalSilhouetteRequired": true
+  },
+  "runtimeInstalled": false,
+  "artApproved": false
+}

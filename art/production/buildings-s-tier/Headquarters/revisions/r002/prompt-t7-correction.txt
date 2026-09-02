@@ -1,0 +1,10 @@
+Use case: precise-object-edit.
+Asset type: corrected Headquarters T7 concept in a T1-T10 building progression.
+Input image 1 is the edit target and authoritative T6 appearance. Preserve its camera, canvas, scale, central core, complete operations floor, entrance, materials, lighting, foundation and background.
+Input image 2 is the native T7 geometry guide. Use it only for the footprint and placement of the two new specialized side bastions.
+
+Make exactly one major architectural upgrade: raise the existing low left communications wing and low right service wing into two heavy protective BASTIONS. They must be wide load-bearing shoulder masses, not narrow towers. Their rooflines terminate visibly BELOW the roof of the central T6 operations floor. The left bastion retains protected communications hardware; the right bastion retains grouped air intakes and service machinery. Deep setbacks separate both bastions from the central operations block.
+
+Do not alter or enlarge the central operations floor. No tower rising above it. No connecting command bridge, overhead span, upper situation room, outer mantle, crown cheeks or multiple tall antennas. Preserve the entrance, door and stair at exactly the T6 size and position. T7 must look more fortified and wider than T6, but unmistakably lower and less structurally complete than T8.
+
+Preserve exact orthographic 30-degree/minus-45-degree projection, square framing, scale, ground anchor, 4x4 foundation and matte dark charcoal backdrop from image 1. No zoom, crop, recentering, rotation or perspective. No people, vehicles, text, labels, logos, tier numbers or watermark. One building only.

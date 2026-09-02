@@ -15,7 +15,8 @@ namespace GustavosGame.Client
         public static Texture2D Get(string kind)
         {
             if (_cache.TryGetValue(kind, out var c)) return c;
-            var ov = UnityEngine.Resources.Load<Texture2D>("Icons/" + kind);
+            var ov = UnityEngine.Resources.Load<Texture2D>("Apocalypse/UI/icon_" + kind)
+                  ?? UnityEngine.Resources.Load<Texture2D>("Icons/" + kind);
             if (ov != null) { _cache[kind] = ov; return ov; }
             var px = new Color[S * S];   // transparent
             float cx = S / 2f, cy = S / 2f;

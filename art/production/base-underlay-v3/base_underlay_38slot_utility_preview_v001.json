@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "status": "review-only-utility-family-integration",
+  "background": "art/production/base-underlay-v3/base_underlay_38slot_rectangular_elevated_candidate_v007.png",
+  "cameraLock": "art/production/base-underlay-v3/camera-lock.json",
+  "runtimeReady": false,
+  "placements": [
+    {
+      "family": "Farm",
+      "source": "art/production/buildings-v5/tier05/Farm_t5.png",
+      "centerPx": [
+        676,
+        303
+      ],
+      "targetWidthPx": 82
+    },
+    {
+      "family": "Sawmill",
+      "source": "art/production/buildings-v5/tier05/Sawmill_t5.png",
+      "centerPx": [
+        827,
+        365
+      ],
+      "targetWidthPx": 82
+    },
+    {
+      "family": "SteelMill",
+      "source": "art/production/buildings-v5/tier05/SteelMill_t5.png",
+      "centerPx": [
+        978,
+        427
+      ],
+      "targetWidthPx": 84
+    },
+    {
+      "family": "Refinery",
+      "source": "art/production/buildings-v5/tier05/Refinery_t5.png",
+      "centerPx": [
+        1124,
+        489
+      ],
+      "targetWidthPx": 84
+    },
+    {
+      "family": "House",
+      "source": "art/production/buildings-v6/tier05/House_t5.png",
+      "centerPx": [
+        738,
+        548
+      ],
+      "targetWidthPx": 74
+    },
+    {
+      "family": "Warehouse",
+      "source": "art/production/buildings-v5/tier05/Warehouse_t5.png",
+      "centerPx": [
+        1008,
+        646
+      ],
+      "targetWidthPx": 112
+    }
+  ],
+  "output": "art/production/base-underlay-v3/base_underlay_38slot_utility_preview_v001.png",
+  "sha256": "1147e5cee6a09f5c5139ade4604d5dbe985f51d036bdd4fdd62a455502e5972d"
+}

@@ -1,0 +1,149 @@
+{
+  "orthoScale": 26,
+  "framePixels": [
+    2048,
+    2048
+  ],
+  "sameOrientationAsSprites": true,
+  "sameScaleBetweenAllModels": true,
+  "differentFramingFromSpriteExports": true,
+  "lighting": "uniform directional daylight",
+  "placements": [
+    {
+      "type": "Headquarters",
+      "offsetBlender": [
+        -17.465538024902344,
+        5.161879539489746,
+        0.0
+      ]
+    },
+    {
+      "type": "Farm",
+      "offsetBlender": [
+        -13.364317893981934,
+        9.26309871673584,
+        0.0
+      ]
+    },
+    {
+      "type": "Sawmill",
+      "offsetBlender": [
+        -9.26309871673584,
+        13.364317893981934,
+        0.0
+      ]
+    },
+    {
+      "type": "Warehouse",
+      "offsetBlender": [
+        -5.161879539489746,
+        17.465538024902344,
+        0.0
+      ]
+    },
+    {
+      "type": "SteelMill",
+      "offsetBlender": [
+        -11.808683395385742,
+        -0.49497461318969727,
+        0.0
+      ]
+    },
+    {
+      "type": "Refinery",
+      "offsetBlender": [
+        -7.70746374130249,
+        3.6062445640563965,
+        0.0
+      ]
+    },
+    {
+      "type": "Barracks",
+      "offsetBlender": [
+        -3.6062445640563965,
+        7.70746374130249,
+        0.0
+      ]
+    },
+    {
+      "type": "ShootingRange",
+      "offsetBlender": [
+        0.49497461318969727,
+        11.808683395385742,
+        0.0
+      ]
+    },
+    {
+      "type": "VehicleDepot",
+      "offsetBlender": [
+        -6.151828765869141,
+        -6.151828765869141,
+        0.0
+      ]
+    },
+    {
+      "type": "Hospital",
+      "offsetBlender": [
+        -2.050609588623047,
+        -2.050609588623047,
+        0.0
+      ]
+    },
+    {
+      "type": "ResearchLab",
+      "offsetBlender": [
+        2.050609588623047,
+        2.050609588623047,
+        0.0
+      ]
+    },
+    {
+      "type": "Embassy",
+      "offsetBlender": [
+        6.151828765869141,
+        6.151828765869141,
+        0.0
+      ]
+    },
+    {
+      "type": "House",
+      "offsetBlender": [
+        -0.49497461318969727,
+        -11.808683395385742,
+        -0.0
+      ]
+    },
+    {
+      "type": "Wall_straight",
+      "offsetBlender": [
+        5.161879539489746,
+        -17.465538024902344,
+        -0.0
+      ]
+    },
+    {
+      "type": "Wall_corner",
+      "offsetBlender": [
+        9.26309871673584,
+        -13.364317893981934,
+        -0.0
+      ]
+    },
+    {
+      "type": "Wall_gate",
+      "offsetBlender": [
+        13.364317893981934,
+        -9.26309871673584,
+        0.0
+      ]
+    },
+    {
+      "type": "Wall_tower",
+      "offsetBlender": [
+        17.465538024902344,
+        -5.161879539489746,
+        0.0
+      ]
+    }
+  ]
+}

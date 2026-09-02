@@ -1,0 +1,112 @@
+{
+  "direction": "premium dark post-apocalyptic 2.5D",
+  "camera": {
+    "projection": "orthographic",
+    "unityEulerDegrees": [30.0, -45.0, 0.0],
+    "groundEdgeAngleDegrees": 26.5650511771,
+    "source": "art/production/base-underlay-v3/camera-lock.json"
+  },
+  "qualityBar": "LEWZ is the minimum readability reference, not the style target",
+  "assets": [
+    {
+      "id": "base-underlay-v002",
+      "path": "art/production/art-direction/base/base_underlay_v002.png",
+      "sha256": "6EC5ED53B95BFC4D2C4BF358430DDB13B55FACB09ED299FCA2745157CB773795",
+      "status": "rejected-generic-pads-and-topdown-camera",
+      "runtimeReady": false
+    },
+    {
+      "id": "base-underlay-camera-locked-v003",
+      "path": "art/production/base-underlay-v3/base_underlay_material_candidate_v001.png",
+      "sha256": "E446E92C514B43A16AB4EAF1B56CB20BE1FA7C11ACBDC7CE2F91EB63C957A736",
+      "status": "rejected-screen-aligned-front-composition",
+      "runtimeReady": false
+    },
+    {
+      "id": "base-underlay-diagonal-v004",
+      "path": "art/production/base-underlay-v3/base_underlay_diagonal_candidate_v002.png",
+      "sha256": "53545FA6DDCE47C25F1C257782B058FE6C8E80632CA542A65916F1FE9A8DB9E2",
+      "status": "rejected-insufficient-13-slots",
+      "runtimeReady": false
+    },
+    {
+      "id": "base-underlay-38slot-v005",
+      "path": "art/production/base-underlay-v3/base_underlay_38slot_diagonal_candidate_v003.png",
+      "sha256": "6A09CFC546A3FF3C3FC46B55FA3AD40434DE9274E4316AF345AECB103C4F63EA",
+      "status": "rejected-low-detail-old-lighting",
+      "runtimeReady": false
+    },
+    {
+      "id": "base-underlay-38slot-v006",
+      "path": "art/production/base-underlay-v3/base_underlay_38slot_diagonal_candidate_v004.png",
+      "sha256": "8E3FA90322CC9C7F9B1B6C3A5FD0DD5D5D78F23D4C294C0A7450813B4E63B4AE",
+      "status": "review-candidate-38-slots-divider-only",
+      "runtimeReady": false
+    },
+    {
+      "id": "base-underlay-38slot-rectangular-v007",
+      "path": "art/production/base-underlay-v3/base_underlay_38slot_rectangular_candidate_v006.png",
+      "sha256": "C85C9F5CCF75ED78471E7B7BB67DE47601B9FB95710F45F9393878D34734FF81",
+      "status": "review-candidate-38-slots-rectangular-lots",
+      "runtimeReady": false,
+      "sourceGuide": "art/production/base-underlay-v3/guide/base_underlay_projection_guide.png"
+    },
+    {
+      "id": "base-underlay-38slot-terraced-v008",
+      "path": "art/production/base-underlay-v3/base_underlay_38slot_rectangular_elevated_candidate_v007.png",
+      "sha256": "83BD1D4A5C9634FF09A74924FDC1399824583F3EE26DE466778014FC45D846EC",
+      "status": "review-candidate-38-slots-rectangular-lots-three-functional-terraces",
+      "runtimeReady": false,
+      "elevationOverlay": "art/production/base-underlay-v3/guide/base_underlay_elevation_overlay.png"
+    },
+    {
+      "id": "base-underlay-38slot-integration-preview-v001",
+      "path": "art/production/base-underlay-v3/base_underlay_38slot_hq_barracks_preview_v001.png",
+      "sha256": "574AD51AE268F210A31F8CEBB122F190AA78C2AA76EB3D7ED68279D8E58C519F",
+      "status": "review-only-sprite-contact-preview",
+      "runtimeReady": false
+    },
+    {
+      "id": "base-underlay-38slot-utility-preview-v001",
+      "path": "art/production/base-underlay-v3/base_underlay_38slot_utility_preview_v001.png",
+      "sha256": "80A71F3419679A89CDA6F93B85C7A1815E3B6F733CA7D4DA231BC5F6D64E85BE",
+      "status": "review-only-utility-family-integration",
+      "runtimeReady": false,
+      "sourceReport": "art/production/base-underlay-v3/base_underlay_38slot_utility_preview_v001.json"
+    },
+    {
+      "id": "base-composition-v001",
+      "path": "art/production/art-direction/base/base_master_v001.png",
+      "sha256": "53F5809E8A8F26FE3014F412AE0294C07E2DE433C55D880B93ADDDB3841F209B",
+      "status": "rejected-buildings-baked-into-background",
+      "runtimeReady": false
+    },
+    {
+      "id": "headquarters-t01-v002",
+      "path": "art/production/art-direction/buildings/headquarters_t01_master_v002.png",
+      "sha256": "64A27028D4D831FC310EFF63F18C68F5CF1134425D13599AF2D60BD345D6D255",
+      "status": "integration-candidate",
+      "runtimeReady": false
+    },
+    {
+      "id": "barracks-t01-v001",
+      "path": "art/production/art-direction/buildings/barracks_t01_master_v001.png",
+      "sha256": "36264ECA5A7DC14135DB4E285AB0C245340F24D9E56C612D6FD437AEC19D9DFE",
+      "status": "integration-candidate",
+      "runtimeReady": false
+    },
+    {
+      "id": "base-hq-barracks-review-v001",
+      "path": "art/production/art-direction/base/base_hq_barracks_integration_v001.png",
+      "sha256": "FEC7705D85A5F1E12980AD621D908ED4E07FCCA6586160B40562066D369FC4B6",
+      "status": "rejected-old-background",
+      "runtimeReady": false
+    }
+  ],
+  "rejectedDirection": "F:/GustavosTools/GustavosArt/generated/base_t01_candidate_review.png",
+  "next": [
+    "review the camera-locked empty underlay with all 38 lots and the single internal divider",
+    "replace the remaining utility-family T5 review sprites with S-tier family renders",
+    "validate exact footprint contact and world scale before runtime integration"
+  ]
+}

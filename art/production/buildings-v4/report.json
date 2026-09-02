@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "status": "structural-wall-pass-candidate",
+  "sourceSet": "Apocalypse/Buildings",
+  "candidateCount": 24,
+  "runtimeInstalled": false,
+  "runtimeVerified": false,
+  "families": [
+    "Wall_straight",
+    "Wall_corner",
+    "Wall_gate",
+    "Wall_tower"
+  ],
+  "tiers": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "assets": [
+    {
+      "id": "Wall_corner_t5",
+      "tier": 5,
+      "family": "Wall_corner",
+      "path": "art/production/buildings-v4/tier05/Wall_corner_t5.png",
+      "sha256": "710205751285327e57d376ab3d382e586fafbd67b14f2d1abb7d6352a136d58f",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_gate_t5",
+      "tier": 5,
+      "family": "Wall_gate",
+      "path": "art/production/buildings-v4/tier05/Wall_gate_t5.png",
+      "sha256": "5df233d7da89cd2080541630feb337456d81425ea0adcc4d63cd4c3f06ff6e11",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_straight_t5",
+      "tier": 5,
+      "family": "Wall_straight",
+      "path": "art/production/buildings-v4/tier05/Wall_straight_t5.png",
+      "sha256": "c3bececadad0e046a0af5e64de170a729d7a99f1edfea56bc73c4b926e09fa30",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_tower_t5",
+      "tier": 5,
+      "family": "Wall_tower",
+      "path": "art/production/buildings-v4/tier05/Wall_tower_t5.png",
+      "sha256": "ec4d7401f2f74f597346b386f1be5f9a394c38b2563a8a2579fe02201e4b501d",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_corner_t6",
+      "tier": 6,
+      "family": "Wall_corner",
+      "path": "art/production/buildings-v4/tier06/Wall_corner_t6.png",
+      "sha256": "375bfde0968c53ca09af57d300fd1887e256e5d65e92e98405c06ae8852ab034",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_gate_t6",
+      "tier": 6,
+      "family": "Wall_gate",
+      "path": "art/production/buildings-v4/tier06/Wall_gate_t6.png",
+      "sha256": "e5bc78015308d37275a401340f895bd055043e6735c7ccab39a2479e5c125beb",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_straight_t6",
+      "tier": 6,
+      "family": "Wall_straight",
+      "path": "art/production/buildings-v4/tier06/Wall_straight_t6.png",
+      "sha256": "3ace13a123aabe1429187e63330cf5369c1ac77e869662dbe7a97fa2a8a81780",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_tower_t6",
+      "tier": 6,
+      "family": "Wall_tower",
+      "path": "art/production/buildings-v4/tier06/Wall_tower_t6.png",
+      "sha256": "ea0d42b353e73e16f0eb6b5d5102fc381232d9060d4403d8906570f35d099fc2",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_corner_t7",
+      "tier": 7,
+      "family": "Wall_corner",
+      "path": "art/production/buildings-v4/tier07/Wall_corner_t7.png",
+      "sha256": "91846bd40585ef6773c0d7aad8303ea0fce691cb78f93c9cbcf20431e9354929",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_gate_t7",
+      "tier": 7,
+      "family": "Wall_gate",
+      "path": "art/production/buildings-v4/tier07/Wall_gate_t7.png",
+      "sha256": "520d741259f0c82b660ecf441df4551010bdead7aad2c0d43a3225902580d91e",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_straight_t7",
+      "tier": 7,
+      "family": "Wall_straight",
+      "path": "art/production/buildings-v4/tier07/Wall_straight_t7.png",
+      "sha256": "b8569d92969692f560bc3a10ecb43076be850d43d07874f90d4bb2e4ec229886",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_tower_t7",
+      "tier": 7,
+      "family": "Wall_tower",
+      "path": "art/production/buildings-v4/tier07/Wall_tower_t7.png",
+      "sha256": "2cd2d815fa929dab1d6e59d4e8641f8973e335842a254a0408324b998e23d0ae",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_corner_t8",
+      "tier": 8,
+      "family": "Wall_corner",
+      "path": "art/production/buildings-v4/tier08/Wall_corner_t8.png",
+      "sha256": "ddee44797d23568026096b0293f0b6e96e477daf26d952ccfee357e18d366df6",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_gate_t8",
+      "tier": 8,
+      "family": "Wall_gate",
+      "path": "art/production/buildings-v4/tier08/Wall_gate_t8.png",
+      "sha256": "24ee2a4b174f0112b8e93f1bd83e09b532c8df169febf71b2331058d44c3a59f",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_straight_t8",
+      "tier": 8,
+      "family": "Wall_straight",
+      "path": "art/production/buildings-v4/tier08/Wall_straight_t8.png",
+      "sha256": "05c9a1859a6bd7149402b8ecf758dc2eb1297de4062fd31d0c45c335ea96b294",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_tower_t8",
+      "tier": 8,
+      "family": "Wall_tower",
+      "path": "art/production/buildings-v4/tier08/Wall_tower_t8.png",
+      "sha256": "7e6655aa84296795338c2817d167b371f94527ea858402f203c10f0de1d67604",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_corner_t9",
+      "tier": 9,
+      "family": "Wall_corner",
+      "path": "art/production/buildings-v4/tier09/Wall_corner_t9.png",
+      "sha256": "0499992850c5811790125467967146b036d96b01d7d0aa9479afd706b8cf53c2",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_gate_t9",
+      "tier": 9,
+      "family": "Wall_gate",
+      "path": "art/production/buildings-v4/tier09/Wall_gate_t9.png",
+      "sha256": "31eedcad0a014dc40aea1fda0968db3047e4724dd4962e7d2a315d2d3e97ab17",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_straight_t9",
+      "tier": 9,
+      "family": "Wall_straight",
+      "path": "art/production/buildings-v4/tier09/Wall_straight_t9.png",
+      "sha256": "bcd542ed6a90c53cb54ecda5352704a691b89e02604057d7b9126a2734eb586f",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_tower_t9",
+      "tier": 9,
+      "family": "Wall_tower",
+      "path": "art/production/buildings-v4/tier09/Wall_tower_t9.png",
+      "sha256": "2b496f3ac4e280a0fb8e1bf21d36c53c5f75dcf213657b351cce7766ddd9e488",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_corner_t10",
+      "tier": 10,
+      "family": "Wall_corner",
+      "path": "art/production/buildings-v4/tier10/Wall_corner_t10.png",
+      "sha256": "f9fd6b85d89be33a9ff80f666e6e85b54b3fd7ed8031c67551bb4f2624da91f5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_gate_t10",
+      "tier": 10,
+      "family": "Wall_gate",
+      "path": "art/production/buildings-v4/tier10/Wall_gate_t10.png",
+      "sha256": "1000cb12784e949e79d1c3279c63cc387a7616766c66447d59a819da859305f2",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_straight_t10",
+      "tier": 10,
+      "family": "Wall_straight",
+      "path": "art/production/buildings-v4/tier10/Wall_straight_t10.png",
+      "sha256": "a86cc67233b273632dada48e3fcaa317d020dfef118189fb91ad55cd19c79ea4",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Wall_tower_t10",
+      "tier": 10,
+      "family": "Wall_tower",
+      "path": "art/production/buildings-v4/tier10/Wall_tower_t10.png",
+      "sha256": "cf1bb076ac29d900dfce4bb3bf52727df50586144ba6af33717edf6715237729",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    }
+  ]
+}

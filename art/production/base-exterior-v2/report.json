@@ -1,0 +1,728 @@
+{
+  "assets": [
+    {
+      "id": "BaseExterior_front_gate_t1",
+      "tier": 1,
+      "variant": "front_gate",
+      "geometryYaw": 0,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_left_flank_t1",
+      "tier": 1,
+      "variant": "left_flank",
+      "geometryYaw": 90,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_rear_service_t1",
+      "tier": 1,
+      "variant": "rear_service",
+      "geometryYaw": 180,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_front_gate_t2",
+      "tier": 2,
+      "variant": "front_gate",
+      "geometryYaw": 0,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_left_flank_t2",
+      "tier": 2,
+      "variant": "left_flank",
+      "geometryYaw": 90,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_rear_service_t2",
+      "tier": 2,
+      "variant": "rear_service",
+      "geometryYaw": 180,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_front_gate_t3",
+      "tier": 3,
+      "variant": "front_gate",
+      "geometryYaw": 0,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_left_flank_t3",
+      "tier": 3,
+      "variant": "left_flank",
+      "geometryYaw": 90,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_rear_service_t3",
+      "tier": 3,
+      "variant": "rear_service",
+      "geometryYaw": 180,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_front_gate_t4",
+      "tier": 4,
+      "variant": "front_gate",
+      "geometryYaw": 0,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_left_flank_t4",
+      "tier": 4,
+      "variant": "left_flank",
+      "geometryYaw": 90,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_rear_service_t4",
+      "tier": 4,
+      "variant": "rear_service",
+      "geometryYaw": 180,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_front_gate_t5",
+      "tier": 5,
+      "variant": "front_gate",
+      "geometryYaw": 0,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_left_flank_t5",
+      "tier": 5,
+      "variant": "left_flank",
+      "geometryYaw": 90,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_rear_service_t5",
+      "tier": 5,
+      "variant": "rear_service",
+      "geometryYaw": 180,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_front_gate_t6",
+      "tier": 6,
+      "variant": "front_gate",
+      "geometryYaw": 0,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_left_flank_t6",
+      "tier": 6,
+      "variant": "left_flank",
+      "geometryYaw": 90,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_rear_service_t6",
+      "tier": 6,
+      "variant": "rear_service",
+      "geometryYaw": 180,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_front_gate_t7",
+      "tier": 7,
+      "variant": "front_gate",
+      "geometryYaw": 0,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_left_flank_t7",
+      "tier": 7,
+      "variant": "left_flank",
+      "geometryYaw": 90,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_rear_service_t7",
+      "tier": 7,
+      "variant": "rear_service",
+      "geometryYaw": 180,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_front_gate_t8",
+      "tier": 8,
+      "variant": "front_gate",
+      "geometryYaw": 0,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_left_flank_t8",
+      "tier": 8,
+      "variant": "left_flank",
+      "geometryYaw": 90,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_rear_service_t8",
+      "tier": 8,
+      "variant": "rear_service",
+      "geometryYaw": 180,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_front_gate_t9",
+      "tier": 9,
+      "variant": "front_gate",
+      "geometryYaw": 0,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_left_flank_t9",
+      "tier": 9,
+      "variant": "left_flank",
+      "geometryYaw": 90,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_rear_service_t9",
+      "tier": 9,
+      "variant": "rear_service",
+      "geometryYaw": 180,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_front_gate_t10",
+      "tier": 10,
+      "variant": "front_gate",
+      "geometryYaw": 0,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_left_flank_t10",
+      "tier": 10,
+      "variant": "left_flank",
+      "geometryYaw": 90,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "id": "BaseExterior_rear_service_t10",
+      "tier": 10,
+      "variant": "rear_service",
+      "geometryYaw": 180,
+      "cameraUnchanged": true,
+      "maxProjectionErrorPixels": 0.00020142613414009247,
+      "pixelsPerUnit": 112,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "buildings": [
+        "Headquarters",
+        "Farm",
+        "Warehouse",
+        "House",
+        "Barracks",
+        "ResearchLab",
+        "Refinery",
+        "VehicleDepot",
+        "Hospital"
+      ],
+      "runtimeVerified": false
+    }
+  ],
+  "runtimeVerified": false
+}

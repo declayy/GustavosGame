@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "building": "Barracks",
+  "revision": "r002",
+  "status": "staged-not-installed-awaiting-art-approval",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "preserveExistingUnityMeta": true,
+  "pixelsPerWorldUnit": 112,
+  "pivot": [
+    0.5,
+    0.25
+  ],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Barracks_t1.png",
+      "sha256": "23bf4b44c303c3c950fdd56ed6f38e24cb2940a24f92b0b385ea62c1023411b7"
+    },
+    {
+      "tier": 2,
+      "file": "Barracks_t2.png",
+      "sha256": "1a0c0267063a40ebd6ae66c2a66d012d77f7137fbe33cee0cff0b8552be6b01c"
+    },
+    {
+      "tier": 3,
+      "file": "Barracks_t3.png",
+      "sha256": "6fc73c2198486d23f45c6f77fb7ecff72d3f547e8d16964b6031e5a8f8e3209a"
+    },
+    {
+      "tier": 4,
+      "file": "Barracks_t4.png",
+      "sha256": "01ff610e6c9dad65a2461dc3b81ddabd39d578b55b3471c421d27476022bb820"
+    },
+    {
+      "tier": 5,
+      "file": "Barracks_t5.png",
+      "sha256": "5c23d4bbf9589fd1017a27dc1df97aef5db5e0ebf7ab57f28ccbd1c6d10934d0"
+    },
+    {
+      "tier": 6,
+      "file": "Barracks_t6.png",
+      "sha256": "280298bb40738eab9f68a07b9a93bc6620cfdc24acd2f4902f8ce9373c62c898"
+    },
+    {
+      "tier": 7,
+      "file": "Barracks_t7.png",
+      "sha256": "e1c5761b4d88915c5e5b2648cbf951fe35b6c435b6562a6c9c8772b783a0b0d2"
+    },
+    {
+      "tier": 8,
+      "file": "Barracks_t8.png",
+      "sha256": "80c481427c870f2d6eae186c38be8e9272897aa846500fa2bc7c10eb6b1d64cc"
+    },
+    {
+      "tier": 9,
+      "file": "Barracks_t9.png",
+      "sha256": "c29c633290d0209b1b350198585ffdcf9ffd07bbaf0fc0179c647946193b6172"
+    },
+    {
+      "tier": 10,
+      "file": "Barracks_t10.png",
+      "sha256": "b5c322ea503831e718663da46656e32381c949c3f144ce4bf201937e2468f635"
+    }
+  ]
+}

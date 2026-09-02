@@ -1,0 +1,2182 @@
+{
+  "schema": 1,
+  "status": "file-checks-passed",
+  "expected": 81,
+  "present": 81,
+  "missing": [],
+  "rejected": [],
+  "baseSource": "s-pass",
+  "protectedChanges": [],
+  "runtimeVerified": false,
+  "assets": [
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "08640023b48c332c4139746d8a0065e9aefa5abe853207e06d0509c8611e7a60",
+      "bytes": 2542245,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        8.511,
+        10.404
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "BaseConcrete",
+      "group": "Terrain",
+      "tier": 0,
+      "resource": "Apocalypse/Terrain/BaseConcrete",
+      "source": "art/production/environment-v2/textures/BaseConcrete.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "188762e85b8d9b324fb33c7c06dde1a4262e44a6984eb2fb1d100a9260c422fe",
+      "bytes": 3410537,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        10.825,
+        10.628
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "AshEarth",
+      "group": "Terrain",
+      "tier": 0,
+      "resource": "Apocalypse/Terrain/AshEarth",
+      "source": "art/production/environment-v2/textures/AshEarth.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "a8d23e4ff6c7181b02f143848765ab7f436fee2e8475f36655cc71702ba6f236",
+      "bytes": 3430506,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        9.661,
+        10.966
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "BrokenAsphalt",
+      "group": "Terrain",
+      "tier": 0,
+      "resource": "Apocalypse/Terrain/BrokenAsphalt",
+      "source": "art/production/environment-v2/textures/BrokenAsphalt.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "044016d2851b1bcabb3b19d3c7ba6ec7e1137ab643ec29a95cfed8fd76817e4a",
+      "bytes": 3461842,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        13.105,
+        13.45
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "ContaminatedSoil",
+      "group": "Terrain",
+      "tier": 0,
+      "resource": "Apocalypse/Terrain/ContaminatedSoil",
+      "source": "art/production/environment-v2/textures/ContaminatedSoil.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "39867bf290fbb35db0df2ddd86a23770d43063113008fd81fa14d0d67c910e21",
+      "bytes": 841624,
+      "errors": [],
+      "bounds": [
+        346,
+        13,
+        880,
+        1185
+      ],
+      "pivot": [
+        0.48883572567783096,
+        0.055023923444976086
+      ],
+      "contentHeight": 1172,
+      "transparentPixels": 1239131,
+      "id": "zombie_t01",
+      "group": "Zombies",
+      "tier": 1,
+      "resource": "Apocalypse/Zombies/zombie_t01",
+      "source": "art/production/zombies-v2/sprites/zombie_t01.png",
+      "runtimeVerified": false,
+      "worldHeight": 1.85,
+      "pixelsPerUnit": 633.5135135135134
+    },
+    {
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "sha256": "404eb291d27a03e747b46326c2bef9eb14b185a9ec6c4756bc59406f1d7c8973",
+      "bytes": 1802219,
+      "errors": [],
+      "bounds": [
+        250,
+        38,
+        810,
+        1473
+      ],
+      "pivot": [
+        0.517578125,
+        0.041015625
+      ],
+      "contentHeight": 1435,
+      "transparentPixels": 1131543,
+      "id": "zombie_t02",
+      "group": "Zombies",
+      "tier": 2,
+      "resource": "Apocalypse/Zombies/zombie_t02",
+      "source": "art/production/zombies-v2/sprites/zombie_t02.png",
+      "runtimeVerified": false,
+      "worldHeight": 1.99,
+      "pixelsPerUnit": 721.105527638191
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "169bc70695f0121005c484a94d8fbcb44cfe10b407c35128557aa9391cb80b64",
+      "bytes": 1127001,
+      "errors": [],
+      "bounds": [
+        353,
+        20,
+        923,
+        1210
+      ],
+      "pivot": [
+        0.5087719298245614,
+        0.03508771929824561
+      ],
+      "contentHeight": 1190,
+      "transparentPixels": 1147019,
+      "id": "zombie_t03",
+      "group": "Zombies",
+      "tier": 3,
+      "resource": "Apocalypse/Zombies/zombie_t03",
+      "source": "art/production/zombies-v2/sprites/zombie_t03.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.13,
+      "pixelsPerUnit": 558.6854460093897
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "b84850252255e9cfc965022fa8019ba7870a07bb46fbc4dc12e438e672ddf51e",
+      "bytes": 1026504,
+      "errors": [],
+      "bounds": [
+        341,
+        17,
+        908,
+        1240
+      ],
+      "pivot": [
+        0.49800637958532695,
+        0.011164274322169043
+      ],
+      "contentHeight": 1223,
+      "transparentPixels": 1179168,
+      "id": "zombie_t04",
+      "group": "Zombies",
+      "tier": 4,
+      "resource": "Apocalypse/Zombies/zombie_t04",
+      "source": "art/production/zombies-v2/sprites/zombie_t04.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.27,
+      "pixelsPerUnit": 538.7665198237886
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "200a6299198991b4bc2fda34594121d3d52f5a93972fd788fe24517b1dc8003c",
+      "bytes": 1207433,
+      "errors": [],
+      "bounds": [
+        372,
+        9,
+        913,
+        1242
+      ],
+      "pivot": [
+        0.5123604465709729,
+        0.009569377990430672
+      ],
+      "contentHeight": 1233,
+      "transparentPixels": 1143679,
+      "id": "zombie_t05",
+      "group": "Zombies",
+      "tier": 5,
+      "resource": "Apocalypse/Zombies/zombie_t05",
+      "source": "art/production/zombies-v2/sprites/zombie_t05.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.41,
+      "pixelsPerUnit": 511.61825726141075
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "3af7083d13b64a881f73ab3e9b271254cc8a60365afd1841c1b419af0562fab3",
+      "bytes": 1070784,
+      "errors": [],
+      "bounds": [
+        356,
+        18,
+        916,
+        1241
+      ],
+      "pivot": [
+        0.507177033492823,
+        0.010366826156299802
+      ],
+      "contentHeight": 1223,
+      "transparentPixels": 1152122,
+      "id": "zombie_t06",
+      "group": "Zombies",
+      "tier": 6,
+      "resource": "Apocalypse/Zombies/zombie_t06",
+      "source": "art/production/zombies-v2/sprites/zombie_t06.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.55,
+      "pixelsPerUnit": 479.6078431372549
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "9bfa95edf535e7b74451fd66dd25a41408127e7b532f614ff91149dbbba67880",
+      "bytes": 1459478,
+      "errors": [],
+      "bounds": [
+        240,
+        44,
+        1014,
+        1223
+      ],
+      "pivot": [
+        0.5,
+        0.02472089314194581
+      ],
+      "contentHeight": 1179,
+      "transparentPixels": 1013261,
+      "id": "zombie_t07",
+      "group": "Zombies",
+      "tier": 7,
+      "resource": "Apocalypse/Zombies/zombie_t07",
+      "source": "art/production/zombies-v2/sprites/zombie_t07.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.69,
+      "pixelsPerUnit": 438.2899628252788
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "ce6962880f2144b42dc48fedba6def1986b0da3b6b8052de471c27d9f239b6b2",
+      "bytes": 1276001,
+      "errors": [],
+      "bounds": [
+        264,
+        20,
+        997,
+        1232
+      ],
+      "pivot": [
+        0.5027910685805422,
+        0.01754385964912286
+      ],
+      "contentHeight": 1212,
+      "transparentPixels": 1092429,
+      "id": "zombie_t08",
+      "group": "Zombies",
+      "tier": 8,
+      "resource": "Apocalypse/Zombies/zombie_t08",
+      "source": "art/production/zombies-v2/sprites/zombie_t08.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.83,
+      "pixelsPerUnit": 428.2685512367491
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "264bbb31444eae9d29f92741536a3ece4ccd14bb1405a5042478936b04e9ce0a",
+      "bytes": 2001099,
+      "errors": [],
+      "bounds": [
+        181,
+        4,
+        1078,
+        1242
+      ],
+      "pivot": [
+        0.501993620414673,
+        0.009569377990430672
+      ],
+      "contentHeight": 1238,
+      "transparentPixels": 853759,
+      "id": "zombie_t09",
+      "group": "Zombies",
+      "tier": 9,
+      "resource": "Apocalypse/Zombies/zombie_t09",
+      "source": "art/production/zombies-v2/sprites/zombie_t09.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.97,
+      "pixelsPerUnit": 416.8350168350168
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "304d16d0d10615a6f84271dee1d9e5f586f144b5f6b04bd7f7228a35d1b988ff",
+      "bytes": 1304246,
+      "errors": [],
+      "bounds": [
+        288,
+        70,
+        988,
+        1187
+      ],
+      "pivot": [
+        0.5087719298245614,
+        0.053429027113237604
+      ],
+      "contentHeight": 1117,
+      "transparentPixels": 1087139,
+      "id": "zombie_t10",
+      "group": "Zombies",
+      "tier": 10,
+      "resource": "Apocalypse/Zombies/zombie_t10",
+      "source": "art/production/zombies-v2/sprites/zombie_t10.png",
+      "runtimeVerified": false,
+      "worldHeight": 3.11,
+      "pixelsPerUnit": 359.1639871382637
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "59b65fb97331de6a02f72b73b83384a3548c4a25e1ff8258be2bb9521129810e",
+      "bytes": 2090362,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        18.541,
+        24.215
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "Champion_bastion_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "resource": "Apocalypse/Champions/Champion_bastion_portrait",
+      "source": "art/production/champions-v2/portraits/Champion_bastion_portrait.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "fcee2fdfd38c69913f8d51c35326c7fad19ec60b27e34cea8f2afa4701d321d5",
+      "bytes": 2148319,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        48.266,
+        45.425
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "Champion_vega_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "resource": "Apocalypse/Champions/Champion_vega_portrait",
+      "source": "art/production/champions-v2/portraits/Champion_vega_portrait.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "f4bb2a1d4cf6db7b0ac4b5ccac4d184fdbb19464a09fd35ae373c4eb6b3d72f0",
+      "bytes": 2355539,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        9.042,
+        42.593
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "Champion_diesel_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "resource": "Apocalypse/Champions/Champion_diesel_portrait",
+      "source": "art/production/champions-v2/portraits/Champion_diesel_portrait.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "ae418c52d8ee8d77e62ca771d5ff9e97e989b3a998e7288bb2bdb65c1d466346",
+      "bytes": 2091320,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        15.319,
+        31.078
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "Champion_falke_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "resource": "Apocalypse/Champions/Champion_falke_portrait",
+      "source": "art/production/champions-v2/portraits/Champion_falke_portrait.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "e89966376be1a3658e1cf6546a44b4b4eb6016eddb268a942b81ab0fc860bba7",
+      "bytes": 1911078,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        32.94,
+        72.889
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "Champion_wall_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "resource": "Apocalypse/Champions/Champion_wall_portrait",
+      "source": "art/production/champions-v2/portraits/Champion_wall_portrait.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "bfe87f1485e86ec3850b3a74b31110c6729ed169c8f6be4feb5d004303f7fd09",
+      "bytes": 2438525,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        36.963,
+        34.631
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "Champion_kolben_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "resource": "Apocalypse/Champions/Champion_kolben_portrait",
+      "source": "art/production/champions-v2/portraits/Champion_kolben_portrait.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "de060db2382633841ce04431cb053aa1054be76549554dffa4b5fb1f444f2a11",
+      "bytes": 2293495,
+      "errors": [],
+      "oppositeEdgeMeanDifference": [
+        24.125,
+        71.858
+      ],
+      "addressMode": "Mirror (continuous boundary; original image not certified seamless)",
+      "id": "Champion_schnitter_portrait",
+      "group": "Champions",
+      "tier": 0,
+      "resource": "Apocalypse/Champions/Champion_schnitter_portrait",
+      "source": "art/production/champions-v2/portraits/Champion_schnitter_portrait.png",
+      "runtimeVerified": false
+    },
+    {
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "sha256": "efd626e46b9927febbddec74eb557b75b91fe71a5b447729db6cd73b35f93f44",
+      "bytes": 2395451,
+      "errors": [],
+      "bounds": [
+        114,
+        16,
+        939,
+        1519
+      ],
+      "pivot": [
+        0.51416015625,
+        0.01106770833333337
+      ],
+      "contentHeight": 1503,
+      "transparentPixels": 820969,
+      "id": "unit_Infantry_t01",
+      "group": "Units",
+      "tier": 1,
+      "resource": "Apocalypse/Units/unit_Infantry_t01",
+      "source": "art/production/units-v2/sprites/unit_Infantry_t01.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.07,
+      "pixelsPerUnit": 726.0869565217392
+    },
+    {
+      "width": 1181,
+      "height": 1332,
+      "mode": "RGBA",
+      "sha256": "9f73fa810487e8f64ec7d237ea007feb3978bbf527925940f04bbccee62200f8",
+      "bytes": 1757429,
+      "errors": [],
+      "bounds": [
+        72,
+        13,
+        1116,
+        1316
+      ],
+      "pivot": [
+        0.5029635901778154,
+        0.012012012012011963
+      ],
+      "contentHeight": 1303,
+      "transparentPixels": 873467,
+      "id": "unit_Infantry_t02",
+      "group": "Units",
+      "tier": 2,
+      "resource": "Apocalypse/Units/unit_Infantry_t02",
+      "source": "art/production/units-v2/sprites/unit_Infantry_t02.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.14,
+      "pixelsPerUnit": 608.8785046728972
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "3490cfa68525a02687804b3d8bc7c4bbbcc597e9346ecf1eaf394b53e87b1096",
+      "bytes": 294066,
+      "errors": [],
+      "bounds": [
+        454,
+        566,
+        583,
+        790
+      ],
+      "pivot": [
+        0.50634765625,
+        0.228515625
+      ],
+      "contentHeight": 224,
+      "transparentPixels": 1026709,
+      "id": "unit_Infantry_t03",
+      "group": "Units",
+      "tier": 3,
+      "resource": "Apocalypse/Units/unit_Infantry_t03",
+      "source": "art/production/units-v2/sprites/unit_Infantry_t03.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.21,
+      "pixelsPerUnit": 101.35746606334841
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "e73834f5711942f21cf59e3628eb07f14845021a0f3c643d8522f545950d1d26",
+      "bytes": 295356,
+      "errors": [],
+      "bounds": [
+        452,
+        566,
+        584,
+        790
+      ],
+      "pivot": [
+        0.505859375,
+        0.228515625
+      ],
+      "contentHeight": 224,
+      "transparentPixels": 1026362,
+      "id": "unit_Infantry_t04",
+      "group": "Units",
+      "tier": 4,
+      "resource": "Apocalypse/Units/unit_Infantry_t04",
+      "source": "art/production/units-v2/sprites/unit_Infantry_t04.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.2800000000000002,
+      "pixelsPerUnit": 98.24561403508771
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "9a4997351d7eb4c623e11ff7a83654f75eca1b7e54fd58fa3c515a01267a0add",
+      "bytes": 293984,
+      "errors": [],
+      "bounds": [
+        451,
+        566,
+        585,
+        791
+      ],
+      "pivot": [
+        0.505859375,
+        0.2275390625
+      ],
+      "contentHeight": 225,
+      "transparentPixels": 1026011,
+      "id": "unit_Infantry_t05",
+      "group": "Units",
+      "tier": 5,
+      "resource": "Apocalypse/Units/unit_Infantry_t05",
+      "source": "art/production/units-v2/sprites/unit_Infantry_t05.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.35,
+      "pixelsPerUnit": 95.74468085106382
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "3d1d9ce9599ec6e10dac19eca8778fd61093ecf705164c5c715a50d505f10ee3",
+      "bytes": 293228,
+      "errors": [],
+      "bounds": [
+        450,
+        566,
+        587,
+        791
+      ],
+      "pivot": [
+        0.50634765625,
+        0.2275390625
+      ],
+      "contentHeight": 225,
+      "transparentPixels": 1025662,
+      "id": "unit_Infantry_t06",
+      "group": "Units",
+      "tier": 6,
+      "resource": "Apocalypse/Units/unit_Infantry_t06",
+      "source": "art/production/units-v2/sprites/unit_Infantry_t06.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.42,
+      "pixelsPerUnit": 92.97520661157026
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "16f7c5e72e854c159baf4b9e8888ea2a18dbe570d3663a7ba36f51cf7925cc72",
+      "bytes": 296021,
+      "errors": [],
+      "bounds": [
+        449,
+        566,
+        588,
+        792
+      ],
+      "pivot": [
+        0.50634765625,
+        0.2265625
+      ],
+      "contentHeight": 226,
+      "transparentPixels": 1025289,
+      "id": "unit_Infantry_t07",
+      "group": "Units",
+      "tier": 7,
+      "resource": "Apocalypse/Units/unit_Infantry_t07",
+      "source": "art/production/units-v2/sprites/unit_Infantry_t07.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.49,
+      "pixelsPerUnit": 90.76305220883533
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "8f809c69d92a96100c1bf16674ff7e6513c73752554d1123d2e7ab0b19a7db3a",
+      "bytes": 296691,
+      "errors": [],
+      "bounds": [
+        448,
+        565,
+        589,
+        792
+      ],
+      "pivot": [
+        0.50634765625,
+        0.2265625
+      ],
+      "contentHeight": 227,
+      "transparentPixels": 1024946,
+      "id": "unit_Infantry_t08",
+      "group": "Units",
+      "tier": 8,
+      "resource": "Apocalypse/Units/unit_Infantry_t08",
+      "source": "art/production/units-v2/sprites/unit_Infantry_t08.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.56,
+      "pixelsPerUnit": 88.671875
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "8eb5dff5e02457768c2a8a739966dc572df6b316b6acfb093aab78444bb3c887",
+      "bytes": 297347,
+      "errors": [],
+      "bounds": [
+        446,
+        565,
+        590,
+        793
+      ],
+      "pivot": [
+        0.505859375,
+        0.2255859375
+      ],
+      "contentHeight": 228,
+      "transparentPixels": 1024610,
+      "id": "unit_Infantry_t09",
+      "group": "Units",
+      "tier": 9,
+      "resource": "Apocalypse/Units/unit_Infantry_t09",
+      "source": "art/production/units-v2/sprites/unit_Infantry_t09.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.63,
+      "pixelsPerUnit": 86.69201520912547
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "0e8fa2bd5c5c25ad7ac2afaec9235f00aae64a84d4332a12ebdbf9d984569102",
+      "bytes": 298464,
+      "errors": [],
+      "bounds": [
+        445,
+        565,
+        591,
+        794
+      ],
+      "pivot": [
+        0.505859375,
+        0.224609375
+      ],
+      "contentHeight": 229,
+      "transparentPixels": 1024220,
+      "id": "unit_Infantry_t10",
+      "group": "Units",
+      "tier": 10,
+      "resource": "Apocalypse/Units/unit_Infantry_t10",
+      "source": "art/production/units-v2/sprites/unit_Infantry_t10.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.7,
+      "pixelsPerUnit": 84.81481481481481
+    },
+    {
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "sha256": "18b94ee0ea15b907cc30153e479aa46b83dc459a3fc314cd42fd08f596775e3c",
+      "bytes": 1822843,
+      "errors": [],
+      "bounds": [
+        232,
+        17,
+        803,
+        1515
+      ],
+      "pivot": [
+        0.50537109375,
+        0.013671875
+      ],
+      "contentHeight": 1498,
+      "transparentPixels": 1132137,
+      "id": "unit_Shooter_t01",
+      "group": "Units",
+      "tier": 1,
+      "resource": "Apocalypse/Units/unit_Shooter_t01",
+      "source": "art/production/units-v2/sprites/unit_Shooter_t01.png",
+      "runtimeVerified": false,
+      "worldHeight": 1.75,
+      "pixelsPerUnit": 856.0
+    },
+    {
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "sha256": "3da7f14a44a3a3444768908c660f1b6a41634412f75ca1dc926a95337eba4a71",
+      "bytes": 1835360,
+      "errors": [],
+      "bounds": [
+        235,
+        32,
+        768,
+        1504
+      ],
+      "pivot": [
+        0.48974609375,
+        0.02083333333333337
+      ],
+      "contentHeight": 1472,
+      "transparentPixels": 1133761,
+      "id": "unit_Shooter_t02",
+      "group": "Units",
+      "tier": 2,
+      "resource": "Apocalypse/Units/unit_Shooter_t02",
+      "source": "art/production/units-v2/sprites/unit_Shooter_t02.png",
+      "runtimeVerified": false,
+      "worldHeight": 1.8,
+      "pixelsPerUnit": 817.7777777777777
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "3b8a67aeaf591fee650b2a41d08f076bc18a22fd1649964a8de0a2c9e30eb5b5",
+      "bytes": 268492,
+      "errors": [],
+      "bounds": [
+        477,
+        574,
+        541,
+        772
+      ],
+      "pivot": [
+        0.4970703125,
+        0.24609375
+      ],
+      "contentHeight": 198,
+      "transparentPixels": 1038616,
+      "id": "unit_Shooter_t03",
+      "group": "Units",
+      "tier": 3,
+      "resource": "Apocalypse/Units/unit_Shooter_t03",
+      "source": "art/production/units-v2/sprites/unit_Shooter_t03.png",
+      "runtimeVerified": false,
+      "worldHeight": 1.85,
+      "pixelsPerUnit": 107.02702702702702
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "5bac4cc35ed6c3ff18548026604608fdd64b129f40cbc4359ebcda1f9b92c654",
+      "bytes": 269330,
+      "errors": [],
+      "bounds": [
+        477,
+        574,
+        545,
+        772
+      ],
+      "pivot": [
+        0.4990234375,
+        0.24609375
+      ],
+      "contentHeight": 198,
+      "transparentPixels": 1038453,
+      "id": "unit_Shooter_t04",
+      "group": "Units",
+      "tier": 4,
+      "resource": "Apocalypse/Units/unit_Shooter_t04",
+      "source": "art/production/units-v2/sprites/unit_Shooter_t04.png",
+      "runtimeVerified": false,
+      "worldHeight": 1.9,
+      "pixelsPerUnit": 104.21052631578948
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "70b768543370b6a0c4008e3de874aa752738ee38038e1a91ebb28897fc354d25",
+      "bytes": 269417,
+      "errors": [],
+      "bounds": [
+        476,
+        574,
+        545,
+        772
+      ],
+      "pivot": [
+        0.49853515625,
+        0.24609375
+      ],
+      "contentHeight": 198,
+      "transparentPixels": 1038321,
+      "id": "unit_Shooter_t05",
+      "group": "Units",
+      "tier": 5,
+      "resource": "Apocalypse/Units/unit_Shooter_t05",
+      "source": "art/production/units-v2/sprites/unit_Shooter_t05.png",
+      "runtimeVerified": false,
+      "worldHeight": 1.95,
+      "pixelsPerUnit": 101.53846153846155
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "87fa34fcf0c899a43722e1d451e0046b4df7881ba2850281d8cc6cebf122f183",
+      "bytes": 269467,
+      "errors": [],
+      "bounds": [
+        475,
+        574,
+        545,
+        772
+      ],
+      "pivot": [
+        0.498046875,
+        0.24609375
+      ],
+      "contentHeight": 198,
+      "transparentPixels": 1038191,
+      "id": "unit_Shooter_t06",
+      "group": "Units",
+      "tier": 6,
+      "resource": "Apocalypse/Units/unit_Shooter_t06",
+      "source": "art/production/units-v2/sprites/unit_Shooter_t06.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.0,
+      "pixelsPerUnit": 99.0
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "d6bcfe61c1e6a9b7b194ad66d0c26776bfd59f1f6367be12fb741619eceb0c9d",
+      "bytes": 270753,
+      "errors": [],
+      "bounds": [
+        475,
+        574,
+        545,
+        772
+      ],
+      "pivot": [
+        0.498046875,
+        0.24609375
+      ],
+      "contentHeight": 198,
+      "transparentPixels": 1037803,
+      "id": "unit_Shooter_t07",
+      "group": "Units",
+      "tier": 7,
+      "resource": "Apocalypse/Units/unit_Shooter_t07",
+      "source": "art/production/units-v2/sprites/unit_Shooter_t07.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.05,
+      "pixelsPerUnit": 96.58536585365854
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "2939806357444557965d795d81b1056cf50701dfdc5209a9d66222817d30d024",
+      "bytes": 271401,
+      "errors": [],
+      "bounds": [
+        474,
+        574,
+        545,
+        772
+      ],
+      "pivot": [
+        0.49755859375,
+        0.24609375
+      ],
+      "contentHeight": 198,
+      "transparentPixels": 1037642,
+      "id": "unit_Shooter_t08",
+      "group": "Units",
+      "tier": 8,
+      "resource": "Apocalypse/Units/unit_Shooter_t08",
+      "source": "art/production/units-v2/sprites/unit_Shooter_t08.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.1,
+      "pixelsPerUnit": 94.28571428571428
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "d2541e970ab957132cdf4860c42f5b0914e783608e64afcac83665463a405ae6",
+      "bytes": 271950,
+      "errors": [],
+      "bounds": [
+        474,
+        574,
+        545,
+        772
+      ],
+      "pivot": [
+        0.49755859375,
+        0.24609375
+      ],
+      "contentHeight": 198,
+      "transparentPixels": 1037526,
+      "id": "unit_Shooter_t09",
+      "group": "Units",
+      "tier": 9,
+      "resource": "Apocalypse/Units/unit_Shooter_t09",
+      "source": "art/production/units-v2/sprites/unit_Shooter_t09.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.15,
+      "pixelsPerUnit": 92.09302325581396
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "dbd208e48f499d951482d25b59acdd31412d79c66abece0ce04574ce0c4ac6c5",
+      "bytes": 271877,
+      "errors": [],
+      "bounds": [
+        473,
+        574,
+        545,
+        772
+      ],
+      "pivot": [
+        0.4970703125,
+        0.24609375
+      ],
+      "contentHeight": 198,
+      "transparentPixels": 1037339,
+      "id": "unit_Shooter_t10",
+      "group": "Units",
+      "tier": 10,
+      "resource": "Apocalypse/Units/unit_Shooter_t10",
+      "source": "art/production/units-v2/sprites/unit_Shooter_t10.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.2,
+      "pixelsPerUnit": 89.99999999999999
+    },
+    {
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "4c8c0db4e23031468b9006a1bd72040f1468d26c3b6ae86a8c2c2540491198c4",
+      "bytes": 2205354,
+      "errors": [],
+      "bounds": [
+        151,
+        21,
+        1401,
+        994
+      ],
+      "pivot": [
+        0.5052083333333334,
+        0.029296875
+      ],
+      "contentHeight": 973,
+      "transparentPixels": 932899,
+      "id": "unit_Vehicle_t01",
+      "group": "Units",
+      "tier": 1,
+      "resource": "Apocalypse/Units/unit_Vehicle_t01",
+      "source": "art/production/units-v2/sprites/unit_Vehicle_t01.png",
+      "runtimeVerified": false,
+      "worldHeight": 1.67,
+      "pixelsPerUnit": 582.6347305389222
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "f091bdf6b08272e5cd220bf3269bc0bd4fad81eba852c59b38f53f2979d00120",
+      "bytes": 266530,
+      "errors": [],
+      "bounds": [
+        422,
+        650,
+        602,
+        791
+      ],
+      "pivot": [
+        0.5,
+        0.2275390625
+      ],
+      "contentHeight": 141,
+      "transparentPixels": 1032657,
+      "id": "unit_Vehicle_t02",
+      "group": "Units",
+      "tier": 2,
+      "resource": "Apocalypse/Units/unit_Vehicle_t02",
+      "source": "art/production/units-v2/sprites/unit_Vehicle_t02.png",
+      "runtimeVerified": false,
+      "worldHeight": 1.79,
+      "pixelsPerUnit": 78.77094972067039
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "7551e194602b8f71dcdac657ec0d918272b0eb11448956954eae2a03c4f7b547",
+      "bytes": 267496,
+      "errors": [],
+      "bounds": [
+        420,
+        649,
+        604,
+        792
+      ],
+      "pivot": [
+        0.5,
+        0.2265625
+      ],
+      "contentHeight": 143,
+      "transparentPixels": 1032166,
+      "id": "unit_Vehicle_t03",
+      "group": "Units",
+      "tier": 3,
+      "resource": "Apocalypse/Units/unit_Vehicle_t03",
+      "source": "art/production/units-v2/sprites/unit_Vehicle_t03.png",
+      "runtimeVerified": false,
+      "worldHeight": 1.9100000000000001,
+      "pixelsPerUnit": 74.86910994764398
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "75ad644cc82779ac7df2b30bb9d30e628bc7fde315e3984111125f0b6a0cf259",
+      "bytes": 268025,
+      "errors": [],
+      "bounds": [
+        418,
+        649,
+        606,
+        793
+      ],
+      "pivot": [
+        0.5,
+        0.2255859375
+      ],
+      "contentHeight": 144,
+      "transparentPixels": 1031670,
+      "id": "unit_Vehicle_t04",
+      "group": "Units",
+      "tier": 4,
+      "resource": "Apocalypse/Units/unit_Vehicle_t04",
+      "source": "art/production/units-v2/sprites/unit_Vehicle_t04.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.0300000000000002,
+      "pixelsPerUnit": 70.935960591133
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "9d2d607eae3ffbe3668ca038061bddb1dd71aea6c0a6d5d472679ac57b8ca455",
+      "bytes": 271704,
+      "errors": [],
+      "bounds": [
+        416,
+        632,
+        608,
+        794
+      ],
+      "pivot": [
+        0.5,
+        0.224609375
+      ],
+      "contentHeight": 162,
+      "transparentPixels": 1030908,
+      "id": "unit_Vehicle_t05",
+      "group": "Units",
+      "tier": 5,
+      "resource": "Apocalypse/Units/unit_Vehicle_t05",
+      "source": "art/production/units-v2/sprites/unit_Vehicle_t05.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.15,
+      "pixelsPerUnit": 75.34883720930233
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "fda9dc7d4263489e1b760fcf79d60981c4167c598a35cf18ffa60759092d9e4c",
+      "bytes": 273312,
+      "errors": [],
+      "bounds": [
+        414,
+        632,
+        610,
+        795
+      ],
+      "pivot": [
+        0.5,
+        0.2236328125
+      ],
+      "contentHeight": 163,
+      "transparentPixels": 1030397,
+      "id": "unit_Vehicle_t06",
+      "group": "Units",
+      "tier": 6,
+      "resource": "Apocalypse/Units/unit_Vehicle_t06",
+      "source": "art/production/units-v2/sprites/unit_Vehicle_t06.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.27,
+      "pixelsPerUnit": 71.80616740088105
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "8cc0543cdc464f8e16cb703ed9a83723be22af58599baec09213e5038b746218",
+      "bytes": 276266,
+      "errors": [],
+      "bounds": [
+        411,
+        632,
+        613,
+        800
+      ],
+      "pivot": [
+        0.5,
+        0.21875
+      ],
+      "contentHeight": 168,
+      "transparentPixels": 1029134,
+      "id": "unit_Vehicle_t07",
+      "group": "Units",
+      "tier": 7,
+      "resource": "Apocalypse/Units/unit_Vehicle_t07",
+      "source": "art/production/units-v2/sprites/unit_Vehicle_t07.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.39,
+      "pixelsPerUnit": 70.29288702928869
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "d345defceccad9b82b6b28509155822a8ae8b59126b7b09a09e737adce6e0e3c",
+      "bytes": 276000,
+      "errors": [],
+      "bounds": [
+        409,
+        632,
+        615,
+        801
+      ],
+      "pivot": [
+        0.5,
+        0.2177734375
+      ],
+      "contentHeight": 169,
+      "transparentPixels": 1028634,
+      "id": "unit_Vehicle_t08",
+      "group": "Units",
+      "tier": 8,
+      "resource": "Apocalypse/Units/unit_Vehicle_t08",
+      "source": "art/production/units-v2/sprites/unit_Vehicle_t08.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.51,
+      "pixelsPerUnit": 67.33067729083666
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "6cae724a8954655beb5cfb50b80739dddf698d638274dc6870cb015efe57cf42",
+      "bytes": 277371,
+      "errors": [],
+      "bounds": [
+        407,
+        632,
+        617,
+        802
+      ],
+      "pivot": [
+        0.5,
+        0.216796875
+      ],
+      "contentHeight": 170,
+      "transparentPixels": 1028112,
+      "id": "unit_Vehicle_t09",
+      "group": "Units",
+      "tier": 9,
+      "resource": "Apocalypse/Units/unit_Vehicle_t09",
+      "source": "art/production/units-v2/sprites/unit_Vehicle_t09.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.63,
+      "pixelsPerUnit": 64.63878326996198
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "e7329697c9a7bf238f64943f8f74e0fd2982f6a8b4e1a97ae228617ed7d0c8dd",
+      "bytes": 277870,
+      "errors": [],
+      "bounds": [
+        405,
+        632,
+        619,
+        803
+      ],
+      "pivot": [
+        0.5,
+        0.2158203125
+      ],
+      "contentHeight": 171,
+      "transparentPixels": 1027553,
+      "id": "unit_Vehicle_t10",
+      "group": "Units",
+      "tier": 10,
+      "resource": "Apocalypse/Units/unit_Vehicle_t10",
+      "source": "art/production/units-v2/sprites/unit_Vehicle_t10.png",
+      "runtimeVerified": false,
+      "worldHeight": 2.75,
+      "pixelsPerUnit": 62.18181818181818
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "c84d74126ce140a6eb2605e4049a6272e421ca85d2a7af1b7ef54c920bec5b9d",
+      "bytes": 2861436,
+      "errors": [],
+      "bounds": [
+        139,
+        786,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1158,
+      "transparentPixels": 3176913,
+      "id": "BaseExterior_front_gate_t1",
+      "group": "Bases",
+      "tier": 1,
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t1",
+      "source": "art/production/s-pass/native/BaseExterior_front_gate_t1.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "9fd67b0c4212723216877213705907e5807003e8ba35494cc39a484a5e269003",
+      "bytes": 2835052,
+      "errors": [],
+      "bounds": [
+        139,
+        786,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1158,
+      "transparentPixels": 3178354,
+      "id": "BaseExterior_left_flank_t1",
+      "group": "Bases",
+      "tier": 1,
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t1",
+      "source": "art/production/s-pass/native/BaseExterior_left_flank_t1.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "0fbb867385e96361457e2047fc73622e76243d7cbbe50b656dad3d94cf2f420c",
+      "bytes": 2742866,
+      "errors": [],
+      "bounds": [
+        139,
+        786,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1158,
+      "transparentPixels": 3170950,
+      "id": "BaseExterior_rear_service_t1",
+      "group": "Bases",
+      "tier": 1,
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t1",
+      "source": "art/production/s-pass/native/BaseExterior_rear_service_t1.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "092a49af80a7b99d01501ca2481bc922025160ebcacb6f731d420ddf90e6d954",
+      "bytes": 2889440,
+      "errors": [],
+      "bounds": [
+        139,
+        780,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1164,
+      "transparentPixels": 3160516,
+      "id": "BaseExterior_front_gate_t2",
+      "group": "Bases",
+      "tier": 2,
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t2",
+      "source": "art/production/s-pass/native/BaseExterior_front_gate_t2.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "471bfca3a267c11568cad9c8f0272e2618b8775f6a60c4d227af8d1e418981e3",
+      "bytes": 2852133,
+      "errors": [],
+      "bounds": [
+        139,
+        780,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1164,
+      "transparentPixels": 3161950,
+      "id": "BaseExterior_left_flank_t2",
+      "group": "Bases",
+      "tier": 2,
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t2",
+      "source": "art/production/s-pass/native/BaseExterior_left_flank_t2.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "81650f8844d918aff0559f9d5df7488a7432e2de380873ec874f5486b7e0bf88",
+      "bytes": 2758625,
+      "errors": [],
+      "bounds": [
+        139,
+        780,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1164,
+      "transparentPixels": 3155319,
+      "id": "BaseExterior_rear_service_t2",
+      "group": "Bases",
+      "tier": 2,
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t2",
+      "source": "art/production/s-pass/native/BaseExterior_rear_service_t2.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "63c74bc1cfd746a07c57a26ac68636dca1998c695a41715c0945a7b996ef0e6a",
+      "bytes": 2942438,
+      "errors": [],
+      "bounds": [
+        139,
+        722,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1222,
+      "transparentPixels": 3123616,
+      "id": "BaseExterior_front_gate_t3",
+      "group": "Bases",
+      "tier": 3,
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t3",
+      "source": "art/production/s-pass/native/BaseExterior_front_gate_t3.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "fcb980b7db4bd679074b8839defa1790034a8e5bfbbe420f3f97311db62b4162",
+      "bytes": 2932996,
+      "errors": [],
+      "bounds": [
+        139,
+        722,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1222,
+      "transparentPixels": 3125465,
+      "id": "BaseExterior_left_flank_t3",
+      "group": "Bases",
+      "tier": 3,
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t3",
+      "source": "art/production/s-pass/native/BaseExterior_left_flank_t3.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "c46f028d777a8ead6480eb452f850bb8a500635c4ad44eff82b320c7f1a66f20",
+      "bytes": 2775227,
+      "errors": [],
+      "bounds": [
+        139,
+        775,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1169,
+      "transparentPixels": 3133145,
+      "id": "BaseExterior_rear_service_t3",
+      "group": "Bases",
+      "tier": 3,
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t3",
+      "source": "art/production/s-pass/native/BaseExterior_rear_service_t3.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "a968b8dd5e526bd44e7720fa8909682a0166526154957799e1b2c26ba74586a9",
+      "bytes": 2944717,
+      "errors": [],
+      "bounds": [
+        139,
+        679,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1265,
+      "transparentPixels": 3099131,
+      "id": "BaseExterior_front_gate_t4",
+      "group": "Bases",
+      "tier": 4,
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t4",
+      "source": "art/production/s-pass/native/BaseExterior_front_gate_t4.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "acb2b81144a670e8018c193c4c01a97ce7953b73c3322daf18166228a1f42e73",
+      "bytes": 2947319,
+      "errors": [],
+      "bounds": [
+        139,
+        679,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1265,
+      "transparentPixels": 3100072,
+      "id": "BaseExterior_left_flank_t4",
+      "group": "Bases",
+      "tier": 4,
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t4",
+      "source": "art/production/s-pass/native/BaseExterior_left_flank_t4.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "d8aad745e6667dfa6e28dd70299bdfed4fffac15bec9b08348cb1f46755f38ed",
+      "bytes": 2830458,
+      "errors": [],
+      "bounds": [
+        139,
+        770,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1174,
+      "transparentPixels": 3078199,
+      "id": "BaseExterior_rear_service_t4",
+      "group": "Bases",
+      "tier": 4,
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t4",
+      "source": "art/production/s-pass/native/BaseExterior_rear_service_t4.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "3e0466fb3dda8915f76fc7d9d206fe7e7b8e7c7165ce63e37dd768fc2ec49871",
+      "bytes": 2959599,
+      "errors": [],
+      "bounds": [
+        139,
+        660,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1284,
+      "transparentPixels": 3080703,
+      "id": "BaseExterior_front_gate_t5",
+      "group": "Bases",
+      "tier": 5,
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t5",
+      "source": "art/production/s-pass/native/BaseExterior_front_gate_t5.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "28d00456114b32e0ceee920acd3fd8a622228150bdcc2989f7ab1290e26c0e40",
+      "bytes": 2948701,
+      "errors": [],
+      "bounds": [
+        139,
+        660,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1284,
+      "transparentPixels": 3081564,
+      "id": "BaseExterior_left_flank_t5",
+      "group": "Bases",
+      "tier": 5,
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t5",
+      "source": "art/production/s-pass/native/BaseExterior_left_flank_t5.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "e032f7bf367ed29c6e70d819049160b777a250b3c086071ceadb8dddbaf0a56e",
+      "bytes": 2912826,
+      "errors": [],
+      "bounds": [
+        139,
+        765,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1179,
+      "transparentPixels": 3057299,
+      "id": "BaseExterior_rear_service_t5",
+      "group": "Bases",
+      "tier": 5,
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t5",
+      "source": "art/production/s-pass/native/BaseExterior_rear_service_t5.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "50b8aee6dfd0cbfe4fcc0b480bcc420bd575f53fe084f1a8aa71b74a62776ef5",
+      "bytes": 2960703,
+      "errors": [],
+      "bounds": [
+        139,
+        640,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1304,
+      "transparentPixels": 3063240,
+      "id": "BaseExterior_front_gate_t6",
+      "group": "Bases",
+      "tier": 6,
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t6",
+      "source": "art/production/s-pass/native/BaseExterior_front_gate_t6.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "0a51adc7ce46ec24517a6263bb395d9f7035edc454d1c9ca2a8e1e84f4d061c6",
+      "bytes": 2989048,
+      "errors": [],
+      "bounds": [
+        139,
+        641,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1303,
+      "transparentPixels": 3063896,
+      "id": "BaseExterior_left_flank_t6",
+      "group": "Bases",
+      "tier": 6,
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t6",
+      "source": "art/production/s-pass/native/BaseExterior_left_flank_t6.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "fa88eda92eefe418b6653e914fe9bd30a46475e3c0126f1aa8243279d432b9cc",
+      "bytes": 2926530,
+      "errors": [],
+      "bounds": [
+        139,
+        751,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1193,
+      "transparentPixels": 3039366,
+      "id": "BaseExterior_rear_service_t6",
+      "group": "Bases",
+      "tier": 6,
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t6",
+      "source": "art/production/s-pass/native/BaseExterior_rear_service_t6.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "55ef83e92cef3cef2f4f4b833e1322d2d2bd8ef60a937e61e2d8fd94d7d1ac4d",
+      "bytes": 2969002,
+      "errors": [],
+      "bounds": [
+        139,
+        621,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1323,
+      "transparentPixels": 3046842,
+      "id": "BaseExterior_front_gate_t7",
+      "group": "Bases",
+      "tier": 7,
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t7",
+      "source": "art/production/s-pass/native/BaseExterior_front_gate_t7.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "b3f41fd42e8bf49889cdee1539070eb278457e653e8e4d270b54337f05544600",
+      "bytes": 2999219,
+      "errors": [],
+      "bounds": [
+        139,
+        621,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1323,
+      "transparentPixels": 3047487,
+      "id": "BaseExterior_left_flank_t7",
+      "group": "Bases",
+      "tier": 7,
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t7",
+      "source": "art/production/s-pass/native/BaseExterior_left_flank_t7.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "160a2f39131d3db0edde48dcec8b52b6f08dd14ea2522e0a6cce4a5588d3574a",
+      "bytes": 2937806,
+      "errors": [],
+      "bounds": [
+        139,
+        732,
+        1909,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1212,
+      "transparentPixels": 3022031,
+      "id": "BaseExterior_rear_service_t7",
+      "group": "Bases",
+      "tier": 7,
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t7",
+      "source": "art/production/s-pass/native/BaseExterior_rear_service_t7.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "c60d2a1e0ba09131e562fd47d8f9621facc66b4a6d7eb0188880e6a391e32860",
+      "bytes": 2970828,
+      "errors": [],
+      "bounds": [
+        145,
+        602,
+        1903,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1342,
+      "transparentPixels": 2995877,
+      "id": "BaseExterior_front_gate_t8",
+      "group": "Bases",
+      "tier": 8,
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t8",
+      "source": "art/production/s-pass/native/BaseExterior_front_gate_t8.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "587f991139e562c7f48a0f93dc964ef06b81ab64b294d459537dce9e98325b8e",
+      "bytes": 3028909,
+      "errors": [],
+      "bounds": [
+        145,
+        602,
+        1903,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1342,
+      "transparentPixels": 2996624,
+      "id": "BaseExterior_left_flank_t8",
+      "group": "Bases",
+      "tier": 8,
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t8",
+      "source": "art/production/s-pass/native/BaseExterior_left_flank_t8.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "45aff5c35e1d2d0bc74a2758026d86ad2b98dc24e55905c7ed9301dca94bfaee",
+      "bytes": 2952986,
+      "errors": [],
+      "bounds": [
+        145,
+        713,
+        1903,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1231,
+      "transparentPixels": 2963276,
+      "id": "BaseExterior_rear_service_t8",
+      "group": "Bases",
+      "tier": 8,
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t8",
+      "source": "art/production/s-pass/native/BaseExterior_rear_service_t8.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "a72b0444116d9dc6ef0b21f9b4f9744e07f007e43ab45735c33c76f8554ded26",
+      "bytes": 3065752,
+      "errors": [],
+      "bounds": [
+        145,
+        481,
+        1903,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1463,
+      "transparentPixels": 2948001,
+      "id": "BaseExterior_front_gate_t9",
+      "group": "Bases",
+      "tier": 9,
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t9",
+      "source": "art/production/s-pass/native/BaseExterior_front_gate_t9.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "1afed2246cdff6e5e17a5615b57eedbd2d26a3eae2cec991ebb9aaf3949e58a6",
+      "bytes": 3117952,
+      "errors": [],
+      "bounds": [
+        145,
+        481,
+        1903,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1463,
+      "transparentPixels": 2948591,
+      "id": "BaseExterior_left_flank_t9",
+      "group": "Bases",
+      "tier": 9,
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t9",
+      "source": "art/production/s-pass/native/BaseExterior_left_flank_t9.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "763d33c68e991fcf3bfa8493d941ef30f792e73db06b081891fb2bb9d05b2663",
+      "bytes": 3057596,
+      "errors": [],
+      "bounds": [
+        145,
+        592,
+        1903,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1352,
+      "transparentPixels": 2919281,
+      "id": "BaseExterior_rear_service_t9",
+      "group": "Bases",
+      "tier": 9,
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t9",
+      "source": "art/production/s-pass/native/BaseExterior_rear_service_t9.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "bd1300a094c2d19d95ed25ac112d560d3f906b170c968600f155dece7a326c4f",
+      "bytes": 3153350,
+      "errors": [],
+      "bounds": [
+        145,
+        462,
+        1903,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1482,
+      "transparentPixels": 2891970,
+      "id": "BaseExterior_front_gate_t10",
+      "group": "Bases",
+      "tier": 10,
+      "resource": "Apocalypse/Bases/BaseExterior_front_gate_t10",
+      "source": "art/production/s-pass/native/BaseExterior_front_gate_t10.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "b55727bfd2dc22e6a3e619e2faa60c971354e122948403f4d42743e930d42854",
+      "bytes": 3201814,
+      "errors": [],
+      "bounds": [
+        145,
+        462,
+        1903,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1482,
+      "transparentPixels": 2891845,
+      "id": "BaseExterior_left_flank_t10",
+      "group": "Bases",
+      "tier": 10,
+      "resource": "Apocalypse/Bases/BaseExterior_left_flank_t10",
+      "source": "art/production/s-pass/native/BaseExterior_left_flank_t10.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA",
+      "sha256": "c04f36a438d185d05bd1d7eb1a7c5d5a11bcd9b1313a375d8785f4cfc55a10a7",
+      "bytes": 3115730,
+      "errors": [],
+      "bounds": [
+        145,
+        544,
+        1903,
+        1944
+      ],
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "contentHeight": 1400,
+      "transparentPixels": 2869837,
+      "id": "BaseExterior_rear_service_t10",
+      "group": "Bases",
+      "tier": 10,
+      "resource": "Apocalypse/Bases/BaseExterior_rear_service_t10",
+      "source": "art/production/s-pass/native/BaseExterior_rear_service_t10.png",
+      "runtimeVerified": false,
+      "pixelsPerUnit": 224.0,
+      "qualityStatus": "candidate-not-S-approved"
+    }
+  ]
+}

@@ -70,6 +70,13 @@ Nur Batchmodus, kein interaktives Editorfenster. Ausgaben unter
 benötigt einen eigenen lizenzierten Runner. Signierung und Store-Veröffentlichung werden
 nicht eingerichtet; Android ist eine Development-APK, iOS ein Xcode-Export.
 
+Für den browserfähigen Start wird zusätzlich das Unity-WebGL-Ziel `ApocalypsePWA`
+verwendet. Die PWA kann auf PC, Android und iPhone über HTTPS im Browser geöffnet
+und installiert werden. Die VPS-/DNS-/Nakama-Topologie und der sichere Web-Release-
+Upload sind in [WEB_PWA_HOSTING.md](docs/WEB_PWA_HOSTING.md) dokumentiert. Einen
+fertigen Unity-WebGL-Ordner prüft und hasht `./scripts/prepare_web_release.ps1`,
+bevor er nach `/srv/gustavosgame/web` übertragen wird.
+
 ## Altbackend
 
 `GAME_DB` ist Pflicht und muss bewusst auf eine separate DB außerhalb des Checkouts

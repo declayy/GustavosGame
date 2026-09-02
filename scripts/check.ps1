@@ -11,6 +11,10 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Legacy .NET build failed.' }
     & dotnet test 'tests/Legacy/Legacy.Tests.csproj' --no-restore --configuration Release --nologo
     if ($LASTEXITCODE -ne 0) { throw 'Legacy .NET tests failed.' }
+    & (Join-Path $repo 'scripts/tests/test_web_pwa.ps1')
+    if ($LASTEXITCODE -ne 0) { throw 'Web/PWA template checks failed.' }
+    & $Python (Join-Path $repo 'scripts/building_quality_audit.py')
+    if ($LASTEXITCODE -ne 0) { throw 'Building quality audit failed.' }
     & dotnet run --project 'Codebereich/Client/Assets/Tests/Core/ClientCoreTests.csproj' --nologo
     if ($LASTEXITCODE -ne 0) { throw 'Client helper tests failed.' }
     & $Python -m unittest discover -s scripts/tests -v

@@ -167,7 +167,10 @@ namespace GustavosGame.Client
         {
             string key = "u_" + cls + "_" + tier;
             if (_cache.TryGetValue(key, out var cached)) return cached;
-            var ov = Sprite("unit_" + cls); if (ov != null) { _cache[key] = ov; return ov; }
+            var ov = ApocalypseArt.Load(VisualAssetRules.UnitPath(cls, tier))
+                  ?? Sprite("unit_" + cls + "_t" + VisualAssetRules.ClampTier(tier))
+                  ?? Sprite("unit_" + cls);
+            if (ov != null) { _cache[key] = ov; return ov; }
             var px = NewCanvas();
             Color acc = ClassColor(cls);
             FrameBadge(px, acc);
@@ -181,7 +184,9 @@ namespace GustavosGame.Client
         {
             string key = "e_" + (isBase ? "b" : "z") + "_" + level;
             if (_cache.TryGetValue(key, out var cached)) return cached;
-            var ov = Sprite(isBase ? "enemy_base" : "enemy_zombie"); if (ov != null) { _cache[key] = ov; return ov; }
+            var ov = ApocalypseArt.Load(VisualAssetRules.EnemyPath(level, isBase))
+                  ?? Sprite(isBase ? "enemy_base" : "enemy_zombie");
+            if (ov != null) { _cache[key] = ov; return ov; }
             var px = NewCanvas();
             Color acc = isBase ? new Color(0.86f, 0.34f, 0.24f) : new Color(0.62f, 0.82f, 0.28f);   // Basis=Rot, Nest=Toxic-Grün
             FrameBadge(px, acc);
@@ -211,7 +216,9 @@ namespace GustavosGame.Client
         {
             string key = "h_" + id;
             if (_cache.TryGetValue(key, out var cached)) return cached;
-            var ov = Sprite("hero_" + id); if (ov != null) { _cache[key] = ov; return ov; }
+            var ov = ApocalypseArt.Load("Apocalypse/Champions/Champion_" + id + "_portrait")
+                  ?? Sprite("hero_" + id);
+            if (ov != null) { _cache[key] = ov; return ov; }
             int seed = 17; foreach (char c in id) seed = seed * 31 + c;
             var rng = new System.Random(seed);
             var px = NewCanvas();

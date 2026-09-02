@@ -53,6 +53,7 @@ internal static class Program
         restarted.Complete(); Check(journalText == "" && restarted.Pending == null, "confirmed response clears persisted mutation");
         Console.WriteLine(passed + " client core checks passed (no Unity runtime). ");
         SyntaxChecks.Run();
+        VisualRulesChecks.Run();
     }
 }
 #endif

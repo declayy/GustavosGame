@@ -1,0 +1,141 @@
+{
+  "checkedAt": "2026-08-27T23:01:54.842504+00:00",
+  "status": "file-checks-passed",
+  "runtimeReady": false,
+  "checks": [
+    "valid PNG files",
+    "1254x1254 RGB; no alpha",
+    "unique selected image hashes",
+    "prompt/provenance files exist",
+    "HTML image order matches manifest",
+    "HTML local links exist",
+    "10 tiers map exactly to levels1-30",
+    "tier10 identical to approved v4",
+    "tiers6-10 identical to v5 selection"
+  ],
+  "files": [
+    {
+      "file": "Headquarters_t1_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "a1d3c14ebece2d3e2776e88751899100fb3bffb79e769070dda925e890d0a691",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t2_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "452aa2cbbc8e9fc3207002df41deca1605267c0e68b21a7562300c0e418c1d2c",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t3_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "862b3782593ffadc90fd9b04367666c64a7f82c6a8dcb58442c2decfb6acb8a1",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t4_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "48366cc289149a2c4dd1601a6ddcb3a38a551e70b5dd44909c3e3040c2889ebd",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t5_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "61260cbdb688a5e1e648873d1baac62c4b2f43924c9996ccf9db5af31709f593",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t6_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "34fc55503d16ed015a7512895ce47d51366b5101b6dc4c601691a159494d226d",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t7_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "bf2127ab2cd3248a477b6878230d8b0b6e54e20cd37b0ca5dbb7b456508d04ab",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t8_concept_v2.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "34f5d970cbaa90101a59d525d33575b07b9d0fff7bda4ff1636833cc394dd37e",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t9_concept_v2.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "ecb48bbc95a2d11208a029f522546e846e5ce06858b60234cba895065f69ffa9",
+      "hasAlpha": false
+    },
+    {
+      "file": "Headquarters_t10_concept.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "86ed5a99e137f0c8022a5831802933218c3ba9c54af2f9a333e765b163a87157",
+      "hasAlpha": false
+    }
+  ],
+  "notVerified": [
+    "Unity runtime",
+    "mobile device",
+    "exact camera/ground alignment",
+    "world scale",
+    "user visual approval",
+    "transparent sprite export"
+  ],
+  "previewVerification": {
+    "method": "Chrome headless with isolated profile; screenshot visually inspected",
+    "screenshot": "comparison-preview.png",
+    "viewport": [
+      1440,
+      1300
+    ],
+    "result": "all selected images and labels visible, no overlap observed",
+    "sliderTest": "Node VM: initial224px, input128px, input352px passed"
+  },
+  "profileVerification": {
+    "profiles": 14,
+    "tierRows": 140,
+    "metadata": "footprint, maxLevel, multiple, unlockHq compared with config.ts"
+  }
+}

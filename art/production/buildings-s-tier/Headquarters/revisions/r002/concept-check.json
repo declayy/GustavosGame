@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "status": "complete-concept-progression-native-production-pending",
+  "building": "Headquarters",
+  "revision": "r002",
+  "describedTiers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "generatedConceptTiers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "artDirectionApproved": true,
+  "artDirectionApproval": "User: Ja ich glaube das ist okay (2026-08-29); interpreted as approval of direction, not deployable files.",
+  "runtimeVerified": false,
+  "nativeGuides": {
+    "count": 10,
+    "source": "Headquarters_progression_r002.blend",
+    "sourceSha256": "bd6bf6958710f7ddcc6c4dca4c3bf57a65c7567d87adc2b30aa142fd8879071b",
+    "maxProjectionErrorPixels": 0.00020142613414009247
+  },
+  "concepts": [
+    {
+      "tier": 1,
+      "file": "Headquarters_t1_concept.png",
+      "sha256": "f5003a6ab19ed95b0c004f5b04686cf28111aefcf41f1c59e424e241f9f15d82",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "tier": 2,
+      "file": "Headquarters_t2_concept.png",
+      "sha256": "b36ae0532873b1010b89da53afc3875905c8da0cd514bb4dfc56cf0c0bd870a6",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "tier": 3,
+      "file": "Headquarters_t3_concept.png",
+      "sha256": "36b3986738805d02a6b3fc7a6a935c1ad075baf34b2bbee298839568dae57de2",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "tier": 4,
+      "file": "Headquarters_t4_concept.png",
+      "sha256": "a50d7af030af493cbe57b041fd21d257528ac064dc9c0badf064545423567655",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "tier": 5,
+      "file": "Headquarters_t5_concept.png",
+      "sha256": "4568ea5674ad475f41fbc105324938eb161e1925c4a89d383653aa7d9aa4ea84",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "tier": 6,
+      "file": "Headquarters_t6_concept.png",
+      "sha256": "d69ac76f8b71631eff5de2ad350f58ee7544631bf6af3ffcb333b40b6a588a46",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "tier": 7,
+      "file": "Headquarters_t7_concept.png",
+      "sha256": "f3512e9ed98d352bd772abfb833bd019292c35714fef8f23a5b8adeae767ddbc",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "tier": 8,
+      "file": "Headquarters_t8_concept.png",
+      "sha256": "cb306cdf777de8cb8c777f17798ac30b34b2e042addb04d7e611d0f5f7f77ef0",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "tier": 9,
+      "file": "Headquarters_t9_concept.png",
+      "sha256": "98e259a8fae89d179b1b995c55598643f0be6dedb2b957884a32bedac1843eaa",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "tier": 10,
+      "file": "Headquarters_t10_concept.png",
+      "sha256": "0a9d8d72bda1236360d76c336806f351116a09690043748a4f32a0c4497a9867",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    }
+  ],
+  "rejectedIterations": [
+    {
+      "file": "Headquarters_t5_concept-r1.png",
+      "sha256": "7d3633f7392ac11bb7553ad5321ba2d0012d95cda4ac6f339e4517b70133ff1e",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "Headquarters_t7_concept-r1.png",
+      "sha256": "5a8852d3e6359b7c144fd110f4a21b2092b132653748d146116a9aa8bce1b879",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "prompts": {
+    "prompt-t1.txt": "0cd47bad65bef1beaea97ba70aac2e39f49e88db8dde68c6e68e0b1654b12c96",
+    "prompt-t10.txt": "9b68d521199563c3c30a3e42daf56e0624a13b075a7881f74377dca2fa6e2215",
+    "prompt-t2.txt": "f92ef889c873fcb4417516ae9217e2a704b105f106099c6038cdf66b2b32e00a",
+    "prompt-t3.txt": "cc590718fade9e8464caf4c868cff56c2a641c59e6c365807ec6f864e9509fb1",
+    "prompt-t4.txt": "e5d92d680ca7502e48365431ea667e84c00741ff200c2ea8b651145ae5e556ad",
+    "prompt-t5-correction.txt": "d7bc322343fea9384d161e2bcee02ee446618a41493e9ad2828ecf03d716a8c9",
+    "prompt-t5.txt": "069457e06c9d26e6a185ce0132ec60df068fa8b5378563a38f0770fed822a5da",
+    "prompt-t6.txt": "34033e0130652e16727854231f59dcd1bd85d430ffd2f575cc8dca7ad9d85b2b",
+    "prompt-t7-correction.txt": "e2a7e15be4bcbf8939cb4189b1c9aef79ad7a92865936a63900775d3c66c14a7",
+    "prompt-t7.txt": "151c456057e50ccad54c9a8400b3db6310d29d2ef0aca65ed6fd680a8b2c1bc3",
+    "prompt-t8.txt": "5829f7d76c8fd9a133a71cdbb73343a53cc440454bb162c7854c1189c65c72f2",
+    "prompt-t9.txt": "b8063a23d588766e71c7bf20d8214b790a3e630f9de0273c197ecb2b8e81d9fb"
+  },
+  "activeHQFilesUnchanged": 20,
+  "openGates": [
+    "Generated concepts are 1254x1254 RGB and not deployable RGBA sprites.",
+    "Generated concepts do not inherit the native guides camera certification or world-scale proof.",
+    "Native final geometry/material pass is pending.",
+    "User art approval and runtime review are pending."
+  ]
+}

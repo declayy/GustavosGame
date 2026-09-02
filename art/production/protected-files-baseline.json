@@ -1,0 +1,14 @@
+{
+  "Codebereich\\Client\\Assets\\Scripts\\Net\\Dtos.cs": "e840f54809e58fe1c6f73cdb0713b63ba3b2cdfb81e875e79ac17d4721ef426f",
+  "Codebereich\\Client\\Assets\\Scripts\\Net\\GameApi.cs": "7a3e2c3176216da6079db47e95224662b6ba87cab426805d270b3aab34ab290f",
+  "Codebereich\\Client\\Assets\\Scripts\\Net\\NakamaConnectionSettings.cs": "2b0e76f3f8fa32edbbe9cf9e267e154588ffa8a876847841b91df3a5f7813f11",
+  "Codebereich\\Client\\Assets\\Scripts\\Net\\NakamaGameService.cs": "5bd9a3a2a5d317d95139ba1fa817e44f99434a56ce07cadc9d4e86188cd2857a",
+  "Codebereich\\Client\\Assets\\Scripts\\Net\\Core\\ClientLogic.cs": "11333b3057cad70c5582381334d08e77b405a17166ca7a6b60628bb65b7ca96a",
+  "Codebereich\\GustavosGame.Nakama\\config.ts": "6b9a6aef04406609432d9e440c999461cb74fee6a3b0e95398a3614fabb27359",
+  "Codebereich\\GustavosGame.Nakama\\groups.ts": "c672890bb109b607cb7ddfa0f7f712ec24d1ee07aa38bc0b595742775e83f347",
+  "Codebereich\\GustavosGame.Nakama\\main.ts": "f2b53b19f2e46a6d4d3108c72d1a6041181771071cf9dbf496f4293353eaed37",
+  "Codebereich\\GustavosGame.Nakama\\rpcs.ts": "1443595d871e5dab89ae4e5e34c7ce2f6da57b5e58acd84babb4426a9cedfa08",
+  "Codebereich\\GustavosGame.Nakama\\state.ts": "0bfb43839691e1d9d6820d4f5dc77429708e73c967c67b3d050d7f9532e82087",
+  "Codebereich\\GustavosGame.Nakama\\storage.ts": "d55f5bdf0ea4bcd302df046065c59a221f6241b924389258f0bebeaeefcf3906",
+  "Codebereich\\GustavosGame.Nakama\\world.ts": "36ff0260671299f0eea9fa1ab1560fc385b95d986cce1bb2572c8ec4cac9c7e4"
+}

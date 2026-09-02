@@ -1,0 +1,1879 @@
+{
+  "schema": 1,
+  "expected": 170,
+  "present": 170,
+  "runtimeVerified": false,
+  "status": "file-checks-passed",
+  "assets": [
+    {
+      "tier": 1,
+      "id": "Barracks_t1",
+      "resource": "Apocalypse/Buildings/Barracks_t1",
+      "sha256": "55b54e9760fa63aea62721fae8600e083a1fb463cfed448ab34093a8b5158f47",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Embassy_t1",
+      "resource": "Apocalypse/Buildings/Embassy_t1",
+      "sha256": "778c90f5c7b63f220093565dd4741c6a0f5f4f8dac92aa4259532645261a7df2",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Farm_t1",
+      "resource": "Apocalypse/Buildings/Farm_t1",
+      "sha256": "1dcbff9b315f95fde54d035292f6d35083f70faa8ca3171d15c1174c04709937",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Headquarters_t1",
+      "resource": "Apocalypse/Buildings/Headquarters_t1",
+      "sha256": "9f8df0b76c4d2ecdff2d9fb405255c8d55f1f2394f142c0b27b94490d7e3dd6e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Hospital_t1",
+      "resource": "Apocalypse/Buildings/Hospital_t1",
+      "sha256": "916f7e32f0065ac82ad3c5e041e473a7a293ced319f1bf60483777f9a71344fe",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "House_t1",
+      "resource": "Apocalypse/Buildings/House_t1",
+      "sha256": "aa39dee5d4f52d460edab708c2b7a4830b4841af16631a6abf10c19c69d6aee6",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Refinery_t1",
+      "resource": "Apocalypse/Buildings/Refinery_t1",
+      "sha256": "f8f88f68566cfcf7a2f2d3039889bb6c9cd184245debc24bc3557f60553ba59f",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "ResearchLab_t1",
+      "resource": "Apocalypse/Buildings/ResearchLab_t1",
+      "sha256": "ef19b465ab3db48d6e1924dcb31fb887245132356c35f53ef5303e3da518d91f",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Sawmill_t1",
+      "resource": "Apocalypse/Buildings/Sawmill_t1",
+      "sha256": "6001c87f64f5ac30058e04d8ab0a3a3b7427bb33cf0eaa45efa27e4e795ee1d5",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "ShootingRange_t1",
+      "resource": "Apocalypse/Buildings/ShootingRange_t1",
+      "sha256": "53705eaf693fcc714c587a388d1a9c327f623062f32d0c1265266dc772c93d20",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "SteelMill_t1",
+      "resource": "Apocalypse/Buildings/SteelMill_t1",
+      "sha256": "49eb41404b06c551cc23d804817255549910c1c040177f085aa62bf640a37b2f",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "VehicleDepot_t1",
+      "resource": "Apocalypse/Buildings/VehicleDepot_t1",
+      "sha256": "b45cb373c6c1476da3fa8bae35c25e95bbfa73456a09039353426654d1298117",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Wall_corner_t1",
+      "resource": "Apocalypse/Buildings/Wall_corner_t1",
+      "sha256": "f9c6cbd75634e86c827f997033513909a94f5bd38d7414c8ad52dd114aef3e93",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Wall_gate_t1",
+      "resource": "Apocalypse/Buildings/Wall_gate_t1",
+      "sha256": "b98d488f67b4a013c419093221782e8aadf5a4837f9cf9b24521906d3bca3feb",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Wall_straight_t1",
+      "resource": "Apocalypse/Buildings/Wall_straight_t1",
+      "sha256": "3483fa05e9c4a6b0f63f3f5634971fdfb6da28292b8e2181f0a58f77759c4223",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Wall_tower_t1",
+      "resource": "Apocalypse/Buildings/Wall_tower_t1",
+      "sha256": "578757034f2c7d23a7f7f4002678991dea50972854451abe7ba90aec1743fc85",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 1,
+      "id": "Warehouse_t1",
+      "resource": "Apocalypse/Buildings/Warehouse_t1",
+      "sha256": "18a21b516040d503432ba0c244a86f72c220f943da6b1444c517069cc223c3ca",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Barracks_t2",
+      "resource": "Apocalypse/Buildings/Barracks_t2",
+      "sha256": "2e867602e539f7d1d468a21086108847b5be8b57a3dff1a28c58b1185860f877",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Embassy_t2",
+      "resource": "Apocalypse/Buildings/Embassy_t2",
+      "sha256": "4e8df7398120d41a7e92dc2be514c8a257b319a5115d0136766ec75e5a2a61b5",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Farm_t2",
+      "resource": "Apocalypse/Buildings/Farm_t2",
+      "sha256": "1bbabc53efac3403e0123c4d9a4ba379d66147dd0c538ec8c7619288811171c5",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Headquarters_t2",
+      "resource": "Apocalypse/Buildings/Headquarters_t2",
+      "sha256": "ca96ad84a912c9bfc5f1729d29dd39183ee1d650857933b829dd6c0e4600b496",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Hospital_t2",
+      "resource": "Apocalypse/Buildings/Hospital_t2",
+      "sha256": "83f1bd0f25d55e398cc068ee87d9e5cb040cc19592f013bee800299e0e428752",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "House_t2",
+      "resource": "Apocalypse/Buildings/House_t2",
+      "sha256": "69f406263ffb95effbb9858c6dfa2c51b9fd26171bf0c138e9d9bb9fdf0a1d65",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Refinery_t2",
+      "resource": "Apocalypse/Buildings/Refinery_t2",
+      "sha256": "c7fdc7ab25026c53034d05ab7188fba3b8aedd2db7baa00e08ef09d4231020f2",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "ResearchLab_t2",
+      "resource": "Apocalypse/Buildings/ResearchLab_t2",
+      "sha256": "f294c221d90c4657a87742210c0c743dfe305f465687edabb4296d8dd3733c05",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Sawmill_t2",
+      "resource": "Apocalypse/Buildings/Sawmill_t2",
+      "sha256": "f689e3da0878306f06dab541e7bec3e8590e6db8c7e36b76d77233021b36e8f2",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "ShootingRange_t2",
+      "resource": "Apocalypse/Buildings/ShootingRange_t2",
+      "sha256": "4c9261dc1f58ed321dfbe963fd09db3bc76c0a43f0f3b059b435e8dace34434c",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "SteelMill_t2",
+      "resource": "Apocalypse/Buildings/SteelMill_t2",
+      "sha256": "65026d5e0335d4db721dd28125a89ca5b0f58072f3f96cf95f30d8e5c25d92f8",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "VehicleDepot_t2",
+      "resource": "Apocalypse/Buildings/VehicleDepot_t2",
+      "sha256": "8c78db37cb6fcae19256aa4b46fa5cca516e3878e3add345f0d52196a4363862",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Wall_corner_t2",
+      "resource": "Apocalypse/Buildings/Wall_corner_t2",
+      "sha256": "bcd3a295980d713ef262e94779ee14dcba180e122be01d1b246d72f03d45e949",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Wall_gate_t2",
+      "resource": "Apocalypse/Buildings/Wall_gate_t2",
+      "sha256": "8e714aad0f66f6711984f0d7fae8be4e88e9a8b34ac0ca70cbcc79b504615b94",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Wall_straight_t2",
+      "resource": "Apocalypse/Buildings/Wall_straight_t2",
+      "sha256": "383dd431b98173bf474d7376cead70f1980247afb26f3d5903407d9ef1dd10b0",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Wall_tower_t2",
+      "resource": "Apocalypse/Buildings/Wall_tower_t2",
+      "sha256": "f653809994307c7ef91c0284634bc27f2f11c2c77296b40c3d43c974c4fc3e4a",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 2,
+      "id": "Warehouse_t2",
+      "resource": "Apocalypse/Buildings/Warehouse_t2",
+      "sha256": "11e558434901a14c25d6e4adb4a3cf0adea5a46548fcfa7da80230c86772d2b9",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Barracks_t3",
+      "resource": "Apocalypse/Buildings/Barracks_t3",
+      "sha256": "d2a5344edb61088bf2d8a9ac860f9018a3ca063988484a2e512074fdb996d3a1",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Embassy_t3",
+      "resource": "Apocalypse/Buildings/Embassy_t3",
+      "sha256": "16af01ca96d7b39a9fab64b79ae39aa5e2fe5ea7d2b439d198cb39b34cf15f20",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Farm_t3",
+      "resource": "Apocalypse/Buildings/Farm_t3",
+      "sha256": "ea7243b02c5df1e27ae460731035d83d283dfff81d93f9cb08eda4bcaa7cd715",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Headquarters_t3",
+      "resource": "Apocalypse/Buildings/Headquarters_t3",
+      "sha256": "f4616283ae2b0dde335cf25b69e4c47f4628f0e6bd4d6a926291a8386ef1ab5c",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Hospital_t3",
+      "resource": "Apocalypse/Buildings/Hospital_t3",
+      "sha256": "86a4bf2f66a1d524b7688ead4a6f0abf8c974d18b08815abefc3454ece6ed97e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "House_t3",
+      "resource": "Apocalypse/Buildings/House_t3",
+      "sha256": "2f09fcc7badf0e9e44fbbfbac01a4823ef9c9ae6f32b4e1d5fe56ca5197b662a",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Refinery_t3",
+      "resource": "Apocalypse/Buildings/Refinery_t3",
+      "sha256": "67acc51b5270874972ccf50943064b45a86b64ae9fa5669c15e207b194bbd42f",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "ResearchLab_t3",
+      "resource": "Apocalypse/Buildings/ResearchLab_t3",
+      "sha256": "930b6fa862f1474a00346339bc31f272f569455d7dac07e440de04c7462a1862",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Sawmill_t3",
+      "resource": "Apocalypse/Buildings/Sawmill_t3",
+      "sha256": "d19ed466c2456be5aba511aefc8659e1c86c250fdda05e533eb1495da30ed01d",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "ShootingRange_t3",
+      "resource": "Apocalypse/Buildings/ShootingRange_t3",
+      "sha256": "40042fd865e5975392e99657abbde9c0bb1e60dffd0a63395e946efe9c589782",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "SteelMill_t3",
+      "resource": "Apocalypse/Buildings/SteelMill_t3",
+      "sha256": "3fd21193330a5290a367e2e6e198f56875641ce80200e2d2997157ab42ab1753",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "VehicleDepot_t3",
+      "resource": "Apocalypse/Buildings/VehicleDepot_t3",
+      "sha256": "6c191128ffb5afcb58468f01d33933e7393a90a4981b54ec48ac58f6c91d41e4",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Wall_corner_t3",
+      "resource": "Apocalypse/Buildings/Wall_corner_t3",
+      "sha256": "c42a908f854fdd94f3af52900d20787bc725c044d2e46be8df14d6de93da1aa4",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Wall_gate_t3",
+      "resource": "Apocalypse/Buildings/Wall_gate_t3",
+      "sha256": "5b378d376f77bbc88d2d8aedefa1fa8d3d0d3490bbcc62cc47363bf0783e970a",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Wall_straight_t3",
+      "resource": "Apocalypse/Buildings/Wall_straight_t3",
+      "sha256": "293303a724d1d7beddb1c73c4ec4702263d11c43f37c8f62eff36ded8a95cb31",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Wall_tower_t3",
+      "resource": "Apocalypse/Buildings/Wall_tower_t3",
+      "sha256": "f5baaea5906127f5c177161bc6bf75a0397eaddcbde1f8960e52ee7d32044783",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 3,
+      "id": "Warehouse_t3",
+      "resource": "Apocalypse/Buildings/Warehouse_t3",
+      "sha256": "08c8bbc960813961e8ff3ce01a3e3728f7d7f80d441b5e3ad2ed23b2d8e7eda2",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Barracks_t4",
+      "resource": "Apocalypse/Buildings/Barracks_t4",
+      "sha256": "d8c03cd9fb35c69c8a74bdb0e29dd37d4658af2f150accfeec47c55e009f7645",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Embassy_t4",
+      "resource": "Apocalypse/Buildings/Embassy_t4",
+      "sha256": "ddef338ec3e29bb7e1da0b63ac286ad6b8896a4d65c5acd30b27d60355d8b906",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Farm_t4",
+      "resource": "Apocalypse/Buildings/Farm_t4",
+      "sha256": "1f088848aae0b4893fa6bcd1a99f4a8722e9d7b10ad603727b5e4b1f099a5cde",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Headquarters_t4",
+      "resource": "Apocalypse/Buildings/Headquarters_t4",
+      "sha256": "6b4d4383fcf3e8296ab79d82651319b3767c1d76bf8b539d89db6e36e9ce01c9",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Hospital_t4",
+      "resource": "Apocalypse/Buildings/Hospital_t4",
+      "sha256": "814ebc85b91bf6d2ab48d523c725e6fc46b5b6e8880af973cda403c19dd61241",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "House_t4",
+      "resource": "Apocalypse/Buildings/House_t4",
+      "sha256": "c2b7ccd16deacb366df7174e4e6ea6becd0042422ffaee35cf5887b5ce541153",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Refinery_t4",
+      "resource": "Apocalypse/Buildings/Refinery_t4",
+      "sha256": "eeeb69aba26c1ff650c8cf63a3585bbd470dc2340ac5d5ca44732f60d499b6b9",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "ResearchLab_t4",
+      "resource": "Apocalypse/Buildings/ResearchLab_t4",
+      "sha256": "d17a657d98ee4d3979de516986ac5379a0fcd18e2c19764d9c8f1023fcf80deb",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Sawmill_t4",
+      "resource": "Apocalypse/Buildings/Sawmill_t4",
+      "sha256": "68ca7df6d4b9ccf0b9209de3beeecb19e55dc15091adef42609a5d6f21ade8b0",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "ShootingRange_t4",
+      "resource": "Apocalypse/Buildings/ShootingRange_t4",
+      "sha256": "be5ef6e0c97fcf1ab3e5b67b5e088c920e71a1a17a999f9adaa73311ead1f20c",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "SteelMill_t4",
+      "resource": "Apocalypse/Buildings/SteelMill_t4",
+      "sha256": "dfa76cb1982cb4344cdf8c67a0afffdba580254265472bed9220abf45de98d77",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "VehicleDepot_t4",
+      "resource": "Apocalypse/Buildings/VehicleDepot_t4",
+      "sha256": "737c919c8682931a5a9e835864c35101cc0fe8385581234383155b4e5fa5e704",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Wall_corner_t4",
+      "resource": "Apocalypse/Buildings/Wall_corner_t4",
+      "sha256": "b98a7aaf8a0d78108e1a2090e76eb8731bac583474f28aab221134c0ef746d64",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Wall_gate_t4",
+      "resource": "Apocalypse/Buildings/Wall_gate_t4",
+      "sha256": "7518ff9008ee8d56eb75af6a8e2c500d9498d943d06c0485e644da865726615c",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Wall_straight_t4",
+      "resource": "Apocalypse/Buildings/Wall_straight_t4",
+      "sha256": "95ade9b1134638bb97fe0a03742915b7b43328bb8fe93845e236b380d3f2ef00",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Wall_tower_t4",
+      "resource": "Apocalypse/Buildings/Wall_tower_t4",
+      "sha256": "c6a805f713265e4cb5022dfcb41e0b81a7d8c801f263af3fdc4577fe6c477f5e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 4,
+      "id": "Warehouse_t4",
+      "resource": "Apocalypse/Buildings/Warehouse_t4",
+      "sha256": "eeec8c7dbd2f6a8ce666df5dc68b523a129adb774fe0174f61806cdd28801baf",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Barracks_t5",
+      "resource": "Apocalypse/Buildings/Barracks_t5",
+      "sha256": "b4afb8bff0d5598ca59dc1ff395745e696dff4039e20de56c99bf6e7d5fe0e72",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Embassy_t5",
+      "resource": "Apocalypse/Buildings/Embassy_t5",
+      "sha256": "1fed5e18f4acb9137acf31b6f86cd7ef2341219bb35fbc30c46978dcb81c2b42",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Farm_t5",
+      "resource": "Apocalypse/Buildings/Farm_t5",
+      "sha256": "764343bb100c8c2f16087780f83a3ee90be3f7f8c7f4d3ce5fd46fe1a96d3943",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Headquarters_t5",
+      "resource": "Apocalypse/Buildings/Headquarters_t5",
+      "sha256": "cc7cb7c656a712481bb0a97fb48d5b167fa38763bcf7ce339776b523c7c4901e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Hospital_t5",
+      "resource": "Apocalypse/Buildings/Hospital_t5",
+      "sha256": "ba7a98cc283c10729f58d2b25f9cc7f41c3dac404cca7d248aa93fa7c907b0bf",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "House_t5",
+      "resource": "Apocalypse/Buildings/House_t5",
+      "sha256": "f201aa4ccea4dd608c75978dd767e20fae4f00dc1f0f97927e9213aa193e7bad",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Refinery_t5",
+      "resource": "Apocalypse/Buildings/Refinery_t5",
+      "sha256": "63ad07d447b92a6f25c07b1bfaed1102d838d01c025ce2d11e7791191b9e8379",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "ResearchLab_t5",
+      "resource": "Apocalypse/Buildings/ResearchLab_t5",
+      "sha256": "9263f08ff50b0f786a77b9623d2e95f2d1dc097394a3fcab20b7ad065fba0be6",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Sawmill_t5",
+      "resource": "Apocalypse/Buildings/Sawmill_t5",
+      "sha256": "82a0beda357869b58138a9fce92d167a30516c61940bb1d26244ea0ec210993b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "ShootingRange_t5",
+      "resource": "Apocalypse/Buildings/ShootingRange_t5",
+      "sha256": "73822454c41f0b0081ca00d33a1317eafc87408e69f4f1537472a73b991a8f66",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "SteelMill_t5",
+      "resource": "Apocalypse/Buildings/SteelMill_t5",
+      "sha256": "acaf5d9e5b4b812ed6d6567c13c1470404c6aa82d79a64809641ffcaa1a887aa",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "VehicleDepot_t5",
+      "resource": "Apocalypse/Buildings/VehicleDepot_t5",
+      "sha256": "a077aa89fa8e00d7e8d4556b3e924f9d40d8bf7500205fe55165d0a06c17e783",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Wall_corner_t5",
+      "resource": "Apocalypse/Buildings/Wall_corner_t5",
+      "sha256": "6ad276991beeb9274c25fb58c8aae1fca6dd94b70602b631b83c407b7f14a0da",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Wall_gate_t5",
+      "resource": "Apocalypse/Buildings/Wall_gate_t5",
+      "sha256": "7f8aefdb5d643ea06b8a57e155e28fddda10eed223db9dd1a1fb78cedacea39b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Wall_straight_t5",
+      "resource": "Apocalypse/Buildings/Wall_straight_t5",
+      "sha256": "a0dbfcdc50e8b67143b2e53391d728692ef99617a0ce02f466a0c65655a8af76",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Wall_tower_t5",
+      "resource": "Apocalypse/Buildings/Wall_tower_t5",
+      "sha256": "1ded42296bf6d402281d491a2b93ec3553123c59b590e3d9f051ccc5dea7e527",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 5,
+      "id": "Warehouse_t5",
+      "resource": "Apocalypse/Buildings/Warehouse_t5",
+      "sha256": "18e78971974d9ae2541bdfba2038a92b1c569ecf57d546567081a5b5a0222c00",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Barracks_t6",
+      "resource": "Apocalypse/Buildings/Barracks_t6",
+      "sha256": "8abef63113b9129dcb17dc807a662d1dd9ffb2ec686b70583691533379621669",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Embassy_t6",
+      "resource": "Apocalypse/Buildings/Embassy_t6",
+      "sha256": "2612af588355d43e8249e3cb185eb4ab979c22c957e80676496027b00ce958d0",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Farm_t6",
+      "resource": "Apocalypse/Buildings/Farm_t6",
+      "sha256": "99a16f9c054011b6914d4a5c01b66cdae6bdf702e0c122d1e9f9a2b8dbe11330",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Headquarters_t6",
+      "resource": "Apocalypse/Buildings/Headquarters_t6",
+      "sha256": "c8f6d5d1093980525a2fe0441f9bc23d68d19300c91c280b8db50f25262c26f3",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Hospital_t6",
+      "resource": "Apocalypse/Buildings/Hospital_t6",
+      "sha256": "43f426c1336a062f7e5d40df30e8be04ebeae01b585767a7d32be0c767a27575",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "House_t6",
+      "resource": "Apocalypse/Buildings/House_t6",
+      "sha256": "94a049c3056e87e6285bd22356acb40e693098c7e5ce8f467d875fae66e15eda",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Refinery_t6",
+      "resource": "Apocalypse/Buildings/Refinery_t6",
+      "sha256": "50d853f642c7c2f52ea72a6a1fd367766ffc79c23fa57f1a531a2b0ee2a7a31b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "ResearchLab_t6",
+      "resource": "Apocalypse/Buildings/ResearchLab_t6",
+      "sha256": "afc69c32706e89ddb8cf20dc463d04efb6c595c42470ebc51756b1e0d61d8052",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Sawmill_t6",
+      "resource": "Apocalypse/Buildings/Sawmill_t6",
+      "sha256": "685b832f59f1b24a0a0db637e08e37f17694b0fb1c2769aae043e4f414535e71",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "ShootingRange_t6",
+      "resource": "Apocalypse/Buildings/ShootingRange_t6",
+      "sha256": "98b962e3bcea281ce9ddc413c258c95429d141b70cad90dc967449ded0d63ea0",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "SteelMill_t6",
+      "resource": "Apocalypse/Buildings/SteelMill_t6",
+      "sha256": "17fe4578ece1f6489e4044d6a66ea52626a4f70bafb346c76fbf5084fb875163",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "VehicleDepot_t6",
+      "resource": "Apocalypse/Buildings/VehicleDepot_t6",
+      "sha256": "1e24f43a4f150e47a44d3570bed6aec09b6fff8f73d0f1884cddbcb481bb2acd",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Wall_corner_t6",
+      "resource": "Apocalypse/Buildings/Wall_corner_t6",
+      "sha256": "7f21c76b6d55476cbd57d35248e0c7a1189e5253f725be7ab0936a675d12c562",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Wall_gate_t6",
+      "resource": "Apocalypse/Buildings/Wall_gate_t6",
+      "sha256": "8473afd80d79d4f4b675b7b206abe702212b4c78d2999647ea19c1e0cae2e5c6",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Wall_straight_t6",
+      "resource": "Apocalypse/Buildings/Wall_straight_t6",
+      "sha256": "c018bb44ef7bc1ebc43b3f5eea46077a1a84c087f4ff62683db6b7c456e3e316",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Wall_tower_t6",
+      "resource": "Apocalypse/Buildings/Wall_tower_t6",
+      "sha256": "6a4eb2cb8a6d2285026f043df5d8bf6bf9e8df44bd4461f42a9e4c4b002946af",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 6,
+      "id": "Warehouse_t6",
+      "resource": "Apocalypse/Buildings/Warehouse_t6",
+      "sha256": "080698db2c4f1fcf95197f4db8756e9281032a2e364a0c5bf7f35d2ff0e44e2c",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Barracks_t7",
+      "resource": "Apocalypse/Buildings/Barracks_t7",
+      "sha256": "65588791ee8a4b27eef37869022861bdc981436514c3df904fff10a32f4ca3ac",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Embassy_t7",
+      "resource": "Apocalypse/Buildings/Embassy_t7",
+      "sha256": "354f156dec88adea6baadcd8b4c1ba685298fc6f7bea7d3285b20d702a21e573",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Farm_t7",
+      "resource": "Apocalypse/Buildings/Farm_t7",
+      "sha256": "45077069db9634d70cd651cd92b0ed1026fd246b73f174d5732864e1d0890a7b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Headquarters_t7",
+      "resource": "Apocalypse/Buildings/Headquarters_t7",
+      "sha256": "49720ddf475ab8e520f39f24aff226f9d17c136c21866ffd1a0810c0e6191e2e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Hospital_t7",
+      "resource": "Apocalypse/Buildings/Hospital_t7",
+      "sha256": "7413df2c5ef2a9e964a1c22e3e9ea24c1dc822422a44901939a50ecb80f85ed7",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "House_t7",
+      "resource": "Apocalypse/Buildings/House_t7",
+      "sha256": "f6eefad738d68ea1b0b703395453120e77a60bba05a248a02a259d233076dc95",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Refinery_t7",
+      "resource": "Apocalypse/Buildings/Refinery_t7",
+      "sha256": "dad28634a9d6d86edd3173ae1b125acb69662c6b5460d92785930c2179b46de5",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "ResearchLab_t7",
+      "resource": "Apocalypse/Buildings/ResearchLab_t7",
+      "sha256": "3d0597ddb5c69be55fc42e0fe2321edc0a7e1cfc949776846c73eeaf5a614e42",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Sawmill_t7",
+      "resource": "Apocalypse/Buildings/Sawmill_t7",
+      "sha256": "064b644fbcae1c47aa319c9faea2a287f38c968ada44675091f70e70efe1187b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "ShootingRange_t7",
+      "resource": "Apocalypse/Buildings/ShootingRange_t7",
+      "sha256": "659cd81fd3b37c023e11fa52b5a43cd9e534230a934182cc808b008dfe10a98d",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "SteelMill_t7",
+      "resource": "Apocalypse/Buildings/SteelMill_t7",
+      "sha256": "6e3017b3e21ddfd9d7d5a0a2b2772d2d81a2d95a1fa0992171136cbeafc51456",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "VehicleDepot_t7",
+      "resource": "Apocalypse/Buildings/VehicleDepot_t7",
+      "sha256": "1c6ee3cdb04a99bf838d461bb799889521363c5cd2f191690004d14c790bad70",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Wall_corner_t7",
+      "resource": "Apocalypse/Buildings/Wall_corner_t7",
+      "sha256": "ed8bc0ea519daf664512b23355456330dd85197bc2d6ac5d02b7ebd6a4b52c42",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Wall_gate_t7",
+      "resource": "Apocalypse/Buildings/Wall_gate_t7",
+      "sha256": "a1c3fd653fed81de9c70d2ad19bbf043fe63936b3502db811c147bc6aee15948",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Wall_straight_t7",
+      "resource": "Apocalypse/Buildings/Wall_straight_t7",
+      "sha256": "774ef6ec94c6b68a7898fa22a293baf6a5cda8ee3ab61c9423262ae3708f9b0b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Wall_tower_t7",
+      "resource": "Apocalypse/Buildings/Wall_tower_t7",
+      "sha256": "2607807e90d9d461713a2182d8341981a3002c931a63c7404d607c32c4e8d25d",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 7,
+      "id": "Warehouse_t7",
+      "resource": "Apocalypse/Buildings/Warehouse_t7",
+      "sha256": "680b05798df24f56561a7418667c6bbda87499487650bd04414a90bc5d2762e6",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Barracks_t8",
+      "resource": "Apocalypse/Buildings/Barracks_t8",
+      "sha256": "b9fd61070a2fd21ba3c222a1dab1e81e8ed78cedea15f101bcd2477c9cfa70be",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Embassy_t8",
+      "resource": "Apocalypse/Buildings/Embassy_t8",
+      "sha256": "0c41f2482be6efed5771b9ee622b2797262ebb6fb9f76c279ff73df1180908bf",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Farm_t8",
+      "resource": "Apocalypse/Buildings/Farm_t8",
+      "sha256": "cff719c0c3b2df8d8b834dbf23d871564b00ec7a960ed447b4987d61fdee805d",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Headquarters_t8",
+      "resource": "Apocalypse/Buildings/Headquarters_t8",
+      "sha256": "60ae7ae3959a3fe92c0c0c2ad54cda5dbbdf77ed19193551202aaf18d3542af7",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Hospital_t8",
+      "resource": "Apocalypse/Buildings/Hospital_t8",
+      "sha256": "2843f088dad33d450cca0045628f4d57e2b7287a78eb8e8cc6e60923b6c16338",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "House_t8",
+      "resource": "Apocalypse/Buildings/House_t8",
+      "sha256": "7611251e7a9a7a5c1e18721ac86bdd70fa35b40ecb5646b7d550fd2e8ffe9053",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Refinery_t8",
+      "resource": "Apocalypse/Buildings/Refinery_t8",
+      "sha256": "49bfc7835d4a794769d217e79131a8fee55fd7200bc92750b570150d5be7d99d",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "ResearchLab_t8",
+      "resource": "Apocalypse/Buildings/ResearchLab_t8",
+      "sha256": "932a3c472014d34b6ed57a7a64449e1f396f5412a09f1126228905cc6a46e314",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Sawmill_t8",
+      "resource": "Apocalypse/Buildings/Sawmill_t8",
+      "sha256": "3336d924684f8b5258780f20b3b33829f419a4ddbee53f827d0b50cb8184940e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "ShootingRange_t8",
+      "resource": "Apocalypse/Buildings/ShootingRange_t8",
+      "sha256": "b3ca63b6306447445174c015bc3721d604a41106952f4204cb1dfdaab59b6ead",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "SteelMill_t8",
+      "resource": "Apocalypse/Buildings/SteelMill_t8",
+      "sha256": "dde674bd3382870565e62ec0a281926eb9f13ffdd83c1bb05eee553c5cda3125",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "VehicleDepot_t8",
+      "resource": "Apocalypse/Buildings/VehicleDepot_t8",
+      "sha256": "22ccebd2a1a1440b26e20751c0bf2121b71fbabb25d4b29e5b1aebc6c7520d6b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Wall_corner_t8",
+      "resource": "Apocalypse/Buildings/Wall_corner_t8",
+      "sha256": "0bf9daeb1f861d1705cc1141155570843358969cdafa6b602d2b828cc0c4b87c",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Wall_gate_t8",
+      "resource": "Apocalypse/Buildings/Wall_gate_t8",
+      "sha256": "2e2763daf73b0d68406193893e753c896c2251692a7293a4d55fd64da7ddd0d4",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Wall_straight_t8",
+      "resource": "Apocalypse/Buildings/Wall_straight_t8",
+      "sha256": "fcedf17430a8a1ab9c86081c634e8b9cfb023956cc16f3cf3ce5597a571c0f6c",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Wall_tower_t8",
+      "resource": "Apocalypse/Buildings/Wall_tower_t8",
+      "sha256": "990f11e8562e67227bd83bdd09696546bd5a6fac5fff4d73bf9235e0b419bd72",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 8,
+      "id": "Warehouse_t8",
+      "resource": "Apocalypse/Buildings/Warehouse_t8",
+      "sha256": "a95743bc814737cb422d3a504e8c4bac02e19bef3b9dba872564932156de6f4e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Barracks_t9",
+      "resource": "Apocalypse/Buildings/Barracks_t9",
+      "sha256": "28492cc20eaffee0d6ec7742fbd9d31b07928d1145c7484e1dfd57b36f7a2aaf",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Embassy_t9",
+      "resource": "Apocalypse/Buildings/Embassy_t9",
+      "sha256": "f43ea33fed29d75eb58c284026ed4729df7440b8b1fe2e28a0d2df5248596d4c",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Farm_t9",
+      "resource": "Apocalypse/Buildings/Farm_t9",
+      "sha256": "fabee3fa1484d101350a2cd7c12702b0c26d0daa9d61fb5b14ec1de386545844",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Headquarters_t9",
+      "resource": "Apocalypse/Buildings/Headquarters_t9",
+      "sha256": "ddedecb86fd7c3b204edb43bc481753900fbc2a538589041d0f36621dd4b313e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Hospital_t9",
+      "resource": "Apocalypse/Buildings/Hospital_t9",
+      "sha256": "b7f18d91cdca7ddf290564fb98a847973f2f67e2a17daa8a4afd7cbc92aead7b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "House_t9",
+      "resource": "Apocalypse/Buildings/House_t9",
+      "sha256": "6e86fcb9c587af7a953500c4ea757e98f1124a66d04b0d7f5dc269c793ebe15a",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Refinery_t9",
+      "resource": "Apocalypse/Buildings/Refinery_t9",
+      "sha256": "5a3ec15fd814bd92edc683a080cb15ef944201e27f7c3a73ee3fa3bfbf27fd01",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "ResearchLab_t9",
+      "resource": "Apocalypse/Buildings/ResearchLab_t9",
+      "sha256": "fc57adbfb2c185d41bd2caec999b613cf516c82f457c6d1fa77cc8c341147dc4",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Sawmill_t9",
+      "resource": "Apocalypse/Buildings/Sawmill_t9",
+      "sha256": "e652d43d7477f817ac370bf02b343cf6e82523123168f9f11f192310ce0ea0a2",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "ShootingRange_t9",
+      "resource": "Apocalypse/Buildings/ShootingRange_t9",
+      "sha256": "df0390aaab6d0cb3e3faa89ad1371915a9a1202853f2c352a99fc999b05bdece",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "SteelMill_t9",
+      "resource": "Apocalypse/Buildings/SteelMill_t9",
+      "sha256": "c2364c38ef1696f51dc86e2437ed7646b08af01b98cd9b2e61b34f53e3273710",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "VehicleDepot_t9",
+      "resource": "Apocalypse/Buildings/VehicleDepot_t9",
+      "sha256": "315e355a845e54ea193a7d482196e0251aee12273762978211c04592590bee4f",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Wall_corner_t9",
+      "resource": "Apocalypse/Buildings/Wall_corner_t9",
+      "sha256": "22d2607317c7504bdaf0f2ad0dba561dd69ffa4745a1e7260b19a89cb5cd3a99",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Wall_gate_t9",
+      "resource": "Apocalypse/Buildings/Wall_gate_t9",
+      "sha256": "d10f011378ce7eb492a4d4aef06775fb65701f13690291db14bdc053497d19c4",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Wall_straight_t9",
+      "resource": "Apocalypse/Buildings/Wall_straight_t9",
+      "sha256": "577918d9cdd141849acb33638cdee25113a6c566aae77608b3c524bd17ea3e1e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Wall_tower_t9",
+      "resource": "Apocalypse/Buildings/Wall_tower_t9",
+      "sha256": "c3c9ed844b8b89ef16bed2add3320281c39084850968edcc3e8610d9e8b4e161",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 9,
+      "id": "Warehouse_t9",
+      "resource": "Apocalypse/Buildings/Warehouse_t9",
+      "sha256": "a675c0d6389e405cb2ae8e3cec9e2ec0a8ee71272a555d144634f0fa706f5b82",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Barracks_t10",
+      "resource": "Apocalypse/Buildings/Barracks_t10",
+      "sha256": "1a51eac41f36c8251f0bb43c7daed25d29bce8813c671ed3bc964ad7d8607052",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Embassy_t10",
+      "resource": "Apocalypse/Buildings/Embassy_t10",
+      "sha256": "8797505c60e90de0e6a76b46da4f3c722cc4f4db10b523158bc3bb2de26063c2",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Farm_t10",
+      "resource": "Apocalypse/Buildings/Farm_t10",
+      "sha256": "811bdf6434261de1212179ab00fa33dfe51c8b0d1a301b6c45c7d6700e100320",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Headquarters_t10",
+      "resource": "Apocalypse/Buildings/Headquarters_t10",
+      "sha256": "1e5ef44f870bc8eb3f2d21d787cfc225dd3d5c7d75a271ecbaf496d703eddd3e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Hospital_t10",
+      "resource": "Apocalypse/Buildings/Hospital_t10",
+      "sha256": "064e6cb2795b9010d2b771c6bae6e4ffb0a066356851b6ca25e2ae347f6b2274",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "House_t10",
+      "resource": "Apocalypse/Buildings/House_t10",
+      "sha256": "92593c76884165649e8d7b5526fa61399aab42b43d77f9c656bcac26e7e7fd63",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Refinery_t10",
+      "resource": "Apocalypse/Buildings/Refinery_t10",
+      "sha256": "b22d5fcd286ca25b0199cc70d6176a12229c2ab5211cf14acbe45ed67f351313",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "ResearchLab_t10",
+      "resource": "Apocalypse/Buildings/ResearchLab_t10",
+      "sha256": "fbfab0b97c0f7caf9bf57b712d3fabdfbac83f5b882bd39f117383a278c4060b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Sawmill_t10",
+      "resource": "Apocalypse/Buildings/Sawmill_t10",
+      "sha256": "1b85dd05d387f6b07c1e8e019cd8c3c5882d50378fa87ecf06a3b52ed4125554",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "ShootingRange_t10",
+      "resource": "Apocalypse/Buildings/ShootingRange_t10",
+      "sha256": "d217b1e5b2d51c9a9eeb6b6c466be840e0c1f89cf82434963c816ab721e673b0",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "SteelMill_t10",
+      "resource": "Apocalypse/Buildings/SteelMill_t10",
+      "sha256": "e8698854be477de620bc3738afcb6063e803fad2ef1e2fa926deb1023eb7f4c9",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "VehicleDepot_t10",
+      "resource": "Apocalypse/Buildings/VehicleDepot_t10",
+      "sha256": "b8b3306f16118b047d8f95ff4fd31c619e93f95172747fd5d3e113c1517ecf70",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Wall_corner_t10",
+      "resource": "Apocalypse/Buildings/Wall_corner_t10",
+      "sha256": "5162ad881576318e148e154ae13138bb1f7d887165319460bc6ed09595ff9fd7",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Wall_gate_t10",
+      "resource": "Apocalypse/Buildings/Wall_gate_t10",
+      "sha256": "ac0aac55f60c1f241247b5be2a5c70f490278da36043cc2e8760036d58183cbb",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Wall_straight_t10",
+      "resource": "Apocalypse/Buildings/Wall_straight_t10",
+      "sha256": "85eb13a7bf47cd365ebf492ea207e9bc6193372505ad4b8f14309152eac7f1de",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Wall_tower_t10",
+      "resource": "Apocalypse/Buildings/Wall_tower_t10",
+      "sha256": "a445ddf69000179aee313738d5e47603d8bdfd42e0333453c3922d3311730d9d",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    },
+    {
+      "tier": 10,
+      "id": "Warehouse_t10",
+      "resource": "Apocalypse/Buildings/Warehouse_t10",
+      "sha256": "80e0f584f91c9c9d295d1f9ee9edfd5856afb9cb2215739f4508e62dc9a36cfd",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "runtimeVerified": false
+    }
+  ]
+}

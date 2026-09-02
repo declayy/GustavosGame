@@ -1,0 +1,25 @@
+{
+  "name": "Apocalypse Rising",
+  "short_name": "Apocalypse",
+  "description": "Apocalypse Rising – Aufbau, Überleben und Kampf",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0b0d10",
+  "theme_color": "#b9362b",
+  "icons": [
+    {
+      "src": "TemplateData/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "TemplateData/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

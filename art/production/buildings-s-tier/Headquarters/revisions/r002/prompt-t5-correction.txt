@@ -1,0 +1,10 @@
+Use case: precise-object-edit.
+Asset type: corrected Headquarters T5 concept in a T1-T10 building progression.
+Input image 1 is the edit target and authoritative T4 appearance. Preserve its camera, canvas, scale, building core, right-side service wing, roof heights, entrance, surfaces, lighting, ground plate and background.
+Input image 2 is the native T5 geometry guide. Use it only to locate and size the NEW low LEFT communications wing.
+
+Make exactly one architectural progression change: add a substantial LOW communications wing on the building's left side, different from the right service wing. It contains a protected cable transition and one modest directional communications installation on a low roof console. The added wing must be lower than the central radio cabin. Keep the central T4 core and its small top radio cabin at exactly the same height, width, depth and appearance as input image 1.
+
+Do not add, enlarge or restyle anything else. Specifically no full operations floor, no extra central level, no high bastions, no command bridge, no upper situation room, no crown, no second tall antenna, no extra entrance, no shifted red identity strip. Preserve human door/stair scale. The result must be clearly broader than T4 but clearly lower, simpler and less powerful than T6.
+
+Preserve the exact 30-degree/minus-45-degree orthographic projection, square framing, ground anchor, 4x4 footprint datum and matte dark charcoal background of image 1. No zoom, crop, recentering, rotation or perspective. No people, vehicles, text, labels, tier numbers, logos or watermark. One complete building only.

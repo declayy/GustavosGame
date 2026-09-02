@@ -1,0 +1,11 @@
+# Models are kept outside the repository so large files never enter source control.
+gustavos_art:
+  base_path: F:/GustavosTools/GustavosArt/models
+  is_default: true
+  checkpoints: checkpoints
+  diffusion_models: diffusion_models
+  loras: loras
+  vae: vae
+  controlnet: controlnet
+  upscale_models: upscale_models
+  embeddings: embeddings

@@ -1,0 +1,30 @@
+{
+  "background": "art/production/art-direction/base/base_underlay_v002.png",
+  "canvas": [1536, 1024],
+  "camera": {
+    "projection": "fixed orthographic-feeling 3/4 top-down",
+    "pitchDegrees": 30
+  },
+  "slots": [
+    { "id": "hq", "center": [768, 260], "targetSize": [500, 230], "importance": 1.0 },
+    { "id": "northwest", "center": [438, 303], "targetSize": [240, 125], "importance": 0.55 },
+    { "id": "northeast", "center": [1098, 304], "targetSize": [240, 125], "importance": 0.55 },
+    { "id": "west_upper", "center": [310, 402], "targetSize": [165, 120], "importance": 0.35 },
+    { "id": "east_upper", "center": [1266, 405], "targetSize": [165, 120], "importance": 0.35 },
+    { "id": "west_mid", "center": [517, 455], "targetSize": [205, 115], "importance": 0.45 },
+    { "id": "center_mid", "center": [772, 472], "targetSize": [235, 105], "importance": 0.5 },
+    { "id": "east_mid", "center": [1019, 454], "targetSize": [205, 115], "importance": 0.45 },
+    { "id": "west_lower", "center": [307, 575], "targetSize": [220, 145], "importance": 0.5 },
+    { "id": "center_lower", "center": [773, 618], "targetSize": [220, 125], "importance": 0.5 },
+    { "id": "east_lower", "center": [1227, 573], "targetSize": [220, 145], "importance": 0.5 },
+    { "id": "southwest", "center": [434, 704], "targetSize": [140, 82], "importance": 0.25 },
+    { "id": "southeast", "center": [1129, 712], "targetSize": [140, 82], "importance": 0.25 }
+  ],
+  "rules": {
+    "backgroundContainsBuildings": false,
+    "slotCount": 13,
+    "largestSlot": "hq",
+    "buildingSpritesRemainSeparate": true,
+    "runtimeReady": false
+  }
+}

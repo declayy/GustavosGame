@@ -2205,6 +2205,15 @@ namespace GustavosGame.Client
             var root = _safeRoot;
             root.pickingMode = PickingMode.Ignore;   // 3D-Klicks durchlassen, außer auf UI-Elementen
 
+            // Subtile Materialschicht aus der echten Außenwelt: Sie gibt den
+            // transparenten UI-Bereichen eine eigene Oberfläche, bleibt aber
+            // weit genug zurückgenommen, damit die Base sichtbar bleibt.
+            var backdrop = new VisualElement { name = "ash-material-backdrop", pickingMode = PickingMode.Ignore };
+            backdrop.style.position = Position.Absolute; backdrop.style.top = 0; backdrop.style.bottom = 0;
+            backdrop.style.left = 0; backdrop.style.right = 0; backdrop.style.opacity = .10f;
+            SetBg(backdrop.style, ApocalypseArt.Terrain("AshEarth"));
+            root.Add(backdrop);
+
             BuildTopHud(root);
             BuildConnectionNotice(root);
 

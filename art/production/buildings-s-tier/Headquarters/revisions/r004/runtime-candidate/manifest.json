@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "building": "Headquarters",
+  "revision": "r004",
+  "status": "staged-not-installed-awaiting-art-approval",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "preserveExistingUnityMeta": true,
+  "pixelsPerWorldUnit": 112,
+  "pivot": [
+    0.5,
+    0.25
+  ],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Headquarters_t1.png",
+      "sha256": "00e118719fd274653b6842f08e2004c42789137f179b502ea1376135377a125f"
+    },
+    {
+      "tier": 2,
+      "file": "Headquarters_t2.png",
+      "sha256": "1524d2fda79450ba17a82925f1a21780dab53fec1641940baa1e6e064759ecb8"
+    },
+    {
+      "tier": 3,
+      "file": "Headquarters_t3.png",
+      "sha256": "cab3deec125298b12b56934ce5014e2b7269877592ce5b3aa1310887a4bc09bf"
+    },
+    {
+      "tier": 4,
+      "file": "Headquarters_t4.png",
+      "sha256": "01cb1fff2f6194e4d8325c33df1448b36c406789d541e62e6dd3f5fde744e2a1"
+    },
+    {
+      "tier": 5,
+      "file": "Headquarters_t5.png",
+      "sha256": "9478653f710784c7cf20e76c2814f5793667cb0f0cbb37446ce3e616575e066f"
+    },
+    {
+      "tier": 6,
+      "file": "Headquarters_t6.png",
+      "sha256": "265e810b57a0184961953d3c3a1cd86ebe027442cc1bde302967305fb7b52b40"
+    },
+    {
+      "tier": 7,
+      "file": "Headquarters_t7.png",
+      "sha256": "961a5ef3f42bf64079749a7e56e7d68d319a9f0e66491362d337b98eacd2ce6f"
+    },
+    {
+      "tier": 8,
+      "file": "Headquarters_t8.png",
+      "sha256": "9c450be2ba77cb760ccd47e89041ecce0e4a515a1a465773f250ec4957cddaf6"
+    },
+    {
+      "tier": 9,
+      "file": "Headquarters_t9.png",
+      "sha256": "dbeeac41b6b3ea12ba98635165f683d5976690b40059836b5798b2ba470baa35"
+    },
+    {
+      "tier": 10,
+      "file": "Headquarters_t10.png",
+      "sha256": "36e1b1984cd87fbe5c17026c3a2ca990299b65f1786c08230d6340a58482514f"
+    }
+  ]
+}

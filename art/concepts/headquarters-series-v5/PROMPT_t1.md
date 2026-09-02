@@ -1,0 +1,17 @@
+# Stufe 1 – Generierungsprompt
+
+Werkzeug: eingebautes Imagegen. Referenz: v4-Endstufe. Kein transparentes Laufzeit-Sprite.
+
+```text
+Use case: precise-object-edit.
+Asset type: one architectural concept in a TEN-TIER progression of the SAME headquarters for GustavosGame, a mobile post-apocalyptic settlement game.
+References: Image 1 is the approved TIER 10 endpoint and governs architectural identity, visual style, camera, footprint, entrance axis, and maximum development. If an Image 2 is provided it is the nearest lower tier and governs the exact underlying structure that the next upgrade preserves.
+You are reconstructing an earlier stage of the SAME building, not making another building with a similar style.
+Shared invariants: one square foundation plot with exactly the same outline and ground-level front stair position across tiers; orthographic diagonal viewpoint looking at the front and right facade as in Image 1; same concrete/steel detailing and painterly 3D game-render style; muted grey weathered concrete, dark steel, restrained rust, warm occupied windows, faded brick-red cloth. Keep the center-front double-door axis and distinctive inclined supporting piers so the family remains recognisable. The overall foundation is reserved from tier 1; unused areas at early tiers may remain empty paving. Construction fills this SAME plot, never annexes outside it.
+Camera and framing: SQUARE canvas. Try to keep the foundation corners at the same image positions as in Image 1: centered left/right, frontmost corner near the lower edge with a safe margin. Every image has the SAME world scale: keep doors and windows at the same human scale. Lower stages have more empty space above them; do NOT zoom in to fill it. Complete building and all roof details visible. No cropped antennas or base.
+Presentation background: a simple matte dark slate background matching Image 1, no scenery, no transparency checkerboard. This is a concept study, not an alpha-cutout. No text, tier numbers, UI, people, logos or watermark.
+Visual hierarchy: the headquarters is the most powerful building type, but only tier 10 reaches the approved massive endpoint. Earlier stages must be visibly less developed. Each upgrade changes a clearly visible LARGE architectural form, not only colour, flags or tiny roof clutter. No fantasy palace, gold trim, neon reactor, oversized weaponry, additional detached buildings or surrounding city.
+Output exactly ONE image at the requested tier.
+REQUESTED TIER: 1 (levels 1–3), the first working command post.
+Starting from the endpoint, REMOVE ALL raised central tower levels, ALL observation galleries and ALL left/right enclosed wings. Retain only a SINGLE low central rectangular command hall on the reserved plot. Its front has the same centred double-door axis and a small practical angular lintel, two modest sloped concrete jambs and a short stair. Main hall one storey only, low patched flat steel roof, a small warm window, one SIMPLE short roof antenna and one modest red cloth. Thin ordinary handrail if needed. Areas on both sides of the core remain plainly visible EMPTY PAVING, reserved for future side wings. No canvas tent, no shipping container, no flat 2D icon: polished believable concrete headquarters ancestor with the same family identity. The silhouette must be LOW and small within the full plot. No upper room, no thick observation collar, no huge portal, no side buildings, no radar dish. Do not fill the reserved empty paving with crates or decorations.
+```

@@ -1,0 +1,17 @@
+{
+  "renderer": "Blender Cycles",
+  "unityScreenshot": false,
+  "tiers": [
+    1,
+    10
+  ],
+  "sameCameraBasisAsRuntime": true,
+  "ground": "F:\\GitHub\\GustavosGame\\art\\production\\s-pass\\terrain\\BaseConcrete.png",
+  "groundSha256": "84e872db7dbc54e9f3bd9b94aedacc646f1f45d077e2d237233bde20f1ab9d61",
+  "sourceBlends": {
+    "1": "b768d1d91f02b26d685dbc0cf4df084fdf91371317fc1602c6a3b1944db7b663",
+    "10": "812df5296433fb38e9f0e03946fdc9e7e5a8e94e51e41e9b421948ad6d760cfd"
+  },
+  "purpose": "ground contact, palette and world-context readability review",
+  "runtimeVerified": false
+}

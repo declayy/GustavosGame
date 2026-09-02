@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "framePixels": [
+    1024,
+    1024
+  ],
+  "format": "RGBA PNG",
+  "variants": [
+    "front_gate",
+    "left_flank",
+    "rear_service"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "assets": [
+    {
+      "variant": "front_gate",
+      "tier": 1,
+      "file": "BaseExterior_front_gate_t01.png",
+      "sha256": "3d094138949405a49f6e6800cf6e078af305ebd41772db86c8f2f49525c6348a"
+    },
+    {
+      "variant": "left_flank",
+      "tier": 1,
+      "file": "BaseExterior_left_flank_t01.png",
+      "sha256": "5106ff5ebdf3dd2a875ca8239e2e88986c14b146324e9c08c4a9339abc30db43"
+    },
+    {
+      "variant": "rear_service",
+      "tier": 1,
+      "file": "BaseExterior_rear_service_t01.png",
+      "sha256": "0446df9a2f602c2f795022d3498fb9a485814b6a361710380e0928c158a2ea55"
+    },
+    {
+      "variant": "front_gate",
+      "tier": 2,
+      "file": "BaseExterior_front_gate_t02.png",
+      "sha256": "94e38295dbdba73d46227b6e9ea9d729e93f8fb822cf2332ec3d0d18d1fe1c40"
+    },
+    {
+      "variant": "left_flank",
+      "tier": 2,
+      "file": "BaseExterior_left_flank_t02.png",
+      "sha256": "9eeccec4386f2b3af3476016754dae254a472c79a838f73c3e1af5d3685ec106"
+    },
+    {
+      "variant": "rear_service",
+      "tier": 2,
+      "file": "BaseExterior_rear_service_t02.png",
+      "sha256": "30aba77bbcf17c8c8a6407cf805dfba75401fc53507002edb3e56549e8f92c31"
+    },
+    {
+      "variant": "front_gate",
+      "tier": 3,
+      "file": "BaseExterior_front_gate_t03.png",
+      "sha256": "deb4d58f1b8d7ff26b75ef103794f49d3c344ce75522135535e871ace4929284"
+    },
+    {
+      "variant": "left_flank",
+      "tier": 3,
+      "file": "BaseExterior_left_flank_t03.png",
+      "sha256": "a26215aaba95f0d435561e615bb18b32286c4ab1f99b11583fddbe5c8d88362d"
+    },
+    {
+      "variant": "rear_service",
+      "tier": 3,
+      "file": "BaseExterior_rear_service_t03.png",
+      "sha256": "c58546ae3fee9a8a5a259869ca1ac7d6158ef6c7640bbb9ebce785c764901bcd"
+    },
+    {
+      "variant": "front_gate",
+      "tier": 4,
+      "file": "BaseExterior_front_gate_t04.png",
+      "sha256": "a739794cc8379e4026ce985b57a7151e19923aeddfc7905d0c89fdc0c1f472bd"
+    },
+    {
+      "variant": "left_flank",
+      "tier": 4,
+      "file": "BaseExterior_left_flank_t04.png",
+      "sha256": "9bb661c9d7b637414ea1f8f84416a3f0e532a8e308b189dcc1567da2aa0053de"
+    },
+    {
+      "variant": "rear_service",
+      "tier": 4,
+      "file": "BaseExterior_rear_service_t04.png",
+      "sha256": "ed1d41f99aae4291c77315bd3456cbf38de2b91968a4f78d7ca476e36a2a7189"
+    },
+    {
+      "variant": "front_gate",
+      "tier": 5,
+      "file": "BaseExterior_front_gate_t05.png",
+      "sha256": "454188db6a63fa53627126c9d7c25fb8ac52fe141ba14d171e5fe9645b475f52"
+    },
+    {
+      "variant": "left_flank",
+      "tier": 5,
+      "file": "BaseExterior_left_flank_t05.png",
+      "sha256": "76118fb2db128cedb2df3034530385c68254a7f018751d3497f8b3840bc4ba05"
+    },
+    {
+      "variant": "rear_service",
+      "tier": 5,
+      "file": "BaseExterior_rear_service_t05.png",
+      "sha256": "53a7e20980d1b747b79580b516db43ac953911ac4f07d9b5239b24236ec029d4"
+    },
+    {
+      "variant": "front_gate",
+      "tier": 6,
+      "file": "BaseExterior_front_gate_t06.png",
+      "sha256": "fe0735b4c2b59347980100aed1d54b66aaeee1706b01cd6a52227f432980e936"
+    },
+    {
+      "variant": "left_flank",
+      "tier": 6,
+      "file": "BaseExterior_left_flank_t06.png",
+      "sha256": "d033f3c0e1183699d9dfc40085031f3e8f92949e14c3842c1022039a2dda7be5"
+    },
+    {
+      "variant": "rear_service",
+      "tier": 6,
+      "file": "BaseExterior_rear_service_t06.png",
+      "sha256": "0b4c6eda5f6492e6faa90c046b43adcceda4835e5a0f5effbeed656658a03703"
+    },
+    {
+      "variant": "front_gate",
+      "tier": 7,
+      "file": "BaseExterior_front_gate_t07.png",
+      "sha256": "ca654bb7188541bb481555efc960af1384a2276556f2503b53e04abaac420984"
+    },
+    {
+      "variant": "left_flank",
+      "tier": 7,
+      "file": "BaseExterior_left_flank_t07.png",
+      "sha256": "84fbb34296b36b7b450e3466d71438cfbadc45cf8fec321a34b7efd4576e6597"
+    },
+    {
+      "variant": "rear_service",
+      "tier": 7,
+      "file": "BaseExterior_rear_service_t07.png",
+      "sha256": "36cbb022fbce9f69c85696ffc1544bf3ce1e5cc775ecbd839f3cca1dbf9e7fde"
+    },
+    {
+      "variant": "front_gate",
+      "tier": 8,
+      "file": "BaseExterior_front_gate_t08.png",
+      "sha256": "50e9e7ed393df31176cf35230a9796a5e31b6386a3967694a3f63e711debe57f"
+    },
+    {
+      "variant": "left_flank",
+      "tier": 8,
+      "file": "BaseExterior_left_flank_t08.png",
+      "sha256": "98248d1a6a36e4a04a0b268ed20b8490927491affce85413ef79482153efd95e"
+    },
+    {
+      "variant": "rear_service",
+      "tier": 8,
+      "file": "BaseExterior_rear_service_t08.png",
+      "sha256": "fa330038f1f5924d8b599e2880edb3f980dca85e693da8fa9c44686dc35ba08c"
+    },
+    {
+      "variant": "front_gate",
+      "tier": 9,
+      "file": "BaseExterior_front_gate_t09.png",
+      "sha256": "11e7019736c35314c091bd81495e0d10c4fcbd5c0290ba075ad8306ed39f53c3"
+    },
+    {
+      "variant": "left_flank",
+      "tier": 9,
+      "file": "BaseExterior_left_flank_t09.png",
+      "sha256": "bfdf8f6aeb6703a50d15f70ebef6e5b2a05fe5f41381ce19f5e3943e8d256c27"
+    },
+    {
+      "variant": "rear_service",
+      "tier": 9,
+      "file": "BaseExterior_rear_service_t09.png",
+      "sha256": "042ec29c7d8ebde140c53320557e6d639021e7bb233487bafe6c311bf5aed3b5"
+    },
+    {
+      "variant": "front_gate",
+      "tier": 10,
+      "file": "BaseExterior_front_gate_t10.png",
+      "sha256": "ca3907439896404ba10412084d56ec90cc350f819a992e84337bd87c7debaab1"
+    },
+    {
+      "variant": "left_flank",
+      "tier": 10,
+      "file": "BaseExterior_left_flank_t10.png",
+      "sha256": "cdd42d189d37ed2e08ae996e5df6ebea43bd70f30c3c67393206e028a6bbfd68"
+    },
+    {
+      "variant": "rear_service",
+      "tier": 10,
+      "file": "BaseExterior_rear_service_t10.png",
+      "sha256": "b90083a19f36c4b76c28a8b2b0728bcd4b016af3fe6f7f924be543a0d4722f81"
+    }
+  ],
+  "runtimeReady": false,
+  "artApproved": false,
+  "notes": [
+    "Base exterior is separate from building sprites.",
+    "No active Unity Resources or runtime code changed."
+  ]
+}

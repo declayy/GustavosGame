@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "status": "concept-only",
+  "runtimeReady": false,
+  "tool": "built-in imagegen",
+  "date": "2026-08-28",
+  "building": "Headquarters",
+  "levelsPerTier": 3,
+  "footprintTarget": [
+    4,
+    4
+  ],
+  "notes": [
+    "Stufen 1–5 neu: breite Grundform und niedriger Leitstand bereits ab Stufe 1.",
+    "Stufen 6–10 unverändert aus v5 übernommen; Stufe 10 entspricht der bestätigten v4-Endstufe.",
+    "Stufen 1–9 sind unbestätigte Konzeptkandidaten, keine freigegebenen Spielgrafiken.",
+    "Alle Bilder haben einen dunklen Hintergrund, keine Alpha-Freistellung.",
+    "Grundplattengeometrie, Pixelmaßstab und Bodenposition sind nicht exakt angeglichen. Übergang 5→6 enthält auch eine Neuformung des Portals.",
+    "Keine Integration oder Prüfung im Unity-Player bzw. auf Mobilgeräten."
+  ],
+  "stages": [
+    {
+      "tier": 1,
+      "levels": "1–3",
+      "title": "Kräftiger Kommandobau",
+      "change": "Breiter befestigter Kernbau mit niedriger verglaster Leitstandkappe, geschützter Tür und kräftigen Eckstützen.",
+      "levelFrom": 1,
+      "levelTo": 3,
+      "file": "Headquarters_t1_concept.png",
+      "promptFile": "PROMPT_t1.md",
+      "visualReview": "Die größere Gebäudemasse ersetzt den abgelehnten kleinen v5-Startbau. Platz für beide späteren Flügel bleibt reserviert.",
+      "sourceSeries": "v6"
+    },
+    {
+      "tier": 2,
+      "levels": "4–6",
+      "title": "Erster Seitenflügel",
+      "change": "Ein niedriger rechter Versorgungsflügel ergänzt den kräftigen Kernbau; die Leitstandkappe bleibt erhalten.",
+      "levelFrom": 4,
+      "levelTo": 6,
+      "file": "Headquarters_t2_concept.png",
+      "promptFile": "PROMPT_t2.md",
+      "visualReview": "Rechter Flügel hinzugefügt, klare niedrige Dachlinie.",
+      "sourceSeries": "v6"
+    },
+    {
+      "tier": 3,
+      "levels": "7–9",
+      "title": "Breite Basis",
+      "change": "Der linke Flügel vervollständigt die breite Basis; Hauptbau und niedriger Leitstand bleiben sichtbar.",
+      "levelFrom": 7,
+      "levelTo": 9,
+      "file": "Headquarters_t3_concept.png",
+      "promptFile": "PROMPT_t3.md",
+      "visualReview": "Zwei flache Seitenflügel rahmen den Kernbau ein.",
+      "sourceSeries": "v6"
+    },
+    {
+      "tier": 4,
+      "levels": "10–12",
+      "title": "Befestigter Zugang",
+      "change": "Ein breiter Portalvorbau mit massiver Überdachung, Treppe und zwei Bannern stärkt die Eingangsfront.",
+      "levelFrom": 10,
+      "levelTo": 12,
+      "file": "Headquarters_t4_concept.png",
+      "promptFile": "PROMPT_t4.md",
+      "visualReview": "Portalüberdachung und Treppenwangen klar vergrößert; die niedrige Leitstandkappe bleibt erhalten.",
+      "sourceSeries": "v6"
+    },
+    {
+      "tier": 5,
+      "levels": "13–15",
+      "title": "Operationszentrale",
+      "change": "Die niedrige Leitstandkappe wird zu einem vollständigen Operationsgeschoss, ohne den neuen Kernbau wieder zu verkleinern.",
+      "levelFrom": 13,
+      "levelTo": 15,
+      "file": "Headquarters_t5_concept.png",
+      "promptFile": "PROMPT_t5.md",
+      "visualReview": "Erhöhter verglaster Aufbau, kräftiger Kern und beide niedrigen Flügel erhalten. Leichte Projektions-/Grundplattenabweichung bleibt.",
+      "sourceSeries": "v6"
+    },
+    {
+      "tier": 6,
+      "levels": "16–18",
+      "title": "Ausgebaute Flügel",
+      "change": "Beide Seitenflügel werden aufgestockt; zugleich erhält der Zugang die höhere Portalform der späteren Stufen.",
+      "levelFrom": 16,
+      "levelTo": 18,
+      "file": "Headquarters_t6_concept.png",
+      "promptFile": "PROMPT_t6.md",
+      "visualReview": "Aus v5 übernommen. Deutlich größere Flügelmasse, höheres Portal; Geometrie und Bodenausrichtung sind am Übergang von der neuen Stufe 5 noch nicht pixelgenau konsistent.",
+      "sourceSeries": "v5"
+    },
+    {
+      "tier": 7,
+      "levels": "19–21",
+      "title": "Geschützte Kommandoebene",
+      "change": "Das Operationsgeschoss bekommt die breite auskragende, gepanzerte Fenster-/Dachfassung der Endstufe.",
+      "levelFrom": 19,
+      "levelTo": 21,
+      "file": "Headquarters_t7_concept.png",
+      "promptFile": "PROMPT_t7.md",
+      "visualReview": "Breite schräge Panzerfassung am zentralen Operationsgeschoss.",
+      "sourceSeries": "v5"
+    },
+    {
+      "tier": 8,
+      "levels": "22–24",
+      "title": "Oberer Kommandoturm",
+      "change": "Ein zurückgesetzter polygonaler Kontrollaufbau mit umlaufender geschützter Galerie ergänzt das breite Operationsgeschoss.",
+      "levelFrom": 22,
+      "levelTo": 24,
+      "file": "Headquarters_t8_concept_v2.png",
+      "promptFile": "PROMPT_t8.md",
+      "correctionPromptFile": "PROMPT_t8_correction.md",
+      "discardedCandidate": "Headquarters_t8_concept.png",
+      "visualReview": "Zusätzlicher polygonaler Kontrollraum. Erstfassung veränderte die darunterliegende Panzerfassung; im ausgewählten zweiten Entwurf wiederhergestellt. Bildausschnitt verändert sich dabei etwas.",
+      "sourceSeries": "v5"
+    },
+    {
+      "tier": 9,
+      "levels": "25–27",
+      "title": "Turmterrasse",
+      "change": "Die obere Turmterrasse wird als deutliche breite Brüstungszone fertiggestellt; die kleine oberste Kommandokabine fehlt noch.",
+      "levelFrom": 25,
+      "levelTo": 27,
+      "file": "Headquarters_t9_concept_v2.png",
+      "promptFile": "PROMPT_t9.md",
+      "correctionPromptFile": "PROMPT_t9_correction.md",
+      "discardedCandidate": "Headquarters_t9_concept.png",
+      "visualReview": "Zweite Fassung direkt aus Stufe 10 abgeleitet: oberste Kommandokabine und große Funkanlage entfernt, darunterliegende Turmform und Galerie erhalten. Der zuvor zu breite obere Turm wurde verworfen. Verbliebene Projektions- und Maßstabsabweichungen der Gesamtserie sind vor Integration zu prüfen.",
+      "sourceSeries": "v5"
+    },
+    {
+      "tier": 10,
+      "levels": "28–30",
+      "title": "Hauptquartier der Siedlung",
+      "change": "Die kleine oberste Kommandokabine und geordnete Kommunikationstechnik schließen die gestaffelte Turmsilhouette ab.",
+      "levelFrom": 28,
+      "levelTo": 30,
+      "file": "Headquarters_t10_concept.png",
+      "promptFile": "PROMPT_t10.md",
+      "visualReview": "Bestätigte v4-Endstufe unverändert übernommen; Stufe 9 wurde durch direkte Ableitung auf deren Zielarchitektur abgestimmt. Oberste Kommandokabine und Funkanlage schließen die Entwicklung ab.",
+      "sourceSeries": "v5"
+    }
+  ],
+  "revision": "v6"
+}

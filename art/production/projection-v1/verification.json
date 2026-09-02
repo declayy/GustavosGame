@@ -1,0 +1,24 @@
+{
+  "status": "reference-checks-passed",
+  "activeVisualTier": 1,
+  "buildings": 14,
+  "normalBuildingGuides": 13,
+  "projectionUnitTestsPassed": 5,
+  "sharedFrame": [
+    1024,
+    1024
+  ],
+  "sharedGroundAnchor": [
+    512,
+    768
+  ],
+  "mainMassHierarchy": "HQ largest in proposed bounding envelopes",
+  "runtimeReady": false,
+  "artReady": false,
+  "preview": "Headless Chrome 1440x2400; all 14 entries and footer visually inspected",
+  "limitations": [
+    "Reference diagrams only, not completed building geometry",
+    "No angle approval for raster concepts",
+    "No Unity runtime verification"
+  ]
+}
