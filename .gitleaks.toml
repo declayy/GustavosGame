@@ -1,0 +1,11 @@
+# gitleaks configuration for GustavosGame.
+# Run: gitleaks detect --source . --report-path /tmp/report.json --report-format json
+
+[extend]
+useDefault = true
+
+# False positive: the art pipeline stores SHA-256 content hashes of protected
+# files. These 64-char hex strings look like API keys to the generic rule.
+[allowlist]
+description = "Art pipeline file-content hashes in the protected baseline manifest."
+paths = ['''protected-files-baseline\.json''']
