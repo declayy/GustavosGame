@@ -1,3 +1,6 @@
+# Normalize all text files to LF in the repository (Windows checkout converts to CRLF).
+* text=auto
+
 # Binary assets are stored via Git LFS to keep packs small.
 # New additions of these types are filtered through Git LFS automatically.
 *.blend  filter=lfs diff=lfs merge=lfs -text

@@ -30,6 +30,21 @@ npm-debug.log*
 *.log
 batchtest_result.txt
 
+# Regenerable artifacts (Python)
+__pycache__/
+*.pyc
+
+# Blender auto-backups (regenerable from .blend)
+*.blend1
+
+# Versioned databases must never be committed
+*.db
+
+# Heavy local model files (downloads, not source)
+*.safetensors
+*.ckpt
+*.onnx
+
 # OS
 .DS_Store
 Thumbs.db
