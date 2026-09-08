@@ -1,6 +1,6 @@
 # Barracks native r002 review
 
-Status: **verified runtime candidate, not installed, awaiting art approval**
+Status: **installed, visually approved, awaiting in-game import check (runtimeReview offen)**
 
 ## Result
 
@@ -23,3 +23,19 @@ Status: **verified runtime candidate, not installed, awaiting art approval**
 - All 20 active Barracks PNG and meta files remain byte-for-byte unchanged.
 
 The candidate package is isolated in `runtime-candidate`. It is not loaded by Unity.
+
+## Installation (2026-09-08)
+
+- User granted visual/art approval for the native r002 set via the installation prompt.
+- Baseline of the previous active runtime files was preserved once in
+  `art/production/buildings-s-tier/Barracks/baseline/` (20 files + `manifest.txt` hash
+  list) and never overwritten afterwards.
+- The ten `runtime-candidate` PNGs were copied into
+  `Codebereich/Client/Assets/Resources/Apocalypse/Buildings/`, preserving existing `.meta`
+  GUIDs. Post-install hashes match the manifest `tiers[].imageSha256` values for all 10 tiers.
+- `artApproved` and `runtimeInstalled` are now true in the native manifest.
+
+## Remaining before family completion
+
+- In-game import check (Unity): correct tier assignment, ground contact, sorting/overlap,
+  selection and neighbour placement at levels 1/3/4 and 27/28/30.
