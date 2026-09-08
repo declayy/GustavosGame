@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "status": "native-vehicledepot-installed-visual-approved-awaiting-runtime-import",
+  "runtimeInstalled": true,
+  "artApproved": true,
+  "renderedTiers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "contract": {
+    "schemaVersion": 1,
+    "building": "VehicleDepot",
+    "displayName": "Fahrzeugdepot",
+    "revision": "r001",
+    "purpose": "native-composition-anchor",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "resolution": [
+      1024,
+      1024
+    ],
+    "colorMode": "RGBA",
+    "transparentFilm": true,
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "autoFit": false,
+    "samples": 64,
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "colorManagement": "AgX",
+    "runtimeInstalled": false,
+    "artApproved": false,
+    "sourceProgression": "tier-spec-v1.json",
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 4.6,
+      "forbiddenSilhouette": "residential facade with garage, narrow vertical office tower or HQ command symbols",
+      "requiredSilhouette": "broad horizontal maintenance hall with one wide vehicle gate, growing crane installation and distinct flanking service and storage tracts"
+    },
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a small open repair shelter with one gate and much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "The vehicle gate stays usable at every tier; human-scale doors and treads do not grow.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ]
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "activeRuntimeBaseline": {
+    "VehicleDepot_t1.png": "b45cb373c6c1476da3fa8bae35c25e95bbfa73456a09039353426654d1298117",
+    "VehicleDepot_t1.png.meta": "9a072ba43ae34780239fb217ec5263c7b3e8b43a8a92b5f6476f78355961bb9f",
+    "VehicleDepot_t10.png": "dfcb051065340139bbee85f3f9cc5e84d0912991a931269c6839c46676cab2fd",
+    "VehicleDepot_t10.png.meta": "62720327e52b24e0c4f29efd8b09598490a813a9774f7d568ea3cdfa24819fcd",
+    "VehicleDepot_t2.png": "8c78db37cb6fcae19256aa4b46fa5cca516e3878e3add345f0d52196a4363862",
+    "VehicleDepot_t2.png.meta": "66e0cc3fe07f627aabd2652966aac4b5264527c4d232985b6a0cac13cd736167",
+    "VehicleDepot_t3.png": "6c191128ffb5afcb58468f01d33933e7393a90a4981b54ec48ac58f6c91d41e4",
+    "VehicleDepot_t3.png.meta": "c4698cc2b386eb9c6fe35de83136b4b451c013d3056989995d6055910025366f",
+    "VehicleDepot_t4.png": "737c919c8682931a5a9e835864c35101cc0fe8385581234383155b4e5fa5e704",
+    "VehicleDepot_t4.png.meta": "cbdf6621c80e5cf73c53afd4a8ed2fc015a385631fba00396fefd800f30dae55",
+    "VehicleDepot_t5.png": "c0bddf0a61f91a4688bbc7a07f281e9caf1864f34d311bcea9fe7191bd909871",
+    "VehicleDepot_t5.png.meta": "b9e6dcb4204374f7f879d908f0794d482dd697df60691c910785286c0642bb57",
+    "VehicleDepot_t6.png": "2934fd26b584764c2a21776a2575e5a23950e75ad0831f1803ca1a3bf1c087bc",
+    "VehicleDepot_t6.png.meta": "a94d97a3d1e914c75bc05085255fc18046ffcd25a1932f6900ac5e0ddb14bd4a",
+    "VehicleDepot_t7.png": "42954e9ec230c4cd9c03aab3a00d0dfceff0a2c24bd1319d72b6f8045fe5ed23",
+    "VehicleDepot_t7.png.meta": "12a2c75188cbeb1f2b3288701ccfc961fc8e29271c7dcbb56d12f352f3ffff95",
+    "VehicleDepot_t8.png": "21520ffa8cb8795c0fe07b4df0b71041c5d6ca7f2ab4bb52bb11048107f7a56c",
+    "VehicleDepot_t8.png.meta": "bbdb8e3252903d0d037ed973837192b3502ab4a84988379b6fe19fed029f58f3",
+    "VehicleDepot_t9.png": "74830e6b47d6c6a3ef241fd0f4e3706646c14a4c1291bb6cd570a54969afaf91",
+    "VehicleDepot_t9.png.meta": "77cfb7d4cb064180b50031873f87d98129489ce76adb7168dcaa16470c968d5b"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\VehicleDepot\\source\\build_native_r001.py": "75798ef5bc782fa3a8bea36379d13115f314c0abb8e3540b725e128bda347b52",
+    "art\\production\\buildings-s-tier\\VehicleDepot\\source\\native-r001-spec.json": "03bf97e33c468afe0cdf21f84ae629eda3a524712293f5aa60475d3895339c35",
+    "art\\production\\buildings-s-tier\\VehicleDepot\\source\\tier-spec-v1.json": "aef9b87d41efa3473fcdb522bf239f9b1e8a5d2f9f866d63be49a3dc61972061",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "An open repair shelter with a single wide gate is established.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          1.4700000286102295,
+          1.2427433729171753,
+          1.4700000286102295
+        ]
+      },
+      "objects": 67,
+      "image": "VehicleDepot_t1_native.png",
+      "imageSha256": "b381856ace4d1e31580bbe16a80de5e7a75fb985dcf07023b19401fa83247f09"
+    },
+    {
+      "tier": 2,
+      "phase": "secured-survival",
+      "visibleChange": "A first permanent gate wall and low foundation frame are added.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          1.4700000286102295,
+          1.2427433729171753,
+          1.4700000286102295
+        ]
+      },
+      "objects": 85,
+      "image": "VehicleDepot_t2_native.png",
+      "imageSha256": "46c551e58badd3290bba94f69ad95e19ddb6529a58103bc771b02210f54b5e47"
+    },
+    {
+      "tier": 3,
+      "phase": "stable-core",
+      "visibleChange": "A broad closed workshop core encloses the original shelter.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          1.4700000286102295,
+          1.5499999523162842,
+          1.4700000286102295
+        ]
+      },
+      "objects": 34,
+      "image": "VehicleDepot_t3_native.png",
+      "imageSha256": "5967e85881350142f392ebe44e4ebea38f99b198308d3788909cb173a75f586e"
+    },
+    {
+      "tier": 4,
+      "phase": "first-specialization",
+      "visibleChange": "A distinct right-side service wing appears.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          1.5,
+          1.5499999523162842,
+          1.4700000286102295
+        ]
+      },
+      "objects": 54,
+      "image": "VehicleDepot_t4_native.png",
+      "imageSha256": "265189b2c560301d02a56b40c0e71a1b6bf4786265d69267506b96dc66e4238c"
+    },
+    {
+      "tier": 5,
+      "phase": "broad-work-base",
+      "visibleChange": "A different left-side storage wing completes the broad base.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          1.5,
+          1.5499999523162842,
+          1.4700000286102295
+        ]
+      },
+      "objects": 63,
+      "image": "VehicleDepot_t5_native.png",
+      "imageSha256": "4af1ce8f2bc6bd3e35b4e23a74f4375bb5d3e9a3d6f740702ffb254c4de7a581"
+    },
+    {
+      "tier": 6,
+      "phase": "professional-hall",
+      "visibleChange": "A full raised hall level with crane rail becomes the new dominant form.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          1.5,
+          2.509999990463257,
+          1.4700000286102295
+        ]
+      },
+      "objects": 85,
+      "image": "VehicleDepot_t6_native.png",
+      "imageSha256": "03f91e00b17d038d93ca6e8951040a960d4ee24285148b913bb5a23b8ea2486d"
+    },
+    {
+      "tier": 7,
+      "phase": "fortified-workshop",
+      "visibleChange": "Both specialized wings become massive plated support tracts.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          1.5,
+          2.509999990463257,
+          1.4700000286102295
+        ]
+      },
+      "objects": 101,
+      "image": "VehicleDepot_t7_native.png",
+      "imageSha256": "99d9240446796e45ce5626beaa855d506b4602ac6ca8ed769d555a9afba7b698"
+    },
+    {
+      "tier": 8,
+      "phase": "dominant-vehicle-yard",
+      "visibleChange": "A second heavy gate front turns the site into a large vehicle yard.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          1.5,
+          2.509999990463257,
+          1.4700000286102295
+        ]
+      },
+      "objects": 118,
+      "image": "VehicleDepot_t8_native.png",
+      "imageSha256": "99dedd63962e69a476e41455b8bb302c3469b10ca14e022b971d00d3d8c808a1"
+    },
+    {
+      "tier": 9,
+      "phase": "recovery-works",
+      "visibleChange": "A compact lifting recovery-crane stand and partial outer armor close the contour.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          1.5,
+          3.809999942779541,
+          1.4700000286102295
+        ]
+      },
+      "objects": 129,
+      "image": "VehicleDepot_t9_native.png",
+      "imageSha256": "f3794fd596a25004c7bbca35eb03312e6523b5a85aa859d2661a9dc9e77bae8a"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "Heavy enclosing hull and integrated crown cheek complete the legendary recovery and maintenance complex.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          1.5,
+          4.539999961853027,
+          1.4700000286102295
+        ]
+      },
+      "objects": 177,
+      "image": "VehicleDepot_t10_native.png",
+      "imageSha256": "ac60511a7f495d580dd319fd2f3666b4a8e2a5115908245ddd33c87583e6b697"
+    }
+  ],
+  "source": "VehicleDepot_progression_r001.blend",
+  "sourceSha256": "641a0a7b75d506a192dab3249e1c72d165da99bb9af112087eefa7eb1ab38d05"
+}

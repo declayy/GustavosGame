@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "building": "VehicleDepot",
+  "revision": "r001",
+  "status": "installed-visual-approved-awaiting-runtime-import",
+  "runtimeInstalled": true,
+  "artApproved": true,
+  "preserveExistingUnityMeta": true,
+  "pixelsPerWorldUnit": 112,
+  "pivot": [
+    0.5,
+    0.25
+  ],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "files": [
+    {
+      "tier": 1,
+      "file": "VehicleDepot_t1.png",
+      "sha256": "b381856ace4d1e31580bbe16a80de5e7a75fb985dcf07023b19401fa83247f09"
+    },
+    {
+      "tier": 2,
+      "file": "VehicleDepot_t2.png",
+      "sha256": "46c551e58badd3290bba94f69ad95e19ddb6529a58103bc771b02210f54b5e47"
+    },
+    {
+      "tier": 3,
+      "file": "VehicleDepot_t3.png",
+      "sha256": "5967e85881350142f392ebe44e4ebea38f99b198308d3788909cb173a75f586e"
+    },
+    {
+      "tier": 4,
+      "file": "VehicleDepot_t4.png",
+      "sha256": "265189b2c560301d02a56b40c0e71a1b6bf4786265d69267506b96dc66e4238c"
+    },
+    {
+      "tier": 5,
+      "file": "VehicleDepot_t5.png",
+      "sha256": "4af1ce8f2bc6bd3e35b4e23a74f4375bb5d3e9a3d6f740702ffb254c4de7a581"
+    },
+    {
+      "tier": 6,
+      "file": "VehicleDepot_t6.png",
+      "sha256": "03f91e00b17d038d93ca6e8951040a960d4ee24285148b913bb5a23b8ea2486d"
+    },
+    {
+      "tier": 7,
+      "file": "VehicleDepot_t7.png",
+      "sha256": "99d9240446796e45ce5626beaa855d506b4602ac6ca8ed769d555a9afba7b698"
+    },
+    {
+      "tier": 8,
+      "file": "VehicleDepot_t8.png",
+      "sha256": "99dedd63962e69a476e41455b8bb302c3469b10ca14e022b971d00d3d8c808a1"
+    },
+    {
+      "tier": 9,
+      "file": "VehicleDepot_t9.png",
+      "sha256": "f3794fd596a25004c7bbca35eb03312e6523b5a85aa859d2661a9dc9e77bae8a"
+    },
+    {
+      "tier": 10,
+      "file": "VehicleDepot_t10.png",
+      "sha256": "ac60511a7f495d580dd319fd2f3666b4a8e2a5115908245ddd33c87583e6b697"
+    }
+  ]
+}

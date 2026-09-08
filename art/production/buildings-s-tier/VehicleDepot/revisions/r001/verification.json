@@ -1,0 +1,74 @@
+{
+  "status": "VEHICLEDEPOT_R001_VERIFIED_NOT_INSTALLED",
+  "tiers": 10,
+  "resolution": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "minimumAdjacentRgbRms": 0.010134820592370765,
+  "adjacentDifferences": [
+    {
+      "from": 1,
+      "to": 2,
+      "normalizedRgbRms": 0.02158887596081245
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "normalizedRgbRms": 0.0585274038065293
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "normalizedRgbRms": 0.025688158329816236
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "normalizedRgbRms": 0.011818550243405694
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "normalizedRgbRms": 0.0559128922686939
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "normalizedRgbRms": 0.04970447460049345
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "normalizedRgbRms": 0.010134820592370765
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "normalizedRgbRms": 0.055838440905957375
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "normalizedRgbRms": 0.09244394202986106
+    }
+  ],
+  "alphaCoverage": [
+    0.0678396224975586,
+    0.06986427307128906,
+    0.08122825622558594,
+    0.0818929672241211,
+    0.08371734619140625,
+    0.10745620727539062,
+    0.11220550537109375,
+    0.11220550537109375,
+    0.14673328399658203,
+    0.17083263397216797
+  ],
+  "lowerThanSameTierHeadquarters": true,
+  "activeRuntimeFilesUnchanged": 20,
+  "runtimeInstalled": false,
+  "artApproved": false
+}
