@@ -1,7 +1,27 @@
-# Git LFS & History Migration – Execution Plan (prepared, NOT executed)
+# Git LFS & History Migration – Execution Plan (EXECUTED 2026-09-08)
 
-Status: **PREPARED**. Nothing has been pushed. Executing the final "push"
-steps below rewrites published history and MUST be explicitly approved.
+Status: **EXECUTED on 2026-09-08**. History was rewritten and force-pushed to
+origin; LFS objects (1282) uploaded. Pre-migration backup is preserved as the
+remote branch `backup/pre-reset-20260902/master` (+ `backup/pre-reset-20260902/codex/…`)
+and locally in `C:\Users\Gstv\AppData\Local\Temp\opencode\ggprep\gg-backup.{git,zip}`.
+
+Execution proof (this run):
+
+| Metric | Before | After |
+| --- | --- | --- |
+| git pack `.git/objects/pack` (gg-work) | 741.25 MiB | **1.33 MiB** (1 pack, 2896 objects, count 0) |
+| LFS pointer files in history | 0 | 1282 |
+| LFS object store `.git/lfs/objects` | 0 | ~1085 MB |
+| content integrity `tier10.blend` | git blob `281244dd…` + SHA256 `645bcfa3…` | **identical after `lfs pull`** (manual blob-SHA1 and `Get-FileHash` match) |
+| fresh clone (gg-verify) | – | `git status` clean |
+
+The final migration commit (`.gitattributes` re-enabled, comment updated) is
+`350a7ab`. The local `F:\GitHub\GustavosGame` master was reset to the
+rewritten `origin/master`. The legacy linked worktrees
+`F:\GitHub\GustavosGame-art-t1` / `F:\GitHub\GustavosGame-technical` still
+carry the ORIGINAL history (pre-migration) and were NOT touched.
+
+The steps below are the executed procedure.
 
 ## Why
 
