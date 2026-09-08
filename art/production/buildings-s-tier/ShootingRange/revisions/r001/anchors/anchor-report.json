@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "status": "native-shootingrange-installed-visual-approved-awaiting-runtime-import",
+  "runtimeInstalled": true,
+  "artApproved": true,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "schemaVersion": 1,
+    "building": "ShootingRange",
+    "displayName": "Schießstand",
+    "revision": "r001",
+    "purpose": "native-composition-anchor",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "resolution": [
+      1024,
+      1024
+    ],
+    "colorMode": "RGBA",
+    "transparentFilm": true,
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "autoFit": false,
+    "samples": 64,
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "colorManagement": "AgX",
+    "runtimeInstalled": false,
+    "artApproved": false,
+    "sourceProgression": "tier-spec-v1.json",
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 4.5,
+      "forbiddenSilhouette": "residential facade, barracks copy, radial range or HQ command symbols",
+      "requiredSilhouette": "long fenced firing range with back-stop, protective baffles and a covered firing point"
+    },
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a small open earth lane with a simple back-stop and much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "The firing line stays readable at every tier; human-scale stands and baffles do not grow.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ]
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "activeRuntimeBaseline": {
+    "ShootingRange_t1.png": "53705eaf693fcc714c587a388d1a9c327f623062f32d0c1265266dc772c93d20",
+    "ShootingRange_t1.png.meta": "1ef2463968ca7951bf85c41bfd6bf3ab48071a4059e80165479034617c4a8506",
+    "ShootingRange_t10.png": "7d6e871db8305b6e1c1fd123be90ac26583eaa0974c5a26a0c262a8c79013a64",
+    "ShootingRange_t10.png.meta": "41bf6f6111cf1adebee3074ffbfd321ad5d0e96f5f3a01ef9f50b3b7299e9c7d",
+    "ShootingRange_t2.png": "4c9261dc1f58ed321dfbe963fd09db3bc76c0a43f0f3b059b435e8dace34434c",
+    "ShootingRange_t2.png.meta": "cc37256dfeb2f7ab5666801d16d27d0aaa8dc2a167538d5e879606c9b0852b3e",
+    "ShootingRange_t3.png": "40042fd865e5975392e99657abbde9c0bb1e60dffd0a63395e946efe9c589782",
+    "ShootingRange_t3.png.meta": "2791ca2b08701af1a283ed76a57f7f2e3fb2ad63348b1d61e12ea28db1ab2da2",
+    "ShootingRange_t4.png": "be5ef6e0c97fcf1ab3e5b67b5e088c920e71a1a17a999f9adaa73311ead1f20c",
+    "ShootingRange_t4.png.meta": "a9359384dc9adeddb0c9a81e2e233cd822a68a6271d86fa16935ca6e0300f0f2",
+    "ShootingRange_t5.png": "afad8fd4daec147dbea8e97b6ee9d8ab22443fa92460eeeb488c4ae973f5ccc0",
+    "ShootingRange_t5.png.meta": "259803756e8b4d41389f81ad51e1ddddf9a464d9bb1e2b61a08a02c0667b8578",
+    "ShootingRange_t6.png": "993b133da3f797d2971f2077eadd48ab6c44335d509292dc9e88d5c86c343f45",
+    "ShootingRange_t6.png.meta": "0f8eac652506f18c2ec4319b75e0c1c5bbc046ce2d6ca88725c5162ec2fc1656",
+    "ShootingRange_t7.png": "693e0a581e17d49b80dca64e68a302d8c77c988eef8190de60852d86af996ad4",
+    "ShootingRange_t7.png.meta": "3f89fa249995c21254291eb2c491691a665702a20578d3399c12f4890b8a08eb",
+    "ShootingRange_t8.png": "3968378591b84db13ae7c07f35afb72bcb597446c63fcb3bea2fa925b18da25f",
+    "ShootingRange_t8.png.meta": "14b86f27299f0dfa7329367924373b70699bc78a335a2d75f819bcc2685a66be",
+    "ShootingRange_t9.png": "cca3ff852861758856fb2888bc973f1787491ae68302f505fc65b19c2f813f46",
+    "ShootingRange_t9.png.meta": "46bd4bbe895206298e0a1828774bbc78a37502b44ea1bb87c860e49730703450"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\ShootingRange\\source\\build_native_r001.py": "6a1ccc3dd72c1a3e75d642504418daf1ecf46da8ae90fca22cd9857464e151de",
+    "art\\production\\buildings-s-tier\\ShootingRange\\source\\native-r001-spec.json": "f915a0a7a53b756d939dc98d4711f2b562cc0dee9fb22ad51c0f8a0c212d5ebb",
+    "art\\production\\buildings-s-tier\\ShootingRange\\source\\tier-spec-v1.json": "fa1fb0723c7a0a14d796d84eefc268ef46f5f380b21eacaf99fd5a0bdbd4709b",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "An open earth range with a simple wooden back-stop and free firing line is established.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.0549999475479126,
+          1.4700000286102295
+        ]
+      },
+      "objects": 28,
+      "image": "ShootingRange_t1_native.png",
+      "imageSha256": "95cdb696268e96eca0264f31b5a233933c4be93c67af954f01aec69ae42d320c"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "Heavy enclosing armor and an integrated impound crown complete the legendary training complex.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4900000095367432
+        ],
+        "max": [
+          1.4700000286102295,
+          4.330000400543213,
+          1.4700000286102295
+        ]
+      },
+      "objects": 110,
+      "image": "ShootingRange_t10_native.png",
+      "imageSha256": "f905b395f1b3ddd65f98bfb65b787ecbe6efb062c8113ce4348125fa900e550d"
+    }
+  ],
+  "source": "ShootingRange_anchors_r001.blend",
+  "sourceSha256": "2c444b6209e902f6e7cb8502bbb2d8580f77e4637df4282b631aa6da9c54e3d3"
+}

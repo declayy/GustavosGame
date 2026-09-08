@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "building": "ShootingRange",
+  "revision": "r001",
+  "status": "installed-visual-approved-awaiting-runtime-import",
+  "runtimeInstalled": true,
+  "artApproved": true,
+  "preserveExistingUnityMeta": true,
+  "pixelsPerWorldUnit": 112,
+  "pivot": [
+    0.5,
+    0.25
+  ],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "files": [
+    {
+      "tier": 1,
+      "file": "ShootingRange_t1.png",
+      "sha256": "76b87b76ce0bde953a76edd26190de0088bcd17340650dd279644b8bf673e62c"
+    },
+    {
+      "tier": 2,
+      "file": "ShootingRange_t2.png",
+      "sha256": "90bd1e2908f4051aca23e7fed057435c0fb90412288436e3761f88d2ff14174e"
+    },
+    {
+      "tier": 3,
+      "file": "ShootingRange_t3.png",
+      "sha256": "8d74c21b9c3c194c1594098026c8ceaf13220f9ab7a6dd053f05917d55298991"
+    },
+    {
+      "tier": 4,
+      "file": "ShootingRange_t4.png",
+      "sha256": "21dd1a2fb0f86ff2668de37ddc1e32e210ade76ecd40db3caf24c07a691c4fa4"
+    },
+    {
+      "tier": 5,
+      "file": "ShootingRange_t5.png",
+      "sha256": "4995690e748de452a6b90eec79aac0b793f4d95a83fd3a4eb29183e0122ef51f"
+    },
+    {
+      "tier": 6,
+      "file": "ShootingRange_t6.png",
+      "sha256": "0fe5f696625ca6b7e966471bde72a371b13b0f4781375df9d8d6309bfc253324"
+    },
+    {
+      "tier": 7,
+      "file": "ShootingRange_t7.png",
+      "sha256": "d7c640f812c0b5ba20287816262e998e7b079a1063b767183d47add6cd64a48a"
+    },
+    {
+      "tier": 8,
+      "file": "ShootingRange_t8.png",
+      "sha256": "f97cbd03c7df1b6670285e7d12604f7e6999392c8fd15de167c1f0e31fb73564"
+    },
+    {
+      "tier": 9,
+      "file": "ShootingRange_t9.png",
+      "sha256": "98dc256e4c8e890a31229249bd39a18d03e196f11c1ae988faacc0d2289d0371"
+    },
+    {
+      "tier": 10,
+      "file": "ShootingRange_t10.png",
+      "sha256": "3bda7d7ac798bd66fb4c5a0a1751199c9d37ba7f5e2b42ec3098320922d2e29b"
+    }
+  ]
+}

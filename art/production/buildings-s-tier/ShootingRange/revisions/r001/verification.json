@@ -1,0 +1,74 @@
+{
+  "status": "SHOOTINGRANGE_R001_INSTALLED_VISUAL_APPROVED_AWAITING_RUNTIME_IMPORT",
+  "tiers": 10,
+  "resolution": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "minimumAdjacentRgbRms": 0.01892822694151731,
+  "adjacentDifferences": [
+    {
+      "from": 1,
+      "to": 2,
+      "normalizedRgbRms": 0.027999809761327866
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "normalizedRgbRms": 0.05262651162286286
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "normalizedRgbRms": 0.01892822694151731
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "normalizedRgbRms": 0.03187806740608284
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "normalizedRgbRms": 0.03746501616124208
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "normalizedRgbRms": 0.0661794361418708
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "normalizedRgbRms": 0.043887006801262084
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "normalizedRgbRms": 0.059354922853755286
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "normalizedRgbRms": 0.07529064355369254
+    }
+  ],
+  "alphaCoverage": [
+    0.06384563446044922,
+    0.0648345947265625,
+    0.0618438720703125,
+    0.0618438720703125,
+    0.06999969482421875,
+    0.07931709289550781,
+    0.1102762222290039,
+    0.1102762222290039,
+    0.13397789001464844,
+    0.1550912857055664
+  ],
+  "lowerThanSameTierHeadquarters": true,
+  "activeRuntimeFilesUnchanged": 20,
+  "runtimeInstalled": true,
+  "artApproved": true
+}

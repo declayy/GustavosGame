@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "building": "ShootingRange",
+  "displayName": "Schießstand",
+  "revision": "r001",
+  "purpose": "native-composition-anchor",
+  "tiers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "resolution": [1024, 1024],
+  "colorMode": "RGBA",
+  "transparentFilm": true,
+  "pixelsPerWorldUnit": 112,
+  "pivot": [0.5, 0.25],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "autoFit": false,
+  "samples": 64,
+  "renderEngine": "BLENDER_EEVEE_NEXT",
+  "colorManagement": "AgX",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "sourceProgression": "tier-spec-v1.json",
+  "hierarchyGuards": {
+    "footprintWorld": [3, 3],
+    "maximumTier10HeightWorld": 4.5,
+    "forbiddenSilhouette": "residential facade, barracks copy, radial range or HQ command symbols",
+    "requiredSilhouette": "long fenced firing range with back-stop, protective baffles and a covered firing point"
+  },
+  "guardrails": [
+    "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+    "Tier 1 remains a small open earth lane with a simple back-stop and much free footprint.",
+    "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+    "The firing line stays readable at every tier; human-scale stands and baffles do not grow.",
+    "No generated concept bitmap may be installed as a runtime sprite.",
+    "Runtime assets remain unchanged until visual approval and import verification."
+  ]
+}
