@@ -29,6 +29,22 @@ jobs:
         run: ./scripts/check.ps1
       - name: Dependency vulnerability report
         run: dotnet list tests/Legacy/Legacy.Tests.csproj package --vulnerable --include-transitive
+  secrets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - name: Install gitleaks
+        run: |
+          curl -sSfL https://github.com/gitleaks/gitleaks/releases/download/v8.21.2/gitleaks_8.21.2_linux_x64.tar.gz -o gitleaks.tar.gz
+          tar -xzf gitleaks.tar.gz gitleaks
+          sudo install -m 0755 gitleaks /usr/local/bin/gitleaks
+          gitleaks version
+      - name: Secret scan (gitleaks detect)
+        run: gitleaks detect --source . --config .gitleaks.toml --verbose
+
   nakama-integration:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
