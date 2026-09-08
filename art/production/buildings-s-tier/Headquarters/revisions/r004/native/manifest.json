@@ -1,369 +1,369 @@
-{
-  "schemaVersion": 1,
-  "status": "native-runtime-candidate-awaiting-visual-approval",
-  "runtimeInstalled": false,
-  "artApproved": false,
-  "renderedTiers": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-  ],
-  "contract": {
-    "schemaVersion": 1,
-    "building": "Headquarters",
-    "revision": "r004",
-    "purpose": "native-runtime-candidate",
-    "tiers": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-    ],
-    "resolution": [
-      1024,
-      1024
-    ],
-    "colorMode": "RGBA",
-    "transparentFilm": true,
-    "pixelsPerWorldUnit": 112,
-    "pivot": [
-      0.5,
-      0.25
-    ],
-    "cameraProfile": "unity-ortho-30-minus45-v1",
-    "autoFit": false,
-    "samples": 64,
-    "renderEngine": "BLENDER_EEVEE_NEXT",
-    "colorManagement": "AgX",
-    "runtimeInstalled": false,
-    "artApproved": false,
-    "sourceProgression": "tier-spec-r002.json",
-    "correctsRevision": "r003",
-    "tier5VisibleLandmark": {
-      "type": "communications-array",
-      "mastHeightAboveWingWorld": 0.58,
-      "positionRule": "camera-visible front half of the left communications wing",
-      "persistsThroughTier10": true
-    },
-    "guardrails": [
-      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
-      "Tier 1 remains a small beginner shelter with extensive unused foundation.",
-      "Tier 5 must be distinguishable from Tier 4 at gameplay size by its communications array.",
-      "Tier 10 is the unique maximum silhouette and does not exceed the 4x4 footprint.",
-      "No generated concept bitmap may be installed as a runtime sprite.",
-      "Runtime assets remain unchanged until visual approval and import verification."
-    ]
-  },
-  "camera": {
-    "schemaVersion": 1,
-    "id": "unity-ortho-30-minus45-v1",
-    "status": "mathematical-reference-not-runtime-integrated",
-    "unityEulerDegrees": [
-      30,
-      -45,
-      0
-    ],
-    "orthographic": true,
-    "rollDegrees": 0,
-    "worldCoordinates": "Unity x,y,z; y up",
-    "screenCoordinates": "image x right, y down",
-    "cameraRight": [
-      0.7071067811865476,
-      0,
-      0.7071067811865476
-    ],
-    "cameraUp": [
-      -0.3535533905932738,
-      0.8660254037844386,
-      0.3535533905932738
-    ],
-    "cameraForward": [
-      -0.6123724356957945,
-      -0.5,
-      0.6123724356957945
-    ],
-    "framePixels": [
-      1024,
-      1024
-    ],
-    "pixelsPerWorldUnit": 112,
-    "groundOriginPixelsFromTopLeft": [
-      512,
-      768
-    ],
-    "groundPivotNormalizedFromBottomLeft": [
-      0.5,
-      0.25
-    ],
-    "orthographicSize": 4.571428571428571,
-    "cameraCenterOffsetAlongUp": 2.2857142857142856,
-    "groundEdgeAngleDegrees": 26.56505117707799,
-    "autoFit": false,
-    "autoCrop": false,
-    "perBuildingZoom": false,
-    "uniformPixelScaleRequired": true,
-    "gameCameraRotationAllowed": false,
-    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
-    "tolerances": {
-      "geometryNumericError": 1e-09,
-      "rasterLandmarkMaxDeviationPixels": 1,
-      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
-    },
-    "sources": [
-      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
-      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
-    ]
-  },
-  "maxProjectionErrorPixels": 0.00020142613414009247,
-  "blender": "4.5.10 LTS",
-  "dependencies": {
-    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
-    "art\\production\\buildings-s-tier\\Headquarters\\source\\native-r004-spec.json": "aba7a9a0f438eb5c7fa2ca9efb17be45d970d135fef7a635daf7807deb378de2",
-    "art\\production\\buildings-s-tier\\Headquarters\\source\\tier-spec-r002.json": "25219f6388918ebbdb3155444e0d9291c36c30e8fef143946595f334f4ef5fce",
-    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_progression_r002.py": "40618137fd148150a38512b9ab17ddce9cc80dfe4678a9f9debdbe0256c02cc2",
-    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_guides.py": "a3b42cb38bb7e2c7f3ed786e22f0a4929248629b5fdff0aba47875a95e5bf29b",
-    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
-    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
-    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
-    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188"
-  },
-  "activeRuntimeBaseline": {
-    "Headquarters_t1.png": "9f8df0b76c4d2ecdff2d9fb405255c8d55f1f2394f142c0b27b94490d7e3dd6e",
-    "Headquarters_t1.png.meta": "8d7f2acc8656a3e30c16daa7657ef373ac149c6c8743c5f3e0ffe803ff0384c7",
-    "Headquarters_t10.png": "1e5ef44f870bc8eb3f2d21d787cfc225dd3d5c7d75a271ecbaf496d703eddd3e",
-    "Headquarters_t10.png.meta": "5bef270132317bf13a98f3cfa03eff18508ddb4ded92b3e1793208fb0308033e",
-    "Headquarters_t2.png": "ca96ad84a912c9bfc5f1729d29dd39183ee1d650857933b829dd6c0e4600b496",
-    "Headquarters_t2.png.meta": "0145887a68c419def7a310958ad1189e54b272e7037a9e33bcec159b938a7d03",
-    "Headquarters_t3.png": "f4616283ae2b0dde335cf25b69e4c47f4628f0e6bd4d6a926291a8386ef1ab5c",
-    "Headquarters_t3.png.meta": "2b058e7b2389f2324ba8c76b1549e1f2a5e9ad758864b9b4e73d7dac10e111c9",
-    "Headquarters_t4.png": "6b4d4383fcf3e8296ab79d82651319b3767c1d76bf8b539d89db6e36e9ce01c9",
-    "Headquarters_t4.png.meta": "2efc2aa8b46a409c80b54b8d5fcf4b9cfb59c10f067e14f99a3c62f52e916b4c",
-    "Headquarters_t5.png": "cc7cb7c656a712481bb0a97fb48d5b167fa38763bcf7ce339776b523c7c4901e",
-    "Headquarters_t5.png.meta": "c7b99558e9a6d38f6911fd5070abf5dc867de215665f39b25d5c620359a86495",
-    "Headquarters_t6.png": "c8f6d5d1093980525a2fe0441f9bc23d68d19300c91c280b8db50f25262c26f3",
-    "Headquarters_t6.png.meta": "bb8e4c42a8990784d4ba2ffcc8b5ecf8afc65871d1b9fa827ea5aa1fc37751cf",
-    "Headquarters_t7.png": "49720ddf475ab8e520f39f24aff226f9d17c136c21866ffd1a0810c0e6191e2e",
-    "Headquarters_t7.png.meta": "05973709772837d0e8a635fd357a31bad17124879d28999a8de15e9760a45c1c",
-    "Headquarters_t8.png": "60ae7ae3959a3fe92c0c0c2ad54cda5dbbdf77ed19193551202aaf18d3542af7",
-    "Headquarters_t8.png.meta": "23625b02db47f2b1c940e1cfa1bb916fcea95cf1ec512c5ef385b6fb1d7a78f0",
-    "Headquarters_t9.png": "ddedecb86fd7c3b204edb43bc481753900fbc2a538589041d0f36621dd4b313e",
-    "Headquarters_t9.png.meta": "225a5e39f9aa806838abd5acad106a2acc1009c31440ef8b394c2e011c144e7b"
-  },
-  "tiers": [
-    {
-      "tier": 1,
-      "phase": "beginner-survival",
-      "visibleChange": "Small improvised command shelter is established.",
-      "boundsUnity": {
-        "min": [
-          -1.940000057220459,
-          0.0,
-          -1.940000057220459
-        ],
-        "max": [
-          1.940000057220459,
-          1.6600000858306885,
-          1.940000057220459
-        ]
-      },
-      "objects": 43,
-      "image": "Headquarters_t1_native.png",
-      "imageSha256": "00e118719fd274653b6842f08e2004c42789137f179b502ea1376135377a125f"
-    },
-    {
-      "tier": 2,
-      "phase": "secured-survival",
-      "visibleChange": "A permanent entrance airlock and planned foundation frame are added.",
-      "boundsUnity": {
-        "min": [
-          -1.940000057220459,
-          0.0,
-          -1.940000057220459
-        ],
-        "max": [
-          1.940000057220459,
-          1.6600000858306885,
-          1.940000057220459
-        ]
-      },
-      "objects": 53,
-      "image": "Headquarters_t2_native.png",
-      "imageSha256": "1524d2fda79450ba17a82925f1a21780dab53fec1641940baa1e6e064759ecb8"
-    },
-    {
-      "tier": 3,
-      "phase": "stable-core",
-      "visibleChange": "A broad permanent bunker core encloses the original shelter.",
-      "boundsUnity": {
-        "min": [
-          -1.940000057220459,
-          0.0,
-          -1.940000057220459
-        ],
-        "max": [
-          1.940000057220459,
-          2.380000114440918,
-          1.940000057220459
-        ]
-      },
-      "objects": 44,
-      "image": "Headquarters_t3_native.png",
-      "imageSha256": "cab3deec125298b12b56934ce5014e2b7269877592ce5b3aa1310887a4bc09bf"
-    },
-    {
-      "tier": 4,
-      "phase": "first-specialization",
-      "visibleChange": "A substantial right-side service and power wing appears.",
-      "boundsUnity": {
-        "min": [
-          -1.940000057220459,
-          0.0,
-          -1.940000057220459
-        ],
-        "max": [
-          1.940000057220459,
-          2.380000114440918,
-          1.940000057220459
-        ]
-      },
-      "objects": 64,
-      "image": "Headquarters_t4_native.png",
-      "imageSha256": "01cb1fff2f6194e4d8325c33df1448b36c406789d541e62e6dd3f5fde744e2a1"
-    },
-    {
-      "tier": 5,
-      "phase": "broad-command-base",
-      "visibleChange": "A different left-side communications wing completes the broad low base.",
-      "boundsUnity": {
-        "min": [
-          -1.940000057220459,
-          0.0,
-          -1.940000057220459
-        ],
-        "max": [
-          1.940000057220459,
-          2.380000114440918,
-          1.940000057220459
-        ]
-      },
-      "objects": 78,
-      "image": "Headquarters_t5_native.png",
-      "imageSha256": "9478653f710784c7cf20e76c2814f5793667cb0f0cbb37446ce3e616575e066f"
-    },
-    {
-      "tier": 6,
-      "phase": "professional-command",
-      "visibleChange": "A full recessed operations floor replaces the early radio cabin.",
-      "boundsUnity": {
-        "min": [
-          -1.940000057220459,
-          0.0,
-          -1.940000057220459
-        ],
-        "max": [
-          1.940000057220459,
-          2.5250000953674316,
-          1.940000057220459
-        ]
-      },
-      "objects": 94,
-      "image": "Headquarters_t6_native.png",
-      "imageSha256": "265e810b57a0184961953d3c3a1cd86ebe027442cc1bde302967305fb7b52b40"
-    },
-    {
-      "tier": 7,
-      "phase": "fortified-command",
-      "visibleChange": "Both specialized wings become massive functional bastions.",
-      "boundsUnity": {
-        "min": [
-          -1.9450000524520874,
-          0.0,
-          -1.940000057220459
-        ],
-        "max": [
-          1.9450000524520874,
-          3.549999952316284,
-          1.940000057220459
-        ]
-      },
-      "objects": 117,
-      "image": "Headquarters_t7_native.png",
-      "imageSha256": "961a5ef3f42bf64079749a7e56e7d68d319a9f0e66491362d337b98eacd2ce6f"
-    },
-    {
-      "tier": 8,
-      "phase": "dominant-command",
-      "visibleChange": "A heavy transverse armored command bridge joins the bastions.",
-      "boundsUnity": {
-        "min": [
-          -1.9450000524520874,
-          0.0,
-          -1.940000057220459
-        ],
-        "max": [
-          1.9450000524520874,
-          3.549999952316284,
-          1.940000057220459
-        ]
-      },
-      "objects": 133,
-      "image": "Headquarters_t8_native.png",
-      "imageSha256": "9c450be2ba77cb760ccd47e89041ecce0e4a515a1a465773f250ec4957cddaf6"
-    },
-    {
-      "tier": 9,
-      "phase": "strategic-fortress",
-      "visibleChange": "An upper situation room and partial outer armor form an almost complete fortress.",
-      "boundsUnity": {
-        "min": [
-          -1.9450000524520874,
-          0.0,
-          -1.940000057220459
-        ],
-        "max": [
-          1.9450000524520874,
-          4.269999980926514,
-          1.940000057220459
-        ]
-      },
-      "objects": 149,
-      "image": "Headquarters_t9_native.png",
-      "imageSha256": "dbeeac41b6b3ea12ba98635165f683d5976690b40059836b5798b2ba470baa35"
-    },
-    {
-      "tier": 10,
-      "phase": "legendary-endgame",
-      "visibleChange": "Massive crown cheeks and a deep integrated mantle close the legendary endgame fortress.",
-      "boundsUnity": {
-        "min": [
-          -1.9450000524520874,
-          0.0,
-          -1.940000057220459
-        ],
-        "max": [
-          1.9450000524520874,
-          5.480299949645996,
-          1.940000057220459
-        ]
-      },
-      "objects": 201,
-      "image": "Headquarters_t10_native.png",
-      "imageSha256": "36e1b1984cd87fbe5c17026c3a2ca990299b65f1786c08230d6340a58482514f"
-    }
-  ],
-  "source": "Headquarters_progression_r004.blend",
-  "sourceSha256": "18552ff7afcf26c14c42b3649f30a5928d3ba9dd56fd15ccdf694ad9513c87b1"
+﻿{
+    "schemaVersion":  1,
+    "status":  "installed-visual-approved-awaiting-runtime-import",
+    "runtimeInstalled":  true,
+    "artApproved":  true,
+    "renderedTiers":  [
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6,
+                          7,
+                          8,
+                          9,
+                          10
+                      ],
+    "contract":  {
+                     "schemaVersion":  1,
+                     "building":  "Headquarters",
+                     "revision":  "r004",
+                     "purpose":  "native-runtime-candidate",
+                     "tiers":  [
+                                   1,
+                                   2,
+                                   3,
+                                   4,
+                                   5,
+                                   6,
+                                   7,
+                                   8,
+                                   9,
+                                   10
+                               ],
+                     "resolution":  [
+                                        1024,
+                                        1024
+                                    ],
+                     "colorMode":  "RGBA",
+                     "transparentFilm":  true,
+                     "pixelsPerWorldUnit":  112,
+                     "pivot":  [
+                                   0.5,
+                                   0.25
+                               ],
+                     "cameraProfile":  "unity-ortho-30-minus45-v1",
+                     "autoFit":  false,
+                     "samples":  64,
+                     "renderEngine":  "BLENDER_EEVEE_NEXT",
+                     "colorManagement":  "AgX",
+                     "runtimeInstalled":  false,
+                     "artApproved":  false,
+                     "sourceProgression":  "tier-spec-r002.json",
+                     "correctsRevision":  "r003",
+                     "tier5VisibleLandmark":  {
+                                                  "type":  "communications-array",
+                                                  "mastHeightAboveWingWorld":  0.58,
+                                                  "positionRule":  "camera-visible front half of the left communications wing",
+                                                  "persistsThroughTier10":  true
+                                              },
+                     "guardrails":  [
+                                        "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+                                        "Tier 1 remains a small beginner shelter with extensive unused foundation.",
+                                        "Tier 5 must be distinguishable from Tier 4 at gameplay size by its communications array.",
+                                        "Tier 10 is the unique maximum silhouette and does not exceed the 4x4 footprint.",
+                                        "No generated concept bitmap may be installed as a runtime sprite.",
+                                        "Runtime assets remain unchanged until visual approval and import verification."
+                                    ]
+                 },
+    "camera":  {
+                   "schemaVersion":  1,
+                   "id":  "unity-ortho-30-minus45-v1",
+                   "status":  "mathematical-reference-not-runtime-integrated",
+                   "unityEulerDegrees":  [
+                                             30,
+                                             -45,
+                                             0
+                                         ],
+                   "orthographic":  true,
+                   "rollDegrees":  0,
+                   "worldCoordinates":  "Unity x,y,z; y up",
+                   "screenCoordinates":  "image x right, y down",
+                   "cameraRight":  [
+                                       0.7071067811865476,
+                                       0,
+                                       0.7071067811865476
+                                   ],
+                   "cameraUp":  [
+                                    -0.3535533905932738,
+                                    0.8660254037844386,
+                                    0.3535533905932738
+                                ],
+                   "cameraForward":  [
+                                         -0.6123724356957945,
+                                         -0.5,
+                                         0.6123724356957945
+                                     ],
+                   "framePixels":  [
+                                       1024,
+                                       1024
+                                   ],
+                   "pixelsPerWorldUnit":  112,
+                   "groundOriginPixelsFromTopLeft":  [
+                                                         512,
+                                                         768
+                                                     ],
+                   "groundPivotNormalizedFromBottomLeft":  [
+                                                               0.5,
+                                                               0.25
+                                                           ],
+                   "orthographicSize":  4.571428571428571,
+                   "cameraCenterOffsetAlongUp":  2.2857142857142856,
+                   "groundEdgeAngleDegrees":  26.56505117707799,
+                   "autoFit":  false,
+                   "autoCrop":  false,
+                   "perBuildingZoom":  false,
+                   "uniformPixelScaleRequired":  true,
+                   "gameCameraRotationAllowed":  false,
+                   "frameFitsFutureTiers":  "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+                   "tolerances":  {
+                                      "geometryNumericError":  1E-09,
+                                      "rasterLandmarkMaxDeviationPixels":  1,
+                                      "illustrativeImageAngleApproval":  "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+                                  },
+                   "sources":  [
+                                   "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+                                   "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+                               ]
+               },
+    "maxProjectionErrorPixels":  0.00020142613414009247,
+    "blender":  "4.5.10 LTS",
+    "dependencies":  {
+                         "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py":  "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+                         "art\\production\\buildings-s-tier\\Headquarters\\source\\native-r004-spec.json":  "aba7a9a0f438eb5c7fa2ca9efb17be45d970d135fef7a635daf7807deb378de2",
+                         "art\\production\\buildings-s-tier\\Headquarters\\source\\tier-spec-r002.json":  "25219f6388918ebbdb3155444e0d9291c36c30e8fef143946595f334f4ef5fce",
+                         "art\\production\\buildings-s-tier\\Headquarters\\source\\build_progression_r002.py":  "40618137fd148150a38512b9ab17ddce9cc80dfe4678a9f9debdbe0256c02cc2",
+                         "art\\production\\buildings-s-tier\\Headquarters\\source\\build_guides.py":  "a3b42cb38bb7e2c7f3ed786e22f0a4929248629b5fdff0aba47875a95e5bf29b",
+                         "art\\production\\tier04-v1\\kit.py":  "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+                         "art\\production\\tier04-v1\\rig.py":  "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+                         "art\\production\\tier04-v1\\render.py":  "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+                         "art\\production\\tier04-v1\\projection.json":  "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188"
+                     },
+    "activeRuntimeBaseline":  {
+                                  "Headquarters_t1.png":  "9f8df0b76c4d2ecdff2d9fb405255c8d55f1f2394f142c0b27b94490d7e3dd6e",
+                                  "Headquarters_t1.png.meta":  "8d7f2acc8656a3e30c16daa7657ef373ac149c6c8743c5f3e0ffe803ff0384c7",
+                                  "Headquarters_t10.png":  "1e5ef44f870bc8eb3f2d21d787cfc225dd3d5c7d75a271ecbaf496d703eddd3e",
+                                  "Headquarters_t10.png.meta":  "5bef270132317bf13a98f3cfa03eff18508ddb4ded92b3e1793208fb0308033e",
+                                  "Headquarters_t2.png":  "ca96ad84a912c9bfc5f1729d29dd39183ee1d650857933b829dd6c0e4600b496",
+                                  "Headquarters_t2.png.meta":  "0145887a68c419def7a310958ad1189e54b272e7037a9e33bcec159b938a7d03",
+                                  "Headquarters_t3.png":  "f4616283ae2b0dde335cf25b69e4c47f4628f0e6bd4d6a926291a8386ef1ab5c",
+                                  "Headquarters_t3.png.meta":  "2b058e7b2389f2324ba8c76b1549e1f2a5e9ad758864b9b4e73d7dac10e111c9",
+                                  "Headquarters_t4.png":  "6b4d4383fcf3e8296ab79d82651319b3767c1d76bf8b539d89db6e36e9ce01c9",
+                                  "Headquarters_t4.png.meta":  "2efc2aa8b46a409c80b54b8d5fcf4b9cfb59c10f067e14f99a3c62f52e916b4c",
+                                  "Headquarters_t5.png":  "cc7cb7c656a712481bb0a97fb48d5b167fa38763bcf7ce339776b523c7c4901e",
+                                  "Headquarters_t5.png.meta":  "c7b99558e9a6d38f6911fd5070abf5dc867de215665f39b25d5c620359a86495",
+                                  "Headquarters_t6.png":  "c8f6d5d1093980525a2fe0441f9bc23d68d19300c91c280b8db50f25262c26f3",
+                                  "Headquarters_t6.png.meta":  "bb8e4c42a8990784d4ba2ffcc8b5ecf8afc65871d1b9fa827ea5aa1fc37751cf",
+                                  "Headquarters_t7.png":  "49720ddf475ab8e520f39f24aff226f9d17c136c21866ffd1a0810c0e6191e2e",
+                                  "Headquarters_t7.png.meta":  "05973709772837d0e8a635fd357a31bad17124879d28999a8de15e9760a45c1c",
+                                  "Headquarters_t8.png":  "60ae7ae3959a3fe92c0c0c2ad54cda5dbbdf77ed19193551202aaf18d3542af7",
+                                  "Headquarters_t8.png.meta":  "23625b02db47f2b1c940e1cfa1bb916fcea95cf1ec512c5ef385b6fb1d7a78f0",
+                                  "Headquarters_t9.png":  "ddedecb86fd7c3b204edb43bc481753900fbc2a538589041d0f36621dd4b313e",
+                                  "Headquarters_t9.png.meta":  "225a5e39f9aa806838abd5acad106a2acc1009c31440ef8b394c2e011c144e7b"
+                              },
+    "tiers":  [
+                  {
+                      "tier":  1,
+                      "phase":  "beginner-survival",
+                      "visibleChange":  "Small improvised command shelter is established.",
+                      "boundsUnity":  {
+                                          "min":  [
+                                                      -1.940000057220459,
+                                                      0.0,
+                                                      -1.940000057220459
+                                                  ],
+                                          "max":  [
+                                                      1.940000057220459,
+                                                      1.6600000858306885,
+                                                      1.940000057220459
+                                                  ]
+                                      },
+                      "objects":  43,
+                      "image":  "Headquarters_t1_native.png",
+                      "imageSha256":  "00e118719fd274653b6842f08e2004c42789137f179b502ea1376135377a125f"
+                  },
+                  {
+                      "tier":  2,
+                      "phase":  "secured-survival",
+                      "visibleChange":  "A permanent entrance airlock and planned foundation frame are added.",
+                      "boundsUnity":  {
+                                          "min":  [
+                                                      -1.940000057220459,
+                                                      0.0,
+                                                      -1.940000057220459
+                                                  ],
+                                          "max":  [
+                                                      1.940000057220459,
+                                                      1.6600000858306885,
+                                                      1.940000057220459
+                                                  ]
+                                      },
+                      "objects":  53,
+                      "image":  "Headquarters_t2_native.png",
+                      "imageSha256":  "1524d2fda79450ba17a82925f1a21780dab53fec1641940baa1e6e064759ecb8"
+                  },
+                  {
+                      "tier":  3,
+                      "phase":  "stable-core",
+                      "visibleChange":  "A broad permanent bunker core encloses the original shelter.",
+                      "boundsUnity":  {
+                                          "min":  [
+                                                      -1.940000057220459,
+                                                      0.0,
+                                                      -1.940000057220459
+                                                  ],
+                                          "max":  [
+                                                      1.940000057220459,
+                                                      2.380000114440918,
+                                                      1.940000057220459
+                                                  ]
+                                      },
+                      "objects":  44,
+                      "image":  "Headquarters_t3_native.png",
+                      "imageSha256":  "cab3deec125298b12b56934ce5014e2b7269877592ce5b3aa1310887a4bc09bf"
+                  },
+                  {
+                      "tier":  4,
+                      "phase":  "first-specialization",
+                      "visibleChange":  "A substantial right-side service and power wing appears.",
+                      "boundsUnity":  {
+                                          "min":  [
+                                                      -1.940000057220459,
+                                                      0.0,
+                                                      -1.940000057220459
+                                                  ],
+                                          "max":  [
+                                                      1.940000057220459,
+                                                      2.380000114440918,
+                                                      1.940000057220459
+                                                  ]
+                                      },
+                      "objects":  64,
+                      "image":  "Headquarters_t4_native.png",
+                      "imageSha256":  "01cb1fff2f6194e4d8325c33df1448b36c406789d541e62e6dd3f5fde744e2a1"
+                  },
+                  {
+                      "tier":  5,
+                      "phase":  "broad-command-base",
+                      "visibleChange":  "A different left-side communications wing completes the broad low base.",
+                      "boundsUnity":  {
+                                          "min":  [
+                                                      -1.940000057220459,
+                                                      0.0,
+                                                      -1.940000057220459
+                                                  ],
+                                          "max":  [
+                                                      1.940000057220459,
+                                                      2.380000114440918,
+                                                      1.940000057220459
+                                                  ]
+                                      },
+                      "objects":  78,
+                      "image":  "Headquarters_t5_native.png",
+                      "imageSha256":  "9478653f710784c7cf20e76c2814f5793667cb0f0cbb37446ce3e616575e066f"
+                  },
+                  {
+                      "tier":  6,
+                      "phase":  "professional-command",
+                      "visibleChange":  "A full recessed operations floor replaces the early radio cabin.",
+                      "boundsUnity":  {
+                                          "min":  [
+                                                      -1.940000057220459,
+                                                      0.0,
+                                                      -1.940000057220459
+                                                  ],
+                                          "max":  [
+                                                      1.940000057220459,
+                                                      2.5250000953674316,
+                                                      1.940000057220459
+                                                  ]
+                                      },
+                      "objects":  94,
+                      "image":  "Headquarters_t6_native.png",
+                      "imageSha256":  "265e810b57a0184961953d3c3a1cd86ebe027442cc1bde302967305fb7b52b40"
+                  },
+                  {
+                      "tier":  7,
+                      "phase":  "fortified-command",
+                      "visibleChange":  "Both specialized wings become massive functional bastions.",
+                      "boundsUnity":  {
+                                          "min":  [
+                                                      -1.9450000524520874,
+                                                      0.0,
+                                                      -1.940000057220459
+                                                  ],
+                                          "max":  [
+                                                      1.9450000524520874,
+                                                      3.549999952316284,
+                                                      1.940000057220459
+                                                  ]
+                                      },
+                      "objects":  117,
+                      "image":  "Headquarters_t7_native.png",
+                      "imageSha256":  "961a5ef3f42bf64079749a7e56e7d68d319a9f0e66491362d337b98eacd2ce6f"
+                  },
+                  {
+                      "tier":  8,
+                      "phase":  "dominant-command",
+                      "visibleChange":  "A heavy transverse armored command bridge joins the bastions.",
+                      "boundsUnity":  {
+                                          "min":  [
+                                                      -1.9450000524520874,
+                                                      0.0,
+                                                      -1.940000057220459
+                                                  ],
+                                          "max":  [
+                                                      1.9450000524520874,
+                                                      3.549999952316284,
+                                                      1.940000057220459
+                                                  ]
+                                      },
+                      "objects":  133,
+                      "image":  "Headquarters_t8_native.png",
+                      "imageSha256":  "9c450be2ba77cb760ccd47e89041ecce0e4a515a1a465773f250ec4957cddaf6"
+                  },
+                  {
+                      "tier":  9,
+                      "phase":  "strategic-fortress",
+                      "visibleChange":  "An upper situation room and partial outer armor form an almost complete fortress.",
+                      "boundsUnity":  {
+                                          "min":  [
+                                                      -1.9450000524520874,
+                                                      0.0,
+                                                      -1.940000057220459
+                                                  ],
+                                          "max":  [
+                                                      1.9450000524520874,
+                                                      4.269999980926514,
+                                                      1.940000057220459
+                                                  ]
+                                      },
+                      "objects":  149,
+                      "image":  "Headquarters_t9_native.png",
+                      "imageSha256":  "dbeeac41b6b3ea12ba98635165f683d5976690b40059836b5798b2ba470baa35"
+                  },
+                  {
+                      "tier":  10,
+                      "phase":  "legendary-endgame",
+                      "visibleChange":  "Massive crown cheeks and a deep integrated mantle close the legendary endgame fortress.",
+                      "boundsUnity":  {
+                                          "min":  [
+                                                      -1.9450000524520874,
+                                                      0.0,
+                                                      -1.940000057220459
+                                                  ],
+                                          "max":  [
+                                                      1.9450000524520874,
+                                                      5.480299949645996,
+                                                      1.940000057220459
+                                                  ]
+                                      },
+                      "objects":  201,
+                      "image":  "Headquarters_t10_native.png",
+                      "imageSha256":  "36e1b1984cd87fbe5c17026c3a2ca990299b65f1786c08230d6340a58482514f"
+                  }
+              ],
+    "source":  "Headquarters_progression_r004.blend",
+    "sourceSha256":  "18552ff7afcf26c14c42b3649f30a5928d3ba9dd56fd15ccdf694ad9513c87b1"
 }
