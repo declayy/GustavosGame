@@ -23,6 +23,23 @@ document is the how-to for the full conversion.
   GitHub via the LFS API
 - dead junk eliminated from history entirely
 
+## Proven numbers (rig run 2026-09-08, disposable clone, no pushes)
+
+| Metric | Before | After (incl. mandatory `git gc` post-migrate) |
+| --- | --- | --- |
+| git pack `.git/objects/pack` | 741 MB (2 packs) | **1.25 MB** (1 pack, 2889 objects) |
+| commits | 8 (shallow-grafted) | 9 |
+| tracked files | 3067 | 3067 |
+| LFS pointer files in history | 0 | 1282 |
+| LFS object store `.git/lfs/objects` | 0 | ~1085 MB (raw historical copies) |
+| content integrity (`tier10.blend`) | baseline SHA256 `645BCFA3…` | identical post-`lfs pull` |
+| fresh clone incl. `git lfs pull` | – | `git status` clean |
+
+Local disk tradeoff: `.git` grows from ~741 MB (compressed pack) to ~1.09 GB
+(uncompressed LFS store). The win is push size (~1.25 MB pack) and on-demand
+clone (`GIT_LFS_SKIP_SMUDGE=1 git clone`; hydrate selectively with
+`git lfs pull`).
+
 ## Rig (all disposable, nothing touches `F:\GitHub\GustavosGame` or origin)
 
 All commands from a scratch dir, e.g. `C:\Users\Gstv\AppData\Local\Temp\opencode\ggprep`.
@@ -77,8 +94,11 @@ migrate all refs:
 git lfs migrate info --everything              # estimate first
 git lfs migrate import --include="*.blend,*.blend1,*.fbx,*.glb,*.png,*.jpg,*.jpeg,*.webp,*.gif,*.tga" --everything
 git lfs install                                # never hurts
-git add .gitattributes
-git commit -m "Assets: store binaries via Git LFS (history migration)"
+# MANDATORY after migrate: pack still holds the old 750 MB blobs until GC.
+git reflog expire --expire=now --all
+git gc --prune=now --aggressive
+git add .
+git commit --allow-empty -m "Assets: store binaries via Git LFS (history migration) [packed]"
 ```
 
 Note: `--include` in step 4 does NOT bring back `.blend1` (already purged in
@@ -87,7 +107,7 @@ step 3). Keep the list identical to the current `.gitattributes` intent.
 ### 5. Verification
 
 ```powershell
-git count-objects -vH                 # look at size-pack
+git count-objects -vH                 # expect size-pack ~1.25 MiB after gc (fresh run: see Proven numbers)
 git lfs ls-files --all | Measure-Object | Select -ExpandProperty Count   # pointers in history
 # Fresh second clone to prove a collaborator experience:
 git clone gg-work gg-verify
