@@ -1,14 +1,7 @@
 # Normalize all text files to LF in the repository (Windows checkout converts to CRLF).
 * text=auto
 
-# Git LFS for binary assets.
-#
-# IMPORTANT: The filters below must stay inactive for types that are already
-# tracked as REGULAR Git blobs (the pack contains ~850 MB of them, e.g. .png/.blend/.fbx).
-# Activating a filter before `git lfs migrate` breaks checkout/restore on every
-# clone ("should have been pointers, but weren't"). The migration rig, re-enable
-# step and push-after-approval procedure live in docs/git-lfs-migration.md.
-# Keep only types with ZERO tracked files filtered.
+# Git LFS for binary assets (history migration applied 2026-09-08; see docs/git-lfs-migration.md).
 *.safetensors filter=lfs diff=lfs merge=lfs -text
 *.ckpt   filter=lfs diff=lfs merge=lfs -text
 *.onnx   filter=lfs diff=lfs merge=lfs -text
