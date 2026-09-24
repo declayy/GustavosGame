@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "status": "native-sawmill-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "artApproved": false,
+    "autoFit": false,
+    "building": "Sawmill",
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "colorManagement": "AgX",
+    "colorMode": "RGBA",
+    "displayName": "Sägewerk",
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a small open saw table with much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "The wooden saw core with blade, frame saw and log stacks stays readable at every tier; human-scale benches and doors do not grow.",
+      "No furnace, molten glow, slag or steel-mill silhouette at any tier.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ],
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "forbiddenSilhouette": "steel mill furnace, slag or molten glow, residential house facade or HQ command symbols",
+      "maximumTier10HeightWorld": 3.6,
+      "requiredSilhouette": "mechanized sawmill with wood stacks, frame saw and circular saw tables, cutting line, sorting racks and log infeed"
+    },
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "purpose": "native-composition-anchor",
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "revision": "r001",
+    "runtimeInstalled": false,
+    "samples": 64,
+    "schemaVersion": 1,
+    "sourceProgression": "tier-spec-v1.json",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transparentFilm": true
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "Sawmill_t1.png": "6001c87f64f5ac30058e04d8ab0a3a3b7427bb33cf0eaa45efa27e4e795ee1d5",
+    "Sawmill_t1.png.meta": "36e3a05aa9f2b6a671f91e9d310b0e7621350c9ddb6f91e2eaf79a7d9dece713",
+    "Sawmill_t10.png": "945bdd41b05ccc9be1cab3ddd6b9cc6207638277e440d6c1b2e564800c6438d2",
+    "Sawmill_t10.png.meta": "770f9260e9eabf2c0904f8d32eda5808559cc27c3d23c0e7f28784d3c8de26e9",
+    "Sawmill_t2.png": "f689e3da0878306f06dab541e7bec3e8590e6db8c7e36b76d77233021b36e8f2",
+    "Sawmill_t2.png.meta": "b188b2f9a45d8a4b2e21533243ae5b210d33eed7184b1ada8a3fd8eb2a7378b7",
+    "Sawmill_t3.png": "d19ed466c2456be5aba511aefc8659e1c86c250fdda05e533eb1495da30ed01d",
+    "Sawmill_t3.png.meta": "ef3c2b1f2886f7ec40de998ab2797307e236bbab466b5d5eb5eda52589d1c55c",
+    "Sawmill_t4.png": "68ca7df6d4b9ccf0b9209de3beeecb19e55dc15091adef42609a5d6f21ade8b0",
+    "Sawmill_t4.png.meta": "8908a0c8e252e0a29e33c6e4705d6a9d1b06667f19b4962c45485e3b998ee32a",
+    "Sawmill_t5.png": "9324e9ef820fd7efb0cbdc3b6965b68cb87dc9989f5d31801ce98fa6d8ab5faf",
+    "Sawmill_t5.png.meta": "5fef45d91eaba2ae76070cc802748a69ffb1f324390148c4bcfe330c0b8979d0",
+    "Sawmill_t6.png": "cad7a780fc6be2fb7852fa81609b74959980a03b3f74fc6f8011e194bf001faa",
+    "Sawmill_t6.png.meta": "b0afd006721f1c57eca7b5e8bbef0879eb92e105fa10d45f06a6516f0d2c19d9",
+    "Sawmill_t7.png": "d174361abf98667611424b9161b86bd9547f29af22c75984e2d8965b5d895b8f",
+    "Sawmill_t7.png.meta": "96d187142bfaa08b3b9039d6ab259104ad205a7b94dbef9f7f7e85c1190bf057",
+    "Sawmill_t8.png": "2041d10d24468c356068db660a00a9835e2a1e48e23cef01c9b97f7130bc9b1f",
+    "Sawmill_t8.png.meta": "314f09590793c140f30b91affdc707a90249aca0aef80ef2ddcd954f46977961",
+    "Sawmill_t9.png": "30b048765bb5c2b8bd698b78cf10003d12775032af6f68530908e48466e082c3",
+    "Sawmill_t9.png.meta": "a1976429c2fbb1578c9c8fb314b8d2a1a015df7792dea53cb173c1d94fded4ff"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Sawmill\\source\\build_native_r001.py": "99735e5c1b55b8ea370024d1d7eaa7281d555ea4089f817f41a07b05dc26227e",
+    "art\\production\\buildings-s-tier\\Sawmill\\source\\native-r001-spec.json": "b50ac0e8c65178492d476c86e350ea941a9de14758e4eca4304c486a22ed8b98",
+    "art\\production\\buildings-s-tier\\Sawmill\\source\\tier-spec-v1.json": "84ba902b531936d1e9b2ea03d637aa28bea2c804a1cd7104885f1f27b8749c0b",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "An open saw table with a circular saw blade and loose log stacks is established.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.0149999856948853,
+          1.4700000286102295
+        ]
+      },
+      "objects": 25,
+      "image": "Sawmill_t1_native.png",
+      "imageSha256": "42415c1f4182aff860d64c3789bd7ded57afd94b66e1b64e2b619ca151335e7f"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "An integrated log infeed with travelling bridge plus a covered protective store completes the self-sufficient sawmill.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4925000667572021
+        ],
+        "max": [
+          1.477500081062317,
+          3.629999876022339,
+          1.4700000286102295
+        ]
+      },
+      "objects": 132,
+      "image": "Sawmill_t10_native.png",
+      "imageSha256": "48ac36f8f8b7a3b2c90280af7560c381a7993910eb157166be92eb2cbf8687e4"
+    }
+  ],
+  "source": "Sawmill_anchors_r001.blend",
+  "sourceSha256": "544c56f3719f4fba8265f111b12220ff7f8d766228211b3da824057fc69965d1"
+}

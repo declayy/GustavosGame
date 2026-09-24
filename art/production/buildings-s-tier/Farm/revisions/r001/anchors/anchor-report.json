@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "status": "native-farm-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "schemaVersion": 1,
+    "building": "Farm",
+    "displayName": "Farm",
+    "revision": "r001",
+    "purpose": "native-composition-anchor",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "resolution": [
+      1024,
+      1024
+    ],
+    "colorMode": "RGBA",
+    "transparentFilm": true,
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "autoFit": false,
+    "samples": 64,
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "colorManagement": "AgX",
+    "runtimeInstalled": false,
+    "artApproved": false,
+    "sourceProgression": "tier-spec-v1.json",
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 3.2,
+      "forbiddenSilhouette": "residential house facade, factory halls and chimneys, lush park greenery or hq command symbols",
+      "requiredSilhouette": "intensive food production farm with protected beds, matte-glazed greenhouses, irrigation channels and a water treatment basin"
+    },
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a small fenced bed plot with much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "The farm stays the lowest family at every tier; beds, glass and squat silos never read as house, factory or HQ.",
+      "Muted end-time palette only: dusty soil, weathered frames, tarps; no saturated greens.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ]
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "Farm_t1.png": "1dcbff9b315f95fde54d035292f6d35083f70faa8ca3171d15c1174c04709937",
+    "Farm_t1.png.meta": "1bec0fe220daefca476447e91c37cef724a5fcf752a907edfd7459ddfdc1b461",
+    "Farm_t10.png": "8df68bbf8fccd6999b076f12b5ab95bce2ea5e8b2fea5590bd5ca249a7e2be51",
+    "Farm_t10.png.meta": "957e064f1faca7f2e59a414e35afd7fa2e672e02f6ce7af2ff675bafc89b09dd",
+    "Farm_t2.png": "1bbabc53efac3403e0123c4d9a4ba379d66147dd0c538ec8c7619288811171c5",
+    "Farm_t2.png.meta": "1ffcf0ec8f4b09a2cbcff1f0daf0013236b877a8e04d71bf904ffc5a922491b2",
+    "Farm_t3.png": "ea7243b02c5df1e27ae460731035d83d283dfff81d93f9cb08eda4bcaa7cd715",
+    "Farm_t3.png.meta": "08e824514b5ba42e4078ba3189e633246d25c617ec9c0f6f01fa6c92f2472fc0",
+    "Farm_t4.png": "1f088848aae0b4893fa6bcd1a99f4a8722e9d7b10ad603727b5e4b1f099a5cde",
+    "Farm_t4.png.meta": "afd53072375fe94481fe0510668ed19026c8de4e9ae56d3cd3e06c370a5a0f4e",
+    "Farm_t5.png": "d3bbb16abd918c219e27cb94b30339c290c0c5a1056fdc4a913b447ed8c16c30",
+    "Farm_t5.png.meta": "7f0cfd6d30073303080da7ae329aed9c4215ffd6762bf2dc6347b9c15325d117",
+    "Farm_t6.png": "58251110fb27d00e4fd17c3691930eac79ef3580edbaa6d0331b63734eb2372a",
+    "Farm_t6.png.meta": "39c2f1955a171b25957ac88a2f1cb6cb3ab0be2b3441ebc5e91c59940fcf2de3",
+    "Farm_t7.png": "6aa83633e6dd1b9c3341ef9ce0fd3e4560b4e46dcd0d374974a146e31d524f10",
+    "Farm_t7.png.meta": "026318e2a301aedb89fa5e10d7082d346abec75656c4ac43a62c890caab476a2",
+    "Farm_t8.png": "831c00143ee53bdb13e5a4b8e5f904f59e0329db9ae7ef4cb11100e591ee2ae0",
+    "Farm_t8.png.meta": "679e2197482c07985110e3809f55f1beb4b345096f315132b21be8d00a0a2b31",
+    "Farm_t9.png": "ba7b5043b386022e06308dab50edb64e630a848c5e9dfe3d865977b047a8f8d7",
+    "Farm_t9.png.meta": "1624b6b48bcbb7fd4743e680e1fa1083337f080adedd33aa7615521e5c6d0a27"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Farm\\source\\build_native_r001.py": "11e9a814ef2e920431bad7142ae07f543c276ad6818c7276a8adada3ca84bc7d",
+    "art\\production\\buildings-s-tier\\Farm\\source\\native-r001-spec.json": "f61062f810dd3c6a1b665b6416aa92fec5f445fcfd0364874b50353af70a8937",
+    "art\\production\\buildings-s-tier\\Farm\\source\\tier-spec-v1.json": "78cc8ce497a2cbac4e978809436948c5888964af8f34e665c96fb41eec50b55b",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "A fenced soil plot with two protected bed rows, low hoop covers and a work light is established.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          0.9050000309944153,
+          1.4700000286102295
+        ]
+      },
+      "objects": 30,
+      "image": "Farm_t1_native.png",
+      "imageSha256": "596eccb8e0506e7c0a6dee359cf394e1f7f0767ab1d905839ee01f3b9b25b467"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "An integrated intensive food hall with a central glasshouse body, roof tank and storage silo completes the self-sufficient facility.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          3.2350001335144043,
+          1.4700000286102295
+        ]
+      },
+      "objects": 161,
+      "image": "Farm_t10_native.png",
+      "imageSha256": "d23af1d779f049fa68b27d55a65e49fe15580f0bfe8fd1ba3e9675710c7e5474"
+    }
+  ],
+  "source": "Farm_anchors_r001.blend",
+  "sourceSha256": "d7c18214d4b8e8e3f1248889f3d269cfb4457824e5ac1be2255e58b6a6247c91"
+}

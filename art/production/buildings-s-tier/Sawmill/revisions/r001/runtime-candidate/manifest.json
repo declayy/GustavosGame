@@ -1,0 +1,70 @@
+{
+  "building": "Sawmill",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Sawmill_t1.png",
+      "sha256": "b51a535357344dd32ccf34d4b3fc72ba787f57245deb4b66edb1ca2e2d1abcb1",
+      "bytes": 337134
+    },
+    {
+      "tier": 2,
+      "file": "Sawmill_t2.png",
+      "sha256": "82969e0d2c3eb081a50d5234b3e1671b733d80feea0c219b0ced8ee40de2f237",
+      "bytes": 352257
+    },
+    {
+      "tier": 3,
+      "file": "Sawmill_t3.png",
+      "sha256": "207704c0b4eee4c5c9689d2347c1cfff7355b9ece46dd9895c3b40f4ee56f9db",
+      "bytes": 390180
+    },
+    {
+      "tier": 4,
+      "file": "Sawmill_t4.png",
+      "sha256": "749f242f051983b539605a38b7f4e65f3e34b5269b270dd83aa7570333b44324",
+      "bytes": 398369
+    },
+    {
+      "tier": 5,
+      "file": "Sawmill_t5.png",
+      "sha256": "faabb5df632817f70df736c1bc594d84901fdd8dd9f7e9bd2d9211aa570370d3",
+      "bytes": 414190
+    },
+    {
+      "tier": 6,
+      "file": "Sawmill_t6.png",
+      "sha256": "b8ff641a956e67222702449f8b9259702c00a42b7ae798896e72a38e5aaead08",
+      "bytes": 429120
+    },
+    {
+      "tier": 7,
+      "file": "Sawmill_t7.png",
+      "sha256": "8ca8ba94168123c3c394f85d4f57063cedd63e976750821713336cab3abb0344",
+      "bytes": 441806
+    },
+    {
+      "tier": 8,
+      "file": "Sawmill_t8.png",
+      "sha256": "a586e59d45ace21c25517148ffba96546befce5a06f7083e5746a89fb452278f",
+      "bytes": 475667
+    },
+    {
+      "tier": 9,
+      "file": "Sawmill_t9.png",
+      "sha256": "ce8284f391d3ab09afbb733b87f71807f50e202220a851ddbb6d11ad6f07aabb",
+      "bytes": 523079
+    },
+    {
+      "tier": 10,
+      "file": "Sawmill_t10.png",
+      "sha256": "769f826e2062d907b5c6fd42f8275795fd0f0b0e70740982e78086dec9818025",
+      "bytes": 533839
+    }
+  ]
+}

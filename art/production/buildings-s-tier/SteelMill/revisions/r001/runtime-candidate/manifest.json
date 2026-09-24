@@ -1,0 +1,70 @@
+{
+  "building": "SteelMill",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "SteelMill_t1.png",
+      "sha256": "542d2d65aa11819a62e597c4a051b865a7dca88df83d59a66ccaf49e6877b362",
+      "bytes": 347698
+    },
+    {
+      "tier": 2,
+      "file": "SteelMill_t2.png",
+      "sha256": "9c86c96509e71882eebd741956b64d8ccdcc4aa164f0620101674255c9bb1f7e",
+      "bytes": 356637
+    },
+    {
+      "tier": 3,
+      "file": "SteelMill_t3.png",
+      "sha256": "e7c5a1bac12782f62b61d8792268a5865111570701fdb69ba3acb195a62833de",
+      "bytes": 383836
+    },
+    {
+      "tier": 4,
+      "file": "SteelMill_t4.png",
+      "sha256": "50581dd8deef5eab2726f6b161bdbf7837aa0e9f834a1d24e3691337edab1380",
+      "bytes": 400612
+    },
+    {
+      "tier": 5,
+      "file": "SteelMill_t5.png",
+      "sha256": "474faf67cac859344134ba4edaa8521aca788d9265273c5b74776711ba7d2127",
+      "bytes": 419252
+    },
+    {
+      "tier": 6,
+      "file": "SteelMill_t6.png",
+      "sha256": "6d54b49a87ce3d86818552ce2bc80cdb4b3e84862f32263b16cd5c58acdda105",
+      "bytes": 426870
+    },
+    {
+      "tier": 7,
+      "file": "SteelMill_t7.png",
+      "sha256": "1277b823dd2b8e5715dfd3e8896660a3dba0b03c4d8a7fcc4313c3735e65f3b4",
+      "bytes": 442158
+    },
+    {
+      "tier": 8,
+      "file": "SteelMill_t8.png",
+      "sha256": "d9250e427e3f430f9d685ce76d0ffd856da01d5434d07c44ed3a0ddfef395ddd",
+      "bytes": 462787
+    },
+    {
+      "tier": 9,
+      "file": "SteelMill_t9.png",
+      "sha256": "29ab1a093fd79fecf7f1db4eb85cde0ac91e83b47548c2ba615b8f371e182697",
+      "bytes": 514189
+    },
+    {
+      "tier": 10,
+      "file": "SteelMill_t10.png",
+      "sha256": "4325d82cfd755d42799c54494cd00c7349a0921ccdd00da92b521ea2b1441817",
+      "bytes": 532409
+    }
+  ]
+}

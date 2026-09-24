@@ -1,0 +1,70 @@
+{
+  "building": "Wall_corner",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Wall_corner_t1.png",
+      "sha256": "e981e2d6fc23b1f6ca66627697cff3ed48290f5d42af8b478fd0511a5f6c0d5b",
+      "bytes": 319675
+    },
+    {
+      "tier": 2,
+      "file": "Wall_corner_t2.png",
+      "sha256": "844a53f06e118c16a7dee9aa83c966f08b8b6f79199e3abb9a8cd150609a4804",
+      "bytes": 334788
+    },
+    {
+      "tier": 3,
+      "file": "Wall_corner_t3.png",
+      "sha256": "38036ac9fa070547a860a9645ec53fcab9598520d0aeea654226ffdde208043e",
+      "bytes": 357469
+    },
+    {
+      "tier": 4,
+      "file": "Wall_corner_t4.png",
+      "sha256": "db8e2e5975890105ea5ea9692546076609eb5982cff2e7394441c89f646464e6",
+      "bytes": 368516
+    },
+    {
+      "tier": 5,
+      "file": "Wall_corner_t5.png",
+      "sha256": "bfae91e7becb0835633a16ec63ead8e438a184dcb5651c1bbaab1e0309b0d95d",
+      "bytes": 380852
+    },
+    {
+      "tier": 6,
+      "file": "Wall_corner_t6.png",
+      "sha256": "3724f916056216a7740fd90e869b67e30c66867f9fd833689ea6306c129dbce6",
+      "bytes": 398635
+    },
+    {
+      "tier": 7,
+      "file": "Wall_corner_t7.png",
+      "sha256": "e1500238683239e7e56e6498864206e60f68a7bbcc84e8d8c3d8833ed46f68ab",
+      "bytes": 404779
+    },
+    {
+      "tier": 8,
+      "file": "Wall_corner_t8.png",
+      "sha256": "2f262c637fef26f39d73fb850469788e419a88bcb616946c7ac39a4a5bff793a",
+      "bytes": 414527
+    },
+    {
+      "tier": 9,
+      "file": "Wall_corner_t9.png",
+      "sha256": "27bbab4058776904d8fac9be5618db4d88f5f12d387e83104763438023f8860f",
+      "bytes": 437654
+    },
+    {
+      "tier": 10,
+      "file": "Wall_corner_t10.png",
+      "sha256": "0b99b254394b6245bf063111bc180759216acc6b75bbf29fa27dd28a44f968ee",
+      "bytes": 456790
+    }
+  ]
+}

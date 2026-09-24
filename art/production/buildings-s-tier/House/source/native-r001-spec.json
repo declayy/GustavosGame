@@ -1,0 +1,55 @@
+{
+  "artApproved": false,
+  "building": "House",
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "colorManagement": "AgX",
+  "colorMode": "RGBA",
+  "displayName": "Wohnhaus",
+  "guardrails": [
+    "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+    "Tier 1 remains a small repaired shelter with much free footprint.",
+    "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+    "The warm residential core stays readable at every tier; human-scale doors and windows do not grow.",
+    "No generated concept bitmap may be installed as a runtime sprite.",
+    "Runtime assets remain unchanged until visual approval and import verification."
+  ],
+  "hierarchyGuards": {
+    "footprintWorld": [
+      3,
+      3
+    ],
+    "forbiddenSilhouette": "hq command tower, barracks copy, laboratory cells, naked factory",
+    "maximumTier10HeightWorld": 3.8,
+    "requiredSilhouette": "lived-in resilient residential house with porch, side wings, closed courtyard and roof terraces"
+  },
+  "pivot": [
+    0.5,
+    0.25
+  ],
+  "pixelsPerWorldUnit": 112,
+  "purpose": "native-composition-anchor",
+  "renderEngine": "BLENDER_EEVEE_NEXT",
+  "resolution": [
+    1024,
+    1024
+  ],
+  "revision": "r001",
+  "runtimeInstalled": false,
+  "samples": 64,
+  "schemaVersion": 1,
+  "sourceProgression": "tier-spec-v1.json",
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "transparentFilm": true,
+  "autoFit": false
+}

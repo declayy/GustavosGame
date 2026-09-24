@@ -1,0 +1,137 @@
+{
+  "status": "native-hospital-candidate-not-installed",
+  "building": "Hospital",
+  "tiers": 10,
+  "resolution": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "minimumAdjacentRgbRms": 0.03170638023402884,
+  "adjacentDifferences": [
+    {
+      "from": "Hospital_t10_native",
+      "to": "Hospital_t1_native",
+      "normalizedRgbRms": 0.13706556295256575
+    },
+    {
+      "from": "Hospital_t1_native",
+      "to": "Hospital_t2_native",
+      "normalizedRgbRms": 0.0586211522547269
+    },
+    {
+      "from": "Hospital_t2_native",
+      "to": "Hospital_t3_native",
+      "normalizedRgbRms": 0.09545654513254975
+    },
+    {
+      "from": "Hospital_t3_native",
+      "to": "Hospital_t4_native",
+      "normalizedRgbRms": 0.03170638023402884
+    },
+    {
+      "from": "Hospital_t4_native",
+      "to": "Hospital_t5_native",
+      "normalizedRgbRms": 0.034840121542598405
+    },
+    {
+      "from": "Hospital_t5_native",
+      "to": "Hospital_t6_native",
+      "normalizedRgbRms": 0.03955077972036215
+    },
+    {
+      "from": "Hospital_t6_native",
+      "to": "Hospital_t7_native",
+      "normalizedRgbRms": 0.055154675768679155
+    },
+    {
+      "from": "Hospital_t7_native",
+      "to": "Hospital_t8_native",
+      "normalizedRgbRms": 0.06913970084746292
+    },
+    {
+      "from": "Hospital_t8_native",
+      "to": "Hospital_t9_native",
+      "normalizedRgbRms": 0.09111704864859368
+    }
+  ],
+  "alphaCoverage": [
+    0.15374755859375,
+    0.0643310546875,
+    0.07350921630859375,
+    0.07899761199951172,
+    0.08323097229003906,
+    0.08824729919433594,
+    0.09179401397705078,
+    0.10250377655029297,
+    0.10819339752197266,
+    0.15233802795410156
+  ],
+  "alphaExtremaAllTiers": true,
+  "lowerThanSameTierHeadquarters": [
+    {
+      "tier": 1,
+      "familyMaxUp": 1.1699999570846558,
+      "hqMaxUp": 1.6600000858306885,
+      "lower": true
+    },
+    {
+      "tier": 2,
+      "familyMaxUp": 1.4500000476837158,
+      "hqMaxUp": 1.6600000858306885,
+      "lower": true
+    },
+    {
+      "tier": 3,
+      "familyMaxUp": 1.909999966621399,
+      "hqMaxUp": 2.380000114440918,
+      "lower": true
+    },
+    {
+      "tier": 4,
+      "familyMaxUp": 1.909999966621399,
+      "hqMaxUp": 2.380000114440918,
+      "lower": true
+    },
+    {
+      "tier": 5,
+      "familyMaxUp": 1.909999966621399,
+      "hqMaxUp": 2.380000114440918,
+      "lower": true
+    },
+    {
+      "tier": 6,
+      "familyMaxUp": 2.1549999713897705,
+      "hqMaxUp": 2.5250000953674316,
+      "lower": true
+    },
+    {
+      "tier": 7,
+      "familyMaxUp": 2.2699999809265137,
+      "hqMaxUp": 3.549999952316284,
+      "lower": true
+    },
+    {
+      "tier": 8,
+      "familyMaxUp": 2.440000057220459,
+      "hqMaxUp": 3.549999952316284,
+      "lower": true
+    },
+    {
+      "tier": 9,
+      "familyMaxUp": 3.369999885559082,
+      "hqMaxUp": 4.269999980926514,
+      "lower": true
+    },
+    {
+      "tier": 10,
+      "familyMaxUp": 3.490000009536743,
+      "hqMaxUp": 5.480299949645996,
+      "lower": true
+    }
+  ],
+  "activeRuntimeFilesUnchanged": 20,
+  "runtimeInstalled": false,
+  "artApproved": false
+}

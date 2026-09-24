@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "building": "Wall_straight",
+  "displayName": "Gerade Mauer",
+  "revision": "r001",
+  "purpose": "native-composition-anchor",
+  "tiers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "resolution": [1024, 1024],
+  "colorMode": "RGBA",
+  "transparentFilm": true,
+  "pixelsPerWorldUnit": 112,
+  "pivot": [0.5, 0.25],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "autoFit": false,
+  "samples": 64,
+  "renderEngine": "BLENDER_EEVEE_NEXT",
+  "colorManagement": "AgX",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "sourceProgression": "tier-spec-v1.json",
+  "hierarchyGuards": {
+    "footprintWorld": [3, 3],
+    "maximumTier10HeightWorld": 3.9,
+    "forbiddenSilhouette": "residential house facade, barracks copy, naked factory, hospital ward or hq command symbols",
+    "requiredSilhouette": "straight defensive wall along the X axis with walkway, parapet with crenellations and joint heads"
+  },
+  "guardrails": [
+    "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+    "Wall runs along the X axis through z=0 with 0.6 thickness; walkway heights follow 0.80 + 0.22*(T-1), shared with Wall_corner, Wall_gate and Wall_tower.",
+    "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+    "Tier 1 remains a low timber barricade with much free footprint; the wall never covers the full tile.",
+    "No generated concept bitmap may be installed as a runtime sprite.",
+    "Runtime assets remain unchanged until visual approval and import verification."
+  ]
+}

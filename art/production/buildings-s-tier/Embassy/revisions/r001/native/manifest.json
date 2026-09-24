@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "status": "native-embassy-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "contract": {
+    "schemaVersion": 1,
+    "building": "Embassy",
+    "displayName": "Botschaft",
+    "revision": "r001",
+    "purpose": "native-composition-anchor",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "resolution": [
+      1024,
+      1024
+    ],
+    "colorMode": "RGBA",
+    "transparentFilm": true,
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "autoFit": false,
+    "samples": 64,
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "colorManagement": "AgX",
+    "runtimeInstalled": false,
+    "artApproved": false,
+    "sourceProgression": "tier-spec-v1.json",
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 4.2,
+      "forbiddenSilhouette": "palace residence, barracks fortress, factory hall or HQ command symbols",
+      "requiredSilhouette": "diplomatic embassy with negotiation pavilion, reception hall, council wing and protective ring"
+    },
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a modest negotiation outpost with much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "The open reception hall stays readable at every tier; human-scale tables and doors do not grow.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ]
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "Embassy_t1.png": "778c90f5c7b63f220093565dd4741c6a0f5f4f8dac92aa4259532645261a7df2",
+    "Embassy_t1.png.meta": "17cac4808dc2bd4b1f234b2392559e80a42c54fd069f665071e803159e9fec88",
+    "Embassy_t10.png": "44ea150c6b5b9f23926220dfa010c52adc0d5e60eb521d0f80d09ad8ff8d9e1b",
+    "Embassy_t10.png.meta": "726141b011b3d24e2c737412925c9d98094a540a96b1b257418a4a132558f72a",
+    "Embassy_t2.png": "4e8df7398120d41a7e92dc2be514c8a257b319a5115d0136766ec75e5a2a61b5",
+    "Embassy_t2.png.meta": "7817ffbacf23a47b63799d4e6190fbfab1ab764c69a5d5f2b960cc596aeb2ae5",
+    "Embassy_t3.png": "16af01ca96d7b39a9fab64b79ae39aa5e2fe5ea7d2b439d198cb39b34cf15f20",
+    "Embassy_t3.png.meta": "6be095dbc201965c431c243b58dcb48279fd9ffa303017f4978a31b9d8d08227",
+    "Embassy_t4.png": "ddef338ec3e29bb7e1da0b63ac286ad6b8896a4d65c5acd30b27d60355d8b906",
+    "Embassy_t4.png.meta": "c5348f8204b17d3639384010b3acec78da4c05bbb1c29ee612a28c8a87d3e772",
+    "Embassy_t5.png": "2dd2dd3f5f98587d2bc6c8701903cfc51b627a668cac3655fd01e67fe41f77b3",
+    "Embassy_t5.png.meta": "93b2bb53cf090f1f7a622784e37d417d18dd15dd3664113dde52b76d308fcfc9",
+    "Embassy_t6.png": "b24029fda3889b1c1ce2b5332c22f855fc5745cfa0e2392b271cff2d20b546cb",
+    "Embassy_t6.png.meta": "0a9726d0e604807e357d02fa486d0e4d3484d2ed80baa232f6e311a7c3f0e293",
+    "Embassy_t7.png": "73cd971379af3c840795b8e8a8b4a0b4a308e2073db172eea78fa29906304013",
+    "Embassy_t7.png.meta": "238ea606442167ebb3c4a4ae90d6dff5332e73024db034c8373836c47070f9a3",
+    "Embassy_t8.png": "b5fd0224b42f67d6819fc57bd7485ae71dcf6cae5c682eae071980c61321faa1",
+    "Embassy_t8.png.meta": "592f6cb4b54c72afbb969f6abe5770f005900abadca45eeafc381b6d79093a7d",
+    "Embassy_t9.png": "6fa734828ed277e2e071868b583e9dbb6b09527a8c9fdf78111286149e5ca91b",
+    "Embassy_t9.png.meta": "024ee6f11c756b09d3613d22ef407e060f07314ce0f796e4d656e93c4e17aa27"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Embassy\\source\\build_native_r001.py": "d7822c66244e91b54e6ba4378714a4e18da0cd8079276b5c7d5b7e1f50002a16",
+    "art\\production\\buildings-s-tier\\Embassy\\source\\native-r001-spec.json": "6402859913e22f36df19ae24f971a0c4d5b230cb1dbc0306f25105e1d22103bb",
+    "art\\production\\buildings-s-tier\\Embassy\\source\\tier-spec-v1.json": "540a8fb7ce9c142668d91529c9a0fa5c33353ec2482d98c51f109799dbc6d87a",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "A modest negotiation outpost with a pavilion, a single negotiation table and an envoy mast is established.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.159999966621399,
+          1.4700000286102295
+        ]
+      },
+      "objects": 22,
+      "image": "Embassy_t1_native.png",
+      "imageSha256": "341a8685b60439cc99aaa02c9ebd4365ba060a217a7693e112ebf150982c9f2d"
+    },
+    {
+      "tier": 2,
+      "phase": "secured-survival",
+      "visibleChange": "A second reception cell and an open negotiation canopy appear.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.159999966621399,
+          1.4700000286102295
+        ]
+      },
+      "objects": 34,
+      "image": "Embassy_t2_native.png",
+      "imageSha256": "568069f72a6fb04c1dac0952edb2ed15ed4c997bb44fe6020ee6c5e7b1e4a366"
+    },
+    {
+      "tier": 3,
+      "phase": "stable-core",
+      "visibleChange": "A permanent reception hall with a reception desk, envoy lanterns and a closed roof encloses the station.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.9600000381469727,
+          1.4700000286102295
+        ]
+      },
+      "objects": 37,
+      "image": "Embassy_t3_native.png",
+      "imageSha256": "a018cc103697e96860cd0344e172b7456ddc5f28dd143194bfe00d4c47724a25"
+    },
+    {
+      "tier": 4,
+      "phase": "first-specialization",
+      "visibleChange": "A closed protection chamber with an archive store appears as its own body.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.9600000381469727,
+          1.4700000286102295
+        ]
+      },
+      "objects": 46,
+      "image": "Embassy_t4_native.png",
+      "imageSha256": "6f5d0e6d0a6c6c7af975042d41b4c01c6fd05f5c96c9e184444bf329bc922b1d"
+    },
+    {
+      "tier": 5,
+      "phase": "broad-work-base",
+      "visibleChange": "A council wing with window rows completes the first two-flank embassy shape.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.9600000381469727,
+          1.4700000286102295
+        ]
+      },
+      "objects": 53,
+      "image": "Embassy_t5_native.png",
+      "imageSha256": "eed421a7e3948eeab240eb0687719312dd9285af7b5f154bbddb07d2266cfac6"
+    },
+    {
+      "tier": 6,
+      "phase": "diplomatic-operations",
+      "visibleChange": "The wings and hall grow into a full embassy with a reception gallery and a closed forecourt.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          2.2350001335144043,
+          1.4700000286102295
+        ]
+      },
+      "objects": 62,
+      "image": "Embassy_t6_native.png",
+      "imageSha256": "de876c7ddc3d53cac150ba30e3e2b7d1e126d03c3bbeb1bd552bbf2a5eff35f2"
+    },
+    {
+      "tier": 7,
+      "phase": "fortified-embassy",
+      "visibleChange": "A protective ring of corner pillars and a redundant supply module make the embassy crisis-proof.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          2.309999942779541,
+          1.4700000286102295
+        ]
+      },
+      "objects": 77,
+      "image": "Embassy_t7_native.png",
+      "imageSha256": "1ad839f575c640573a04eea32afaa567497bd4664b49b2e0977a54b700db7fbe"
+    },
+    {
+      "tier": 8,
+      "phase": "dominant-embassy",
+      "visibleChange": "Broadened wings, a secured reception facade with a large light row and archive annexes change the silhouette strongly.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          2.5,
+          1.4700000286102295
+        ]
+      },
+      "objects": 91,
+      "image": "Embassy_t8_native.png",
+      "imageSha256": "35640e8e27bc8ca9efe921b84327fd4ba2cc73b6b2cf0119712569d8f80e4b54"
+    },
+    {
+      "tier": 9,
+      "phase": "high-performance-embassy",
+      "visibleChange": "The shell nearly completes: facade crown bands, sealed pillar edges and connected parapets close the contour.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          3.4700000286102295,
+          1.4700000286102295
+        ]
+      },
+      "objects": 104,
+      "image": "Embassy_t9_native.png",
+      "imageSha256": "102146e5cf1bfff56a8ffe93cd064d1675033acca542e75d6af0b7b3e11e464e"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "A representative diplomacy centre with a flat diplomat dome completes the self-sufficient embassy.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          4.070000171661377,
+          1.4700000286102295
+        ]
+      },
+      "objects": 120,
+      "image": "Embassy_t10_native.png",
+      "imageSha256": "17fc684252a3e87b8e7ad6b8a42cc8336a5eee1d8b84d276f5bc9113f297c91a"
+    }
+  ],
+  "source": "Embassy_progression_r001.blend",
+  "sourceSha256": "f23a27cde425b9f3278c22c0452ab1ebd6ca0b089fa04d2858cb02be7352ac11"
+}

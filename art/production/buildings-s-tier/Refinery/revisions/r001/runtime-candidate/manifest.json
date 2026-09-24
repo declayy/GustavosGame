@@ -1,0 +1,70 @@
+{
+  "building": "Refinery",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Refinery_t1.png",
+      "sha256": "b70ab3ad68d2fbbac912abba97e02f0b0fa3c71a6e214ede349ffd20548bbd44",
+      "bytes": 336220
+    },
+    {
+      "tier": 2,
+      "file": "Refinery_t2.png",
+      "sha256": "05add8a2fd5f6ae92eb945e72d698397c7ca3b922a79ca40aeae072148e2914b",
+      "bytes": 355183
+    },
+    {
+      "tier": 3,
+      "file": "Refinery_t3.png",
+      "sha256": "c53e59e0c01c0974d3027e83babbfbf42dc45e17cdb01b2d6aba4186d42a15f8",
+      "bytes": 413444
+    },
+    {
+      "tier": 4,
+      "file": "Refinery_t4.png",
+      "sha256": "2933d7d19b9a9898828b8ba608f59b5b2779b0af12167ff9a74e977e6d03904f",
+      "bytes": 433225
+    },
+    {
+      "tier": 5,
+      "file": "Refinery_t5.png",
+      "sha256": "80df3ecf4893babf955c82f9bba4aac48a7de545dc05359a8b95199dbbc2d78a",
+      "bytes": 435876
+    },
+    {
+      "tier": 6,
+      "file": "Refinery_t6.png",
+      "sha256": "6c82a7f9c8afc22965684e88e8db36e59c60e33484808fe99fefe4621904a9e3",
+      "bytes": 443273
+    },
+    {
+      "tier": 7,
+      "file": "Refinery_t7.png",
+      "sha256": "8acda99bd1630ab247cd787e8bb0311fa7b8c21094fff25548d02126bfb2725b",
+      "bytes": 489844
+    },
+    {
+      "tier": 8,
+      "file": "Refinery_t8.png",
+      "sha256": "87ba5e9362106540b65a3760f00eac3eeff6fffa441a05e8f2799d8c5822f2d5",
+      "bytes": 501901
+    },
+    {
+      "tier": 9,
+      "file": "Refinery_t9.png",
+      "sha256": "0a8ad68cc7908843c1d859123ea3bb14eff43d130499e146fc7b947d791145ef",
+      "bytes": 531311
+    },
+    {
+      "tier": 10,
+      "file": "Refinery_t10.png",
+      "sha256": "1f6dc11c3e6dddaca2405fe29fd3653356feec5f2c69faa764004f5378e3838c",
+      "bytes": 553256
+    }
+  ]
+}

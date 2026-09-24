@@ -1,0 +1,70 @@
+{
+  "building": "Wall_straight",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Wall_straight_t1.png",
+      "sha256": "969b34441e630d9f6f17340affd31f1314702f7abc28050c45fa3a63837180f4",
+      "bytes": 354608
+    },
+    {
+      "tier": 2,
+      "file": "Wall_straight_t2.png",
+      "sha256": "7ebee8ddfb4704e43d2a2c980dbbbaee9d546a2f6f800cbba666a9bda70262ea",
+      "bytes": 378816
+    },
+    {
+      "tier": 3,
+      "file": "Wall_straight_t3.png",
+      "sha256": "e9a17b8594e695a6cc7f58032fe22cc0752af187d6bf15db6b9f8a95ae32b9f4",
+      "bytes": 390746
+    },
+    {
+      "tier": 4,
+      "file": "Wall_straight_t4.png",
+      "sha256": "cd9efc90aaec1b51457d9da6803fde1c094520d91d05537401ddb14c5914b726",
+      "bytes": 403450
+    },
+    {
+      "tier": 5,
+      "file": "Wall_straight_t5.png",
+      "sha256": "f6d9860a36b3ccc0ded84bb11af396fd4273902546a1bef700d67d1e6269b8a8",
+      "bytes": 423115
+    },
+    {
+      "tier": 6,
+      "file": "Wall_straight_t6.png",
+      "sha256": "bb050dc39d0f3396cf20be5d1a241763282663d1e81cfd4784a16ffa8d464bad",
+      "bytes": 430987
+    },
+    {
+      "tier": 7,
+      "file": "Wall_straight_t7.png",
+      "sha256": "6448c69b2151aaa62badd07b7dccede6148f6f15388849f173415e48829b313f",
+      "bytes": 440105
+    },
+    {
+      "tier": 8,
+      "file": "Wall_straight_t8.png",
+      "sha256": "772446bc07d60fdf711230666eae86dd2540c1d9f320596aeef1dbf291aaf10d",
+      "bytes": 454816
+    },
+    {
+      "tier": 9,
+      "file": "Wall_straight_t9.png",
+      "sha256": "e358083237e1e28318fca92be4224437f6f6b65e5c7446e55d82d79382c16bdb",
+      "bytes": 467911
+    },
+    {
+      "tier": 10,
+      "file": "Wall_straight_t10.png",
+      "sha256": "22a49447309e8b7b80dbfda7c034525dfd51eaeb83c37c5cb9f5e7fbc3735525",
+      "bytes": 528824
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "building": "House",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "House_t1.png",
+      "sha256": "0c83f4eb08a703f6003ee908993c53e64eb2b09753c23f64c99328e1acfe8929",
+      "bytes": 349898
+    },
+    {
+      "tier": 2,
+      "file": "House_t2.png",
+      "sha256": "fb048ac9a5fbb7c76039480d99c068be195734fa1dbdb78705b6b8a48a607eab",
+      "bytes": 356709
+    },
+    {
+      "tier": 3,
+      "file": "House_t3.png",
+      "sha256": "d1b410c8806ba2b31c6dad95b19c3c2ef09d36fff3241fd6b2b27a6fd3ba35c2",
+      "bytes": 386512
+    },
+    {
+      "tier": 4,
+      "file": "House_t4.png",
+      "sha256": "b0c1fc7717ba49df082646416f8277ff69209430d35a7b57868af4e3fee2a2b5",
+      "bytes": 399138
+    },
+    {
+      "tier": 5,
+      "file": "House_t5.png",
+      "sha256": "f01239b91de2eaad601414404be258f2171fa5e6900f823334befa246aef0367",
+      "bytes": 413756
+    },
+    {
+      "tier": 6,
+      "file": "House_t6.png",
+      "sha256": "3dd13e32e0b3c40f5336b32c7a581eb60f948b16e990a1d3fee7ad0f292e565b",
+      "bytes": 424714
+    },
+    {
+      "tier": 7,
+      "file": "House_t7.png",
+      "sha256": "1e072da7d8abfdea24cfe5ab85a4a499f58cfdf366a0a2bf270b66b4677c02ed",
+      "bytes": 462797
+    },
+    {
+      "tier": 8,
+      "file": "House_t8.png",
+      "sha256": "00964bc98ebd515513bddce07b2d4c26842a90b0cde34668df76a544194fb952",
+      "bytes": 482885
+    },
+    {
+      "tier": 9,
+      "file": "House_t9.png",
+      "sha256": "b4335b71b56901d1e400c714c30664b99d21f8899f0b4daedcd3d15b885b53c6",
+      "bytes": 529837
+    },
+    {
+      "tier": 10,
+      "file": "House_t10.png",
+      "sha256": "e464b769e2dd33dfb1fa2f5d46585d04f135ea231f7659a65d08f2e8b0454a99",
+      "bytes": 551543
+    }
+  ]
+}

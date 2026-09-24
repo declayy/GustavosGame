@@ -1,0 +1,70 @@
+{
+  "building": "ResearchLab",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "ResearchLab_t1.png",
+      "sha256": "038cf439a3a8db4adf0902b7b487e83eb89f186df6371bdec1dba8762fb5250e",
+      "bytes": 343937
+    },
+    {
+      "tier": 2,
+      "file": "ResearchLab_t2.png",
+      "sha256": "aed8d2fd53c86a9bc9c07461281a0c432ca49ec4e38531a6a66e986dfa70628a",
+      "bytes": 350767
+    },
+    {
+      "tier": 3,
+      "file": "ResearchLab_t3.png",
+      "sha256": "c0daa38d3d4b5cd902698eff43dd107bb752bd379c23bd4187d0f227d50d282e",
+      "bytes": 397142
+    },
+    {
+      "tier": 4,
+      "file": "ResearchLab_t4.png",
+      "sha256": "06a06b60f61d07ef4f3678a8257d4cd98a97aed27b61bad841a049bd2ec223c0",
+      "bytes": 409691
+    },
+    {
+      "tier": 5,
+      "file": "ResearchLab_t5.png",
+      "sha256": "742c9093129a0453723535771ed96867b4088c75654fc02b9e68cb71a2f6a97c",
+      "bytes": 417929
+    },
+    {
+      "tier": 6,
+      "file": "ResearchLab_t6.png",
+      "sha256": "fc75cdb9320ee08176154349ef7a6aca956198487f31ea23be1e98202c0a6e9c",
+      "bytes": 427421
+    },
+    {
+      "tier": 7,
+      "file": "ResearchLab_t7.png",
+      "sha256": "8236c2f126871625d04856f0baf947049d6162c4e635cc58df89e5f62d18c3d0",
+      "bytes": 443345
+    },
+    {
+      "tier": 8,
+      "file": "ResearchLab_t8.png",
+      "sha256": "132a9cf29a4057685ade9251b8225c5d7afb79fb81d5da0d175f86d4cf2b75ee",
+      "bytes": 464825
+    },
+    {
+      "tier": 9,
+      "file": "ResearchLab_t9.png",
+      "sha256": "f459c36277a9e1dd677df7fe1c9f3f1dcbbad66da5bdbc8507a20ef383ec75ca",
+      "bytes": 535921
+    },
+    {
+      "tier": 10,
+      "file": "ResearchLab_t10.png",
+      "sha256": "d8fca624d6aca875b10ff03879213d9326fc7404250a523d2be07d4a2cd0594a",
+      "bytes": 552710
+    }
+  ]
+}

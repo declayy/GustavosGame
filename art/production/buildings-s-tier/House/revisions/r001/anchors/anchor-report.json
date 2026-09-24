@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "status": "native-house-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "artApproved": false,
+    "building": "House",
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "colorManagement": "AgX",
+    "colorMode": "RGBA",
+    "displayName": "Wohnhaus",
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a small repaired shelter with much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "The warm residential core stays readable at every tier; human-scale doors and windows do not grow.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ],
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "forbiddenSilhouette": "hq command tower, barracks copy, laboratory cells, naked factory",
+      "maximumTier10HeightWorld": 3.8,
+      "requiredSilhouette": "lived-in resilient residential house with porch, side wings, closed courtyard and roof terraces"
+    },
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "pixelsPerWorldUnit": 112,
+    "purpose": "native-composition-anchor",
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "revision": "r001",
+    "runtimeInstalled": false,
+    "samples": 64,
+    "schemaVersion": 1,
+    "sourceProgression": "tier-spec-v1.json",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transparentFilm": true,
+    "autoFit": false
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "House_t1.png": "aa39dee5d4f52d460edab708c2b7a4830b4841af16631a6abf10c19c69d6aee6",
+    "House_t1.png.meta": "6838056e53e5a6ae47a502459cee05f4fb826d339937e551e66ae7fd1fdfa0cd",
+    "House_t10.png": "5dc23cab38799f8145405b01a4790af45bfcc1efdc17b025ec1f96beaba63577",
+    "House_t10.png.meta": "034d67999e86df511431dc7725df3302bb82d4b44e520a64378a92eb62179590",
+    "House_t2.png": "69f406263ffb95effbb9858c6dfa2c51b9fd26171bf0c138e9d9bb9fdf0a1d65",
+    "House_t2.png.meta": "2515d094d66d7d8eedf406973a5b45aaf7a4c262b653aeb9b6a182dfde7473c7",
+    "House_t3.png": "2f09fcc7badf0e9e44fbbfbac01a4823ef9c9ae6f32b4e1d5fe56ca5197b662a",
+    "House_t3.png.meta": "17d1b565043e62acd391ce78bc5b1b72de98dc803d22d13eec393710dc492fa0",
+    "House_t4.png": "c2b7ccd16deacb366df7174e4e6ea6becd0042422ffaee35cf5887b5ce541153",
+    "House_t4.png.meta": "6067a19f3e4d741a169246693f63fd9cf0767746a41dd23aadac4e646ca99ad5",
+    "House_t5.png": "5d3c9d803b0fc242c74c925643f0b6fbc082f71cf82c2882a52b25eb9878aa43",
+    "House_t5.png.meta": "3e76a2cf497f7d93c03dc54a66c7d0621610dc2a0a7ddee283d83e718e4e8f6a",
+    "House_t6.png": "324c1697becb90c6ffa06d7516ab7eb4087f4f7f09f1fd0a8f230887c9b23b87",
+    "House_t6.png.meta": "5c950ec6ec59d8f5b46b3b3981afcce20b0b2d80dab5a969011723a6f964efa4",
+    "House_t7.png": "bf9bb8faeaaee3c69e38b2ad0b58a854cdbd927d04a908e730ee8c30e2e07a99",
+    "House_t7.png.meta": "04dc0b064feea4a6708a5bfa38cf8a6980c097d4ddacded7f4c19a85a77344d9",
+    "House_t8.png": "f7b8cc4fc3afaa80fc5e442e1ec8fd761ec2ea2d7e3023a09dd1fc38d732bb61",
+    "House_t8.png.meta": "35e124c236eeb12ac8c30b4ea59c0b5d278db76c3ab3508ecd9fc6d5d8eb0a24",
+    "House_t9.png": "a74ee0a00246b91ade246fe73151e51a1c88e797faba0bd463f9d6d6394941ec",
+    "House_t9.png.meta": "2eb581c6d472c073763dde8f860790c54d8b84651c00cb4b569b4c060ed4ed4a"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\House\\source\\build_native_r001.py": "22e352bcdd427c84a8e333ff7691c1f22b5c2de33e0a8299ef613182bfc364bd",
+    "art\\production\\buildings-s-tier\\House\\source\\native-r001-spec.json": "c1163ca0d4f9ad58e4961d4bc400d96e08871849e101b35d487f9463cd44d8d8",
+    "art\\production\\buildings-s-tier\\House\\source\\tier-spec-v1.json": "5b18c292bbcc1b17a8133a83fbd4da7a4477d3f0f62b2f4d8789e2c22fb0d1de",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "A repaired small shelter with a patched roof, one warm window and a fire barrel is established.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.1399999856948853,
+          1.4700000286102295
+        ]
+      },
+      "objects": 33,
+      "image": "House_t1_native.png",
+      "imageSha256": "73ad02b0d61c0336c0f19333e76acfc4e1c6e8465baa3582f6ab7d4bce314457"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "An integrated dwelling crown with roof terraces, parapet and pergola completes the resilient housing complex.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          3.7200000286102295,
+          1.4700000286102295
+        ]
+      },
+      "objects": 140,
+      "image": "House_t10_native.png",
+      "imageSha256": "e1eebd8eead67dac66d39f1f79a82eed1fa835eef5b9483b7c8ae78094528868"
+    }
+  ],
+  "source": "House_anchors_r001.blend",
+  "sourceSha256": "056364fc3f5a24b65f63b9cc9aef27dad4a602e61949792cad84dca6d5fde030"
+}

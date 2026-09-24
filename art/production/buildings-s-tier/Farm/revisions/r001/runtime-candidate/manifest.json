@@ -1,0 +1,70 @@
+{
+  "building": "Farm",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Farm_t1.png",
+      "sha256": "4d516151af1d835af9519238516ec8a1dd347fae2d777efa3a79f75bc2f69f6e",
+      "bytes": 371647
+    },
+    {
+      "tier": 2,
+      "file": "Farm_t2.png",
+      "sha256": "f2370aa15cc5390ff8c51dc7e41c809814cdae95134a41ea32740959f58183be",
+      "bytes": 386476
+    },
+    {
+      "tier": 3,
+      "file": "Farm_t3.png",
+      "sha256": "45139fc7ef8df245f8b0635533df57c061953ba68410b0642384aa19a13e6390",
+      "bytes": 400139
+    },
+    {
+      "tier": 4,
+      "file": "Farm_t4.png",
+      "sha256": "6943def2a5fb58a0b1e086c9f7b6e511aed44d0a9e5b91bc2845db4a45a4cef6",
+      "bytes": 411923
+    },
+    {
+      "tier": 5,
+      "file": "Farm_t5.png",
+      "sha256": "10dd5584c74011393f69a1b3b9a70cdcf60adacdbef5dee20a66aab1c6338cb2",
+      "bytes": 441813
+    },
+    {
+      "tier": 6,
+      "file": "Farm_t6.png",
+      "sha256": "aff46d7d833ae2bae1898ed821a55da8d255de3f909578280b8bc215e845b8b6",
+      "bytes": 477524
+    },
+    {
+      "tier": 7,
+      "file": "Farm_t7.png",
+      "sha256": "f3f75ee52704ab1b2ae445ff05434f1dc4f2c0ab5522e098ce9358b791ee7b75",
+      "bytes": 499435
+    },
+    {
+      "tier": 8,
+      "file": "Farm_t8.png",
+      "sha256": "33e39dac33b0872860e1d9d014aa02a4416b5d24a888a4f8a3bd17cd4beb90e5",
+      "bytes": 494294
+    },
+    {
+      "tier": 9,
+      "file": "Farm_t9.png",
+      "sha256": "bb60188935de454b1b1bf44808a1b5a32d13c2b0c8d7cb3e6e035fb41180f291",
+      "bytes": 516218
+    },
+    {
+      "tier": 10,
+      "file": "Farm_t10.png",
+      "sha256": "092b6d20cb683fbbc6c90111b78f95ecfda00cba186010ff47aae13fd4bbffba",
+      "bytes": 520775
+    }
+  ]
+}

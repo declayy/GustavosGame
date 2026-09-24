@@ -1,0 +1,1 @@
+Hospital r001 runtime candidate. Native renders, verified: lowerThanHQ=True, minRMS=0.03171, alphaExtremaOk=True. NOT installed - awaiting visual approval.

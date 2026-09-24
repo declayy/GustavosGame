@@ -1,0 +1,137 @@
+{
+  "status": "native-warehouse-candidate-not-installed",
+  "building": "Warehouse",
+  "tiers": 10,
+  "resolution": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "minimumAdjacentRgbRms": 0.023536290511714013,
+  "adjacentDifferences": [
+    {
+      "from": "Warehouse_t10_native",
+      "to": "Warehouse_t1_native",
+      "normalizedRgbRms": 0.11927233449428779
+    },
+    {
+      "from": "Warehouse_t1_native",
+      "to": "Warehouse_t2_native",
+      "normalizedRgbRms": 0.03433364418261475
+    },
+    {
+      "from": "Warehouse_t2_native",
+      "to": "Warehouse_t3_native",
+      "normalizedRgbRms": 0.07601932629155103
+    },
+    {
+      "from": "Warehouse_t3_native",
+      "to": "Warehouse_t4_native",
+      "normalizedRgbRms": 0.027205078745657432
+    },
+    {
+      "from": "Warehouse_t4_native",
+      "to": "Warehouse_t5_native",
+      "normalizedRgbRms": 0.023536290511714013
+    },
+    {
+      "from": "Warehouse_t5_native",
+      "to": "Warehouse_t6_native",
+      "normalizedRgbRms": 0.03241634883389572
+    },
+    {
+      "from": "Warehouse_t6_native",
+      "to": "Warehouse_t7_native",
+      "normalizedRgbRms": 0.05725228070613083
+    },
+    {
+      "from": "Warehouse_t7_native",
+      "to": "Warehouse_t8_native",
+      "normalizedRgbRms": 0.06662603751339773
+    },
+    {
+      "from": "Warehouse_t8_native",
+      "to": "Warehouse_t9_native",
+      "normalizedRgbRms": 0.07285431046133921
+    }
+  ],
+  "alphaCoverage": [
+    0.15216636657714844,
+    0.061553001403808594,
+    0.06878376007080078,
+    0.07810020446777344,
+    0.08138179779052734,
+    0.08461856842041016,
+    0.0931539535522461,
+    0.10942268371582031,
+    0.12302207946777344,
+    0.1498126983642578
+  ],
+  "alphaExtremaAllTiers": true,
+  "lowerThanSameTierHeadquarters": [
+    {
+      "tier": 1,
+      "familyMaxUp": 1.1200000047683716,
+      "hqMaxUp": 1.6600000858306885,
+      "lower": true
+    },
+    {
+      "tier": 2,
+      "familyMaxUp": 1.4549999237060547,
+      "hqMaxUp": 1.6600000858306885,
+      "lower": true
+    },
+    {
+      "tier": 3,
+      "familyMaxUp": 1.8200000524520874,
+      "hqMaxUp": 2.380000114440918,
+      "lower": true
+    },
+    {
+      "tier": 4,
+      "familyMaxUp": 1.8200000524520874,
+      "hqMaxUp": 2.380000114440918,
+      "lower": true
+    },
+    {
+      "tier": 5,
+      "familyMaxUp": 1.899999976158142,
+      "hqMaxUp": 2.380000114440918,
+      "lower": true
+    },
+    {
+      "tier": 6,
+      "familyMaxUp": 2.1499998569488525,
+      "hqMaxUp": 2.5250000953674316,
+      "lower": true
+    },
+    {
+      "tier": 7,
+      "familyMaxUp": 2.5899999141693115,
+      "hqMaxUp": 3.549999952316284,
+      "lower": true
+    },
+    {
+      "tier": 8,
+      "familyMaxUp": 3.0,
+      "hqMaxUp": 3.549999952316284,
+      "lower": true
+    },
+    {
+      "tier": 9,
+      "familyMaxUp": 3.3999998569488525,
+      "hqMaxUp": 4.269999980926514,
+      "lower": true
+    },
+    {
+      "tier": 10,
+      "familyMaxUp": 3.950000047683716,
+      "hqMaxUp": 5.480299949645996,
+      "lower": true
+    }
+  ],
+  "activeRuntimeFilesUnchanged": 20,
+  "runtimeInstalled": false,
+  "artApproved": false
+}

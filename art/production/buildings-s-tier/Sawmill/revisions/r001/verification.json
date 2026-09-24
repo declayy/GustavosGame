@@ -1,0 +1,137 @@
+{
+  "status": "native-sawmill-candidate-not-installed",
+  "building": "Sawmill",
+  "tiers": 10,
+  "resolution": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "minimumAdjacentRgbRms": 0.01907473005161738,
+  "adjacentDifferences": [
+    {
+      "from": "Sawmill_t10_native",
+      "to": "Sawmill_t1_native",
+      "normalizedRgbRms": 0.1153969111221977
+    },
+    {
+      "from": "Sawmill_t1_native",
+      "to": "Sawmill_t2_native",
+      "normalizedRgbRms": 0.024026679943773558
+    },
+    {
+      "from": "Sawmill_t2_native",
+      "to": "Sawmill_t3_native",
+      "normalizedRgbRms": 0.08060542599537002
+    },
+    {
+      "from": "Sawmill_t3_native",
+      "to": "Sawmill_t4_native",
+      "normalizedRgbRms": 0.01907473005161738
+    },
+    {
+      "from": "Sawmill_t4_native",
+      "to": "Sawmill_t5_native",
+      "normalizedRgbRms": 0.03986892070584945
+    },
+    {
+      "from": "Sawmill_t5_native",
+      "to": "Sawmill_t6_native",
+      "normalizedRgbRms": 0.06907251672630987
+    },
+    {
+      "from": "Sawmill_t6_native",
+      "to": "Sawmill_t7_native",
+      "normalizedRgbRms": 0.03410839318411955
+    },
+    {
+      "from": "Sawmill_t7_native",
+      "to": "Sawmill_t8_native",
+      "normalizedRgbRms": 0.058955353937319176
+    },
+    {
+      "from": "Sawmill_t8_native",
+      "to": "Sawmill_t9_native",
+      "normalizedRgbRms": 0.07351405536470408
+    }
+  ],
+  "alphaCoverage": [
+    0.15043926239013672,
+    0.054551124572753906,
+    0.057814598083496094,
+    0.07753276824951172,
+    0.07852745056152344,
+    0.085113525390625,
+    0.10004425048828125,
+    0.11050128936767578,
+    0.1196298599243164,
+    0.1488656997680664
+  ],
+  "alphaExtremaAllTiers": true,
+  "lowerThanSameTierHeadquarters": [
+    {
+      "tier": 1,
+      "familyMaxUp": 1.0149999856948853,
+      "hqMaxUp": 1.6600000858306885,
+      "lower": true
+    },
+    {
+      "tier": 2,
+      "familyMaxUp": 1.3499999046325684,
+      "hqMaxUp": 1.6600000858306885,
+      "lower": true
+    },
+    {
+      "tier": 3,
+      "familyMaxUp": 1.7200000286102295,
+      "hqMaxUp": 2.380000114440918,
+      "lower": true
+    },
+    {
+      "tier": 4,
+      "familyMaxUp": 1.7200000286102295,
+      "hqMaxUp": 2.380000114440918,
+      "lower": true
+    },
+    {
+      "tier": 5,
+      "familyMaxUp": 1.7799999713897705,
+      "hqMaxUp": 2.380000114440918,
+      "lower": true
+    },
+    {
+      "tier": 6,
+      "familyMaxUp": 2.0999999046325684,
+      "hqMaxUp": 2.5250000953674316,
+      "lower": true
+    },
+    {
+      "tier": 7,
+      "familyMaxUp": 2.5,
+      "hqMaxUp": 3.549999952316284,
+      "lower": true
+    },
+    {
+      "tier": 8,
+      "familyMaxUp": 2.7799999713897705,
+      "hqMaxUp": 3.549999952316284,
+      "lower": true
+    },
+    {
+      "tier": 9,
+      "familyMaxUp": 3.299999952316284,
+      "hqMaxUp": 4.269999980926514,
+      "lower": true
+    },
+    {
+      "tier": 10,
+      "familyMaxUp": 3.629999876022339,
+      "hqMaxUp": 5.480299949645996,
+      "lower": true
+    }
+  ],
+  "activeRuntimeFilesUnchanged": 20,
+  "runtimeInstalled": false,
+  "artApproved": false
+}

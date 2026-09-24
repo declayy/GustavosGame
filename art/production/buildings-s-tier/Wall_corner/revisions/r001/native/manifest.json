@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "status": "native-wall-corner-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "contract": {
+    "schemaVersion": 1,
+    "building": "Wall_corner",
+    "displayName": "Mauerecke",
+    "revision": "r001",
+    "purpose": "native-composition-anchor",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "resolution": [
+      1024,
+      1024
+    ],
+    "colorMode": "RGBA",
+    "transparentFilm": true,
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "autoFit": false,
+    "samples": 64,
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "colorManagement": "AgX",
+    "runtimeInstalled": false,
+    "artApproved": false,
+    "sourceProgression": "tier-spec-v1.json",
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 3.9,
+      "forbiddenSilhouette": "hq command symbols, gatehouse arch or freestanding tower",
+      "requiredSilhouette": "l-shaped wall corner node with walkway arms and corner pillar"
+    },
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a low braced timber corner with much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "Joint faces at x=-1.50 (X arm) and z=+1.50 (Z arm) end exactly at the tile edge with the walkway surface at 0.80 + 0.22*(T-1), coordinate-compatible with Wall_straight.",
+      "The L-shaped corner footprint (X arm x -1.50..0, Z arm z 0..+1.50, 0.6 thick, 0.9x0.9 pillar at origin) stays readable at every tier.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ]
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "Wall_corner_t1.png": "f9c6cbd75634e86c827f997033513909a94f5bd38d7414c8ad52dd114aef3e93",
+    "Wall_corner_t1.png.meta": "235e07d7a0eac2d8195d66cc5469d22710e3e5cd7513c8effe2c0ac9db63c380",
+    "Wall_corner_t10.png": "f9fd6b85d89be33a9ff80f666e6e85b54b3fd7ed8031c67551bb4f2624da91f5",
+    "Wall_corner_t10.png.meta": "f3c9b5c328ad1ef994ab69fa14597eb6b368171092d826af2682d5ec3d29c833",
+    "Wall_corner_t2.png": "bcd3a295980d713ef262e94779ee14dcba180e122be01d1b246d72f03d45e949",
+    "Wall_corner_t2.png.meta": "dfb6371a58995772909560dae682518eb1ee614caf8bae6d94790a46e38df061",
+    "Wall_corner_t3.png": "c42a908f854fdd94f3af52900d20787bc725c044d2e46be8df14d6de93da1aa4",
+    "Wall_corner_t3.png.meta": "ae37c7c0700b83db6330a24063377fa53b7651bf32da38b652267f0c26637753",
+    "Wall_corner_t4.png": "b98a7aaf8a0d78108e1a2090e76eb8731bac583474f28aab221134c0ef746d64",
+    "Wall_corner_t4.png.meta": "78c89890ae07ff615bbe77bb865a6a72fa36e5c0b729e5e7e028ba663a61485d",
+    "Wall_corner_t5.png": "710205751285327e57d376ab3d382e586fafbd67b14f2d1abb7d6352a136d58f",
+    "Wall_corner_t5.png.meta": "144cf38dd628a16492be96c9db6e6c399e087e33935f0ebae7cb991d5ecb9d91",
+    "Wall_corner_t6.png": "375bfde0968c53ca09af57d300fd1887e256e5d65e92e98405c06ae8852ab034",
+    "Wall_corner_t6.png.meta": "4562d797f4f2e6f78632063a80e174c446414a6e8ef384665d93cd88e38c8fe8",
+    "Wall_corner_t7.png": "91846bd40585ef6773c0d7aad8303ea0fce691cb78f93c9cbcf20431e9354929",
+    "Wall_corner_t7.png.meta": "83945d2d016b8b4d63845392ff25e8b0c18f4722be7785833a79c787c26590c6",
+    "Wall_corner_t8.png": "ddee44797d23568026096b0293f0b6e96e477daf26d952ccfee357e18d366df6",
+    "Wall_corner_t8.png.meta": "a7f29267c04f4571f5f54cea8f57251e77b6012aae64f3b09bf920e812e69b49",
+    "Wall_corner_t9.png": "0499992850c5811790125467967146b036d96b01d7d0aa9479afd706b8cf53c2",
+    "Wall_corner_t9.png.meta": "237163cc93fe1ca4d22d05c1a11304b8f005e6ff8a4f9df98394832579017f1b"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Wall_corner\\source\\build_native_r001.py": "769e5fee13a5c6e3645104720285ca12e7dde1d46702ecd87342e49d8dc4b688",
+    "art\\production\\buildings-s-tier\\Wall_corner\\source\\native-r001-spec.json": "9e5ea21039cad53e04546939662ae493159182470b54de9da0d005973f711ee6",
+    "art\\production\\buildings-s-tier\\Wall_corner\\source\\tier-spec-v1.json": "4ef27c0b27f1879b4eb090a96054284fa76b879c077de566e87216f108119a91",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "A braced timber corner: two wooden palisade arms and a staked corner post establish the L-shaped wall node.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          0.574999988079071,
+          1.0,
+          1.5
+        ]
+      },
+      "objects": 23,
+      "image": "Wall_corner_t1_native.png",
+      "imageSha256": "e981e2d6fc23b1f6ca66627697cff3ed48290f5d42af8b478fd0511a5f6c0d5b"
+    },
+    {
+      "tier": 2,
+      "phase": "secured-survival",
+      "visibleChange": "A timber corner bond with diagonal braces ties both palisade arms into one rigid L (Holzeckverband).",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          0.574999988079071,
+          1.2000000476837158,
+          1.5
+        ]
+      },
+      "objects": 31,
+      "image": "Wall_corner_t2_native.png",
+      "imageSha256": "844a53f06e118c16a7dee9aa83c966f08b8b6f79199e3abb9a8cd150609a4804"
+    },
+    {
+      "tier": 3,
+      "phase": "stable-core",
+      "visibleChange": "First stone courses clad the arms and steel shoes anchor the corner pillar.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          0.574999988079071,
+          1.600000023841858,
+          1.5
+        ]
+      },
+      "objects": 40,
+      "image": "Wall_corner_t3_native.png",
+      "imageSha256": "38036ac9fa070547a860a9645ec53fcab9598520d0aeea654226ffdde208043e"
+    },
+    {
+      "tier": 4,
+      "phase": "first-specialization",
+      "visibleChange": "A concrete corner core (Betoneckkern) replaces the timber heart of the pillar.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          0.574999988079071,
+          1.7000000476837158,
+          1.5
+        ]
+      },
+      "objects": 47,
+      "image": "Wall_corner_t4_native.png",
+      "imageSha256": "db8e2e5975890105ea5ea9692546076609eb5982cff2e7394441c89f646464e6"
+    },
+    {
+      "tier": 5,
+      "phase": "broad-work-base",
+      "visibleChange": "An iron ring beam around the pillar and tie rods along both arms stiffen the corner.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          0.574999988079071,
+          1.850000023841858,
+          1.5
+        ]
+      },
+      "objects": 53,
+      "image": "Wall_corner_t5_native.png",
+      "imageSha256": "bfae91e7becb0835633a16ec63ead8e438a184dcb5651c1bbaab1e0309b0d95d"
+    },
+    {
+      "tier": 6,
+      "phase": "clinical-operations",
+      "visibleChange": "A walkway ring around the corner (Wehrgang-Umlauf) with a parapet elbow connects both arms.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          0.574999988079071,
+          2.0999999046325684,
+          1.5
+        ]
+      },
+      "objects": 61,
+      "image": "Wall_corner_t6_native.png",
+      "imageSha256": "3724f916056216a7740fd90e869b67e30c66867f9fd833689ea6306c129dbce6"
+    },
+    {
+      "tier": 7,
+      "phase": "fortified-clinic",
+      "visibleChange": "Outer buttress wedges and a steel corner cap brace the rising corner mass.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          0.75,
+          2.5,
+          1.5
+        ]
+      },
+      "objects": 68,
+      "image": "Wall_corner_t7_native.png",
+      "imageSha256": "e1500238683239e7e56e6498864206e60f68a7bbcc84e8d8c3d8833ed46f68ab"
+    },
+    {
+      "tier": 8,
+      "phase": "dominant-clinic",
+      "visibleChange": "Armor plates sheath the outer corner faces and a steel crown band closes the parapet (Panzerecke).",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          0.75,
+          2.9000000953674316,
+          1.5
+        ]
+      },
+      "objects": 74,
+      "image": "Wall_corner_t8_native.png",
+      "imageSha256": "2f262c637fef26f39d73fb850469788e419a88bcb616946c7ac39a4a5bff793a"
+    },
+    {
+      "tier": 9,
+      "phase": "high-performance-clinic",
+      "visibleChange": "A closed stone crown with coping stones and cap bands settles the corner silhouette.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          0.75,
+          3.4000000953674316,
+          1.5
+        ]
+      },
+      "objects": 80,
+      "image": "Wall_corner_t9_native.png",
+      "imageSha256": "27bbab4058776904d8fac9be5618db4d88f5f12d387e83104763438023f8860f"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "A tower approach with a hooded cap crowns the pillar: a heavy corner node with no weak spot (Eckturm-Ansatz).",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          0.75,
+          3.9000000953674316,
+          1.5
+        ]
+      },
+      "objects": 87,
+      "image": "Wall_corner_t10_native.png",
+      "imageSha256": "0b99b254394b6245bf063111bc180759216acc6b75bbf29fa27dd28a44f968ee"
+    }
+  ],
+  "source": "Wall_corner_progression_r001.blend",
+  "sourceSha256": "9e2804156a04b3492cb2d5ca67849182f3d13934e493bca05a88a2245becc260"
+}

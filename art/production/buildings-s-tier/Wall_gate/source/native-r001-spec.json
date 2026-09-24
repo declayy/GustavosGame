@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "building": "Wall_gate",
+  "displayName": "Torhaus",
+  "revision": "r001",
+  "purpose": "native-composition-anchor",
+  "tiers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "resolution": [1024, 1024],
+  "colorMode": "RGBA",
+  "transparentFilm": true,
+  "pixelsPerWorldUnit": 112,
+  "pivot": [0.5, 0.25],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "autoFit": false,
+  "samples": 64,
+  "renderEngine": "BLENDER_EEVEE_NEXT",
+  "colorManagement": "AgX",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "sourceProgression": "tier-spec-v1.json",
+  "hierarchyGuards": {
+    "footprintWorld": [3, 3],
+    "maximumTier10HeightWorld": 4.1,
+    "forbiddenSilhouette": "residential house facade, barracks copy, naked factory, hospital ward or hq command symbols",
+    "requiredSilhouette": "walled gatehouse with open gate leaves, raised portcullis, control chamber and gatehouse crown over an open drive-through"
+  },
+  "guardrails": [
+    "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+    "Tier 1 remains a narrow walled passage with much free footprint.",
+    "The 0.9 by 0.7 drive-through stays walkably open at every tier and is never built shut.",
+    "The side faces at x=+-1.50 hold the tier walkway height 0.80+0.22*(T-1); only the central gatehouse crown may rise above it, up to heightWorld.",
+    "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+    "No generated concept bitmap may be installed as a runtime sprite.",
+    "Runtime assets remain unchanged until visual approval and import verification."
+  ]
+}

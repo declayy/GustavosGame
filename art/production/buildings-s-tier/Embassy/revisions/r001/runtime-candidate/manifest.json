@@ -1,0 +1,70 @@
+{
+  "building": "Embassy",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Embassy_t1.png",
+      "sha256": "341a8685b60439cc99aaa02c9ebd4365ba060a217a7693e112ebf150982c9f2d",
+      "bytes": 343487
+    },
+    {
+      "tier": 2,
+      "file": "Embassy_t2.png",
+      "sha256": "568069f72a6fb04c1dac0952edb2ed15ed4c997bb44fe6020ee6c5e7b1e4a366",
+      "bytes": 350560
+    },
+    {
+      "tier": 3,
+      "file": "Embassy_t3.png",
+      "sha256": "a018cc103697e96860cd0344e172b7456ddc5f28dd143194bfe00d4c47724a25",
+      "bytes": 396418
+    },
+    {
+      "tier": 4,
+      "file": "Embassy_t4.png",
+      "sha256": "6f5d0e6d0a6c6c7af975042d41b4c01c6fd05f5c96c9e184444bf329bc922b1d",
+      "bytes": 408863
+    },
+    {
+      "tier": 5,
+      "file": "Embassy_t5.png",
+      "sha256": "eed421a7e3948eeab240eb0687719312dd9285af7b5f154bbddb07d2266cfac6",
+      "bytes": 417061
+    },
+    {
+      "tier": 6,
+      "file": "Embassy_t6.png",
+      "sha256": "de876c7ddc3d53cac150ba30e3e2b7d1e126d03c3bbeb1bd552bbf2a5eff35f2",
+      "bytes": 430394
+    },
+    {
+      "tier": 7,
+      "file": "Embassy_t7.png",
+      "sha256": "1ad839f575c640573a04eea32afaa567497bd4664b49b2e0977a54b700db7fbe",
+      "bytes": 444143
+    },
+    {
+      "tier": 8,
+      "file": "Embassy_t8.png",
+      "sha256": "35640e8e27bc8ca9efe921b84327fd4ba2cc73b6b2cf0119712569d8f80e4b54",
+      "bytes": 466649
+    },
+    {
+      "tier": 9,
+      "file": "Embassy_t9.png",
+      "sha256": "102146e5cf1bfff56a8ffe93cd064d1675033acca542e75d6af0b7b3e11e464e",
+      "bytes": 537699
+    },
+    {
+      "tier": 10,
+      "file": "Embassy_t10.png",
+      "sha256": "17fc684252a3e87b8e7ad6b8a42cc8336a5eee1d8b84d276f5bc9113f297c91a",
+      "bytes": 554143
+    }
+  ]
+}

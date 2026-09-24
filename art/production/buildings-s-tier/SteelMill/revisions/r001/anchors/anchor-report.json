@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "status": "native-steelmill-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "artApproved": false,
+    "autoFit": false,
+    "building": "SteelMill",
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "colorManagement": "AgX",
+    "colorMode": "RGBA",
+    "displayName": "Stahlwerk",
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a small open melt site with much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "The furnace mass with its glowing tap runner stays readable at every tier; human-scale crane, doors and runners do not grow.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ],
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "forbiddenSilhouette": "sawmill timber work, residential house facade, refinery tank farm or HQ command symbols",
+      "maximumTier10HeightWorld": 4.3,
+      "requiredSilhouette": "controlled steel mill with smelting furnace, casting hall, beam lines and exhaust stacks"
+    },
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "purpose": "native-composition-anchor",
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "revision": "r001",
+    "runtimeInstalled": false,
+    "samples": 64,
+    "schemaVersion": 1,
+    "sourceProgression": "tier-spec-v1.json",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transparentFilm": true
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "SteelMill_t1.png": "49eb41404b06c551cc23d804817255549910c1c040177f085aa62bf640a37b2f",
+    "SteelMill_t1.png.meta": "81ffebe22a0eb3d49efd002078beb2da99b708a9dc218587d76def543bfe4103",
+    "SteelMill_t10.png": "7c495f42ac2a4ac0175cd14db94de328b5716f86ddbaf596fad64082717a4f1c",
+    "SteelMill_t10.png.meta": "fd8a17fffeb0f34a647615e1138c8192c785b76ca7164f5947ad03dee0ffaafd",
+    "SteelMill_t2.png": "65026d5e0335d4db721dd28125a89ca5b0f58072f3f96cf95f30d8e5c25d92f8",
+    "SteelMill_t2.png.meta": "c27be087f14f5d693508d2400432cb116896b8adc7394f79d98dbcdaa36e1d08",
+    "SteelMill_t3.png": "3fd21193330a5290a367e2e6e198f56875641ce80200e2d2997157ab42ab1753",
+    "SteelMill_t3.png.meta": "1efa38ad10455cdaafa4b3ab2d944c1483efa1195e94b06464b0f3fdad326b04",
+    "SteelMill_t4.png": "dfa76cb1982cb4344cdf8c67a0afffdba580254265472bed9220abf45de98d77",
+    "SteelMill_t4.png.meta": "2ca5702dfc629ec5b8edd94a177a30e41d0e9074dd642ac667997576c8f8fd90",
+    "SteelMill_t5.png": "6760f470e8bfc1634dd1630ac82903ae0c181abfb63821878858285a7fb015bc",
+    "SteelMill_t5.png.meta": "d6fb55a47434fd52e87d86a64b43817ff61618b1e85aebeba0b4060a9cc89fcd",
+    "SteelMill_t6.png": "599e62a66a8d7c305439b53e19417addc37c60360f4ddfea0706d2c8283f598c",
+    "SteelMill_t6.png.meta": "bf3fd1a230959654b287280e3840509c359e5e1c2906da918d1407cdb9901047",
+    "SteelMill_t7.png": "09849601b0b5b91d012addc4916ee8791fa7947b3ee5633eb0affb3958b5b6e0",
+    "SteelMill_t7.png.meta": "de1767ae94374227af896d59d72403a00c179f03c667b836f32900e251b59f56",
+    "SteelMill_t8.png": "dd03b1fec15e53782874652196166a725a56eb66c97c1a610bae7d2a4fbeda0d",
+    "SteelMill_t8.png.meta": "fc6726945f1c337cc55e172333087c2295d0a7e05ab0aa310bf68394f1487035",
+    "SteelMill_t9.png": "6bcdb05b4fcd137fd11a5b9913332c9ff139469afff2036a536d7cf279367fd2",
+    "SteelMill_t9.png.meta": "74ef1d11f4b045c4a3c7b6c136fae7941daaf4b7fa3269135f52843d96d5b5a3"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\SteelMill\\source\\build_native_r001.py": "05f8f352f17e5025293296167bdfb1baeddd4453f842faf2e88315d0e911fc1c",
+    "art\\production\\buildings-s-tier\\SteelMill\\source\\native-r001-spec.json": "359472929684fc479f8ac623a429b9bc8286c8b5ccbb7093c97ca84e1cc1deff",
+    "art\\production\\buildings-s-tier\\SteelMill\\source\\tier-spec-v1.json": "831df9df988910dbb5e977e1c3f0015c4c423780573327ed9dd80a0b91abae7e",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "An open melt site with a crucible, a hand crane and a slag runner is established.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.1949999332427979,
+          1.4700000286102295
+        ]
+      },
+      "objects": 23,
+      "image": "SteelMill_t1_native.png",
+      "imageSha256": "5caa9f2634c09ea648aaddcf79cfa45da4ddcbea13b3b0920c7446c54b21c1b3"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "A continuous through beam runway with a glowing beam length and a controlled crown house completes the steelworks.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          4.289999961853027,
+          1.4700000286102295
+        ]
+      },
+      "objects": 125,
+      "image": "SteelMill_t10_native.png",
+      "imageSha256": "af891b6bf0ea002124f88db277ed6ad7ec44907c0fdf035eaa1fe69080329947"
+    }
+  ],
+  "source": "SteelMill_anchors_r001.blend",
+  "sourceSha256": "d55e9ce865a87629cc766aaa91b92ec2b04ecdc32f656da7fcdba41b35e8cbef"
+}

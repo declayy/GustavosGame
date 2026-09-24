@@ -1,0 +1,140 @@
+{
+  "building": "House",
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "displayName": "Wohnhaus",
+  "footprintWorld": [
+    3,
+    3
+  ],
+  "hierarchyRule": "At every tier the House remains lower, less massive and less command-symbolic than the Headquarters of the same tier, and its repaired residential wings, courtyard and roof terraces keep it visually separate from barracks, laboratory and industry families.",
+  "pixelsPerWorldUnit": 112,
+  "pivot": [
+    0.5,
+    0.25
+  ],
+  "schemaVersion": 1,
+  "silhouetteRule": "A lived-in resilient residential house with repaired shelter core, porch, side wings, closed courtyard and roof terraces; warm windows as a sparse accent, never an HQ command tower, never a barracks, never a laboratory, never a factory.",
+  "status": "approved-progression-description-not-art-approved",
+  "tiers": [
+    {
+      "completeState": "Small repaired dwelling with one warm window, patched roof, crate, fire barrel and much unused footprint.",
+      "geometryStage": 1,
+      "heightWorld": 1.1,
+      "largeSystems": 1,
+      "mustNotContain": "Porch, side wing, courtyard, utility tract or roof terrace.",
+      "occupiedFootprintFraction": 0.36,
+      "phase": "beginner-survival",
+      "power": 1,
+      "tier": 1,
+      "visibleChange": "A repaired small shelter with a patched roof, one warm window and a fire barrel is established."
+    },
+    {
+      "completeState": "T1 hut plus a second small cell, a low protective porch with posts and canopy, and a planned expansion scaffold.",
+      "geometryStage": 2,
+      "heightWorld": 1.3,
+      "largeSystems": 2,
+      "mustNotContain": "Closed residential core, side wing, courtyard ring or utility tract.",
+      "occupiedFootprintFraction": 0.44,
+      "phase": "secured-survival",
+      "power": 2,
+      "tier": 2,
+      "visibleChange": "A protective porch (canopy on posts) and a second small dwelling cell appear."
+    },
+    {
+      "completeState": "Closed dwelling core with central living room, window row, revolving entry and chimney, plus anchored stove unit.",
+      "geometryStage": 3,
+      "heightWorld": 1.75,
+      "largeSystems": 3,
+      "mustNotContain": "Distinct side dwelling wing, closed courtyard or fortified upper floor.",
+      "occupiedFootprintFraction": 0.54,
+      "phase": "stable-core",
+      "power": 3,
+      "tier": 3,
+      "visibleChange": "A permanent dwelling core with a window row, chimney and closed roof encloses the shelter."
+    },
+    {
+      "completeState": "Dwelling core plus a closed first wing with small warm windows, repair crates and separate access; the opposite side stays open.",
+      "geometryStage": 4,
+      "heightWorld": 1.85,
+      "largeSystems": 4,
+      "mustNotContain": "Second wing, closed courtyard or endgame two-storey dwelling body.",
+      "occupiedFootprintFraction": 0.62,
+      "phase": "first-specialization",
+      "power": 4,
+      "tier": 4,
+      "visibleChange": "A first side wing (east) with warm windows and a small repair store appears as its own body."
+    },
+    {
+      "completeState": "Core plus east wing and second west wing with window rows and timber joints; the entrance stays central and readable.",
+      "geometryStage": 5,
+      "heightWorld": 1.95,
+      "largeSystems": 5,
+      "mustNotContain": "Closed courtyard, unified armored facade or endgame roof terrace.",
+      "occupiedFootprintFraction": 0.68,
+      "phase": "broad-work-base",
+      "power": 5,
+      "tier": 5,
+      "visibleChange": "A second side wing (west) with window rows completes the first two-flank dwelling shape."
+    },
+    {
+      "completeState": "Coordinated dwelling with gallery floor tying both wings to the core, warm light row, courtyard paving and readable family marks.",
+      "geometryStage": 6,
+      "heightWorld": 2.15,
+      "largeSystems": 6,
+      "mustNotContain": "Fortification mantle, dominant utility tract or closed endgame shell.",
+      "occupiedFootprintFraction": 0.74,
+      "phase": "clinical-operations",
+      "power": 6,
+      "tier": 6,
+      "visibleChange": "The wings and core grow into a closed courtyard with a gallery floor and paved yard."
+    },
+    {
+      "completeState": "Dwelling guarded by heavy corner blocks, reinforced upper floor and a second stove flue, with the warm residential core still dominant.",
+      "geometryStage": 7,
+      "heightWorld": 2.6,
+      "largeSystems": 7,
+      "mustNotContain": "Fully closed endgame shell, unified armored facade or dominant crown.",
+      "occupiedFootprintFraction": 0.8,
+      "phase": "fortified-clinic",
+      "power": 7,
+      "tier": 7,
+      "visibleChange": "Reinforced corner blocks and a strengthened upper floor make the dwelling crisis-proof."
+    },
+    {
+      "completeState": "Large fixed dwelling with broad wings, secured entrance facade, dominant warm light row, heavy corners and connected supply annex.",
+      "geometryStage": 8,
+      "heightWorld": 3.0,
+      "largeSystems": 8,
+      "mustNotContain": "Fantasy spires, towering twin chimneys or the endgame roof-terrace crown.",
+      "occupiedFootprintFraction": 0.86,
+      "phase": "dominant-clinic",
+      "power": 8,
+      "tier": 8,
+      "visibleChange": "A supply tract, a secured entrance facade with a large warm light row changes the silhouette strongly."
+    },
+    {
+      "completeState": "Nearly closed high-end dwelling with connected side bands, heavy corner posts and a clean central living hall; the warm core stays dominant.",
+      "geometryStage": 9,
+      "heightWorld": 3.4,
+      "largeSystems": 9,
+      "mustNotContain": "Endgame roof-terrace crown, fantasy ornament or a taller stacked superstructure.",
+      "occupiedFootprintFraction": 0.9,
+      "phase": "high-performance-clinic",
+      "power": 9,
+      "tier": 9,
+      "visibleChange": "The shell nearly completes: side bands, sealed gable edges and connected flues close the contour."
+    },
+    {
+      "completeState": "Self-sufficient resilient dwelling complex with living, wing and supply tracts under one closed body, proportionate roof terraces with parapet and pergola, secured entrances; stays clearly below the HQ and never reads as a second HQ.",
+      "geometryStage": 10,
+      "heightWorld": 3.8,
+      "largeSystems": 10,
+      "mustNotContain": "Fantasy spires, hq-like command symbols, command tower, trio signal, oversized machines or arbitrary further stacked floors.",
+      "occupiedFootprintFraction": 0.95,
+      "phase": "legendary-endgame",
+      "power": 10,
+      "tier": 10,
+      "visibleChange": "An integrated dwelling crown with roof terraces, parapet and pergola completes the resilient housing complex."
+    }
+  ]
+}

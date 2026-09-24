@@ -1,0 +1,70 @@
+{
+  "building": "Warehouse",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Warehouse_t1.png",
+      "sha256": "d5aa95268872c765c728db5d7e3152978117001b581ab5579db7c24957f8b87a",
+      "bytes": 347515
+    },
+    {
+      "tier": 2,
+      "file": "Warehouse_t2.png",
+      "sha256": "3b91995c1503c2564fcea48fb34c33da4563f36cb06e920f710facf12a8b1f24",
+      "bytes": 376380
+    },
+    {
+      "tier": 3,
+      "file": "Warehouse_t3.png",
+      "sha256": "8eb507c9ab12c0fc25f235739824ed88d7d6e9427c9ac492f2770d473abb0bed",
+      "bytes": 389080
+    },
+    {
+      "tier": 4,
+      "file": "Warehouse_t4.png",
+      "sha256": "a4f9087e197559b81b1f46bc4073aedd2fd1a8185c77fd5ec9b1494709f91740",
+      "bytes": 399756
+    },
+    {
+      "tier": 5,
+      "file": "Warehouse_t5.png",
+      "sha256": "3c77aae9cf814fd21b09faced09f6e2fa5ba9d963654dc74bee0d6643e5eb614",
+      "bytes": 407124
+    },
+    {
+      "tier": 6,
+      "file": "Warehouse_t6.png",
+      "sha256": "245353e25be1d3cb6c77031a0bb3bd615f2d978232aaf17c15c245042e302e86",
+      "bytes": 435685
+    },
+    {
+      "tier": 7,
+      "file": "Warehouse_t7.png",
+      "sha256": "c25b5b6941b18f382d4006eb39447153c08ea560bcb57a11c8877813a2ba2699",
+      "bytes": 458958
+    },
+    {
+      "tier": 8,
+      "file": "Warehouse_t8.png",
+      "sha256": "933571064305e3c2e9f9fe737446841352757dd7d70ad9760904f85ddcf50938",
+      "bytes": 492618
+    },
+    {
+      "tier": 9,
+      "file": "Warehouse_t9.png",
+      "sha256": "6d97001bd63e197a966dc10cb7e125a3747a43f24ed172f1fbe4be5f4f84e24f",
+      "bytes": 514437
+    },
+    {
+      "tier": 10,
+      "file": "Warehouse_t10.png",
+      "sha256": "68409946fecfe1a9e6cbb6ffe7ae1c34c06fc5ab492f527d1fcde2925c7dad2c",
+      "bytes": 530685
+    }
+  ]
+}

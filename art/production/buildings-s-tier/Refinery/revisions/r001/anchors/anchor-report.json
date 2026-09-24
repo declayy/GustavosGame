@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "status": "native-refinery-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "artApproved": false,
+    "building": "Refinery",
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "colorManagement": "AgX",
+    "colorMode": "RGBA",
+    "displayName": "Raffinerie",
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a single small fuel tank in a containment basin with much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "Cylindrical tanks, bundled pipe bridges and flat process blocks stay readable at every tier; human-scale doors and rails do not grow.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ],
+    "hierarchyGuards": {
+      "forbiddenSilhouette": "steelworks furnace, slag plant, pipe jungle, residential house or HQ command symbols",
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 4.1,
+      "requiredSilhouette": "armored fuel refinery with cylindrical storage tanks, elevated pipe bridges and domed process vessels"
+    },
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "pixelsPerWorldUnit": 112,
+    "purpose": "native-composition-anchor",
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      1024,
+      1024
+    ],
+    "revision": "r001",
+    "runtimeInstalled": false,
+    "samples": 64,
+    "schemaVersion": 1,
+    "sourceProgression": "tier-spec-v1.json",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transparentFilm": true,
+    "autoFit": false
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "Refinery_t1.png": "f8f88f68566cfcf7a2f2d3039889bb6c9cd184245debc24bc3557f60553ba59f",
+    "Refinery_t1.png.meta": "f61f5c7f14879a7009205a71863566e50dce99e87872eab5ab1e5df3f429791b",
+    "Refinery_t10.png": "9a91c6739ca94494e457780634b88f558144b58970f0a108b766e3ce123522b5",
+    "Refinery_t10.png.meta": "bc71853434e583a041749838957c33a648da9bd52f92da542ed5f827bac53226",
+    "Refinery_t2.png": "c7fdc7ab25026c53034d05ab7188fba3b8aedd2db7baa00e08ef09d4231020f2",
+    "Refinery_t2.png.meta": "8167f0653f05b80fe0f73ab30bea89c6b7e59678f6dfe8f4ae4fc08edd3ade8b",
+    "Refinery_t3.png": "67acc51b5270874972ccf50943064b45a86b64ae9fa5669c15e207b194bbd42f",
+    "Refinery_t3.png.meta": "494458941d788f1925658847657e415b9f1e90bfb14a96fc942e85e4bfb9b3cc",
+    "Refinery_t4.png": "eeeb69aba26c1ff650c8cf63a3585bbd470dc2340ac5d5ca44732f60d499b6b9",
+    "Refinery_t4.png.meta": "4a0f4fc3553daa21aaa0f3cbd02f8031bc65edef333246f763776f38fda22ffa",
+    "Refinery_t5.png": "372774a1a14b376bf58100845646dab2a0d2406e63a6b63e4b76e1457fa05bbb",
+    "Refinery_t5.png.meta": "a581686e6f587679382bac3cc12bd63378e7c5bf833d4a039ef1638b0821277b",
+    "Refinery_t6.png": "aeefd8f9e6f9d8498d65ae0146236ae75cfe8ff3477c082ce084bc8712b27b6a",
+    "Refinery_t6.png.meta": "f72c8808f070e3369f23f3128e0c7959acee9d069ff70f26e86e77cad511f750",
+    "Refinery_t7.png": "0489a2714fef5a6494e1fc51e1e445f33f0297b8a2d008aba698b646d8280941",
+    "Refinery_t7.png.meta": "bf9b3ced2de5f3ccd57d0998877feebc800a3a94a416c5e6d80d3a6c370a4e05",
+    "Refinery_t8.png": "9ab83d23421505c21f200ece0600426e4986baacc4352d0996c4fbc2ab4a0cb5",
+    "Refinery_t8.png.meta": "8c3a7c7cf3fb509f2bcc891cb92785794f602518776b3e9eb9215a9c0e5f3c3d",
+    "Refinery_t9.png": "725b806f33a8568d86b994be903bd50f1280507aad1651cdcfe175f095ca4801",
+    "Refinery_t9.png.meta": "1449d75ed94d6be41fab55fe7ddbef8eae1bd5e0e61aeb71f8f0255e7f55c357"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Refinery\\source\\build_native_r001.py": "747706e088316b9aa033c72f1c532723790e0ea7b1d8e9314b06efb0499aaeb3",
+    "art\\production\\buildings-s-tier\\Refinery\\source\\native-r001-spec.json": "df0828466d21961d2cdbf460d9a4f0218ba3d5ff23584d3bd45c59c78514e6ee",
+    "art\\production\\buildings-s-tier\\Refinery\\source\\tier-spec-v1.json": "74a9552c6cfa01ea6bdb5be11a545d68542f8161332fd3fac50395442fc6f3a6",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "A single small fuel tank in a containment basin with a hand pump and fuel drums establishes fuel processing.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.024999976158142,
+          1.4700000286102295
+        ]
+      },
+      "objects": 24,
+      "image": "Refinery_t1_native.png",
+      "imageSha256": "e1948c2578196c236ccea4b7504a142494b416760a6dfc46c9ab4ecfb261451b"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "A flat armored compression block with short relief vents and a full low security ring completes the refinery; never a furnace, never a chimney battery, never an HQ tower.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          4.059999942779541,
+          1.4700000286102295
+        ]
+      },
+      "objects": 161,
+      "image": "Refinery_t10_native.png",
+      "imageSha256": "bbb72fe02cbe628e67e479a2622ab5718a6a8d573654817263f4ae4aea0d376d"
+    }
+  ],
+  "source": "Refinery_anchors_r001.blend",
+  "sourceSha256": "eef520c522ef640b3bee0746f50a702aaa9f15f5b6fc60f6b48d8990e91bb80a"
+}

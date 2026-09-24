@@ -1,0 +1,70 @@
+{
+  "building": "Wall_gate",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Wall_gate_t1.png",
+      "sha256": "749764ff372204b70f23ed705f82e417d8493423fa87b7678736700ad2a136b4",
+      "bytes": 364605
+    },
+    {
+      "tier": 2,
+      "file": "Wall_gate_t2.png",
+      "sha256": "c5f5cfabf1122535233f6cbf48a950675bf59e935f800372da7220352176cc95",
+      "bytes": 381095
+    },
+    {
+      "tier": 3,
+      "file": "Wall_gate_t3.png",
+      "sha256": "02e7a2db7d27ccfd8bfa359188bf4fdf1a8c220a34e91f04f526698013349a82",
+      "bytes": 388487
+    },
+    {
+      "tier": 4,
+      "file": "Wall_gate_t4.png",
+      "sha256": "c70bb23f2b59edb8ad239493bac4d34ad1757610c1a4cfc45cd3f12209338cb9",
+      "bytes": 399779
+    },
+    {
+      "tier": 5,
+      "file": "Wall_gate_t5.png",
+      "sha256": "57cb3d62e66bdd628c3aaa6ca104938fcb3336c46ea27b492fe5f85987fafc89",
+      "bytes": 412568
+    },
+    {
+      "tier": 6,
+      "file": "Wall_gate_t6.png",
+      "sha256": "f63d97a5004d00074ada00d47569670a95dd092fceae81e0c7e629b67e6726ff",
+      "bytes": 430078
+    },
+    {
+      "tier": 7,
+      "file": "Wall_gate_t7.png",
+      "sha256": "63875299bccd18747bf948e625f780d79fe85018affdffc9e17243a9871155b3",
+      "bytes": 439040
+    },
+    {
+      "tier": 8,
+      "file": "Wall_gate_t8.png",
+      "sha256": "8b71dd568583114415dc51ed44ed5efd9951eb639605cc9bd8554ce6adbd46e8",
+      "bytes": 459829
+    },
+    {
+      "tier": 9,
+      "file": "Wall_gate_t9.png",
+      "sha256": "65099ef933104b3687e04dbad57a8b9c9e60e6a416f9c29550cfb06a50db7f70",
+      "bytes": 513064
+    },
+    {
+      "tier": 10,
+      "file": "Wall_gate_t10.png",
+      "sha256": "a21dba56646923af1763ace08a8dbe35fad1b82847a438b6ef3e6fa753a31e6a",
+      "bytes": 527225
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "status": "native-wall-straight-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "schemaVersion": 1,
+    "building": "Wall_straight",
+    "displayName": "Gerade Mauer",
+    "revision": "r001",
+    "purpose": "native-composition-anchor",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "resolution": [
+      1024,
+      1024
+    ],
+    "colorMode": "RGBA",
+    "transparentFilm": true,
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "autoFit": false,
+    "samples": 64,
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "colorManagement": "AgX",
+    "runtimeInstalled": false,
+    "artApproved": false,
+    "sourceProgression": "tier-spec-v1.json",
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 3.9,
+      "forbiddenSilhouette": "residential house facade, barracks copy, naked factory, hospital ward or hq command symbols",
+      "requiredSilhouette": "straight defensive wall along the X axis with walkway, parapet with crenellations and joint heads"
+    },
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Wall runs along the X axis through z=0 with 0.6 thickness; walkway heights follow 0.80 + 0.22*(T-1), shared with Wall_corner, Wall_gate and Wall_tower.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "Tier 1 remains a low timber barricade with much free footprint; the wall never covers the full tile.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ]
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "Wall_straight_t1.png": "3483fa05e9c4a6b0f63f3f5634971fdfb6da28292b8e2181f0a58f77759c4223",
+    "Wall_straight_t1.png.meta": "664096bcd784bbf3322b60296c037530fcee80e26557f7ebbc4adb39da620ce4",
+    "Wall_straight_t10.png": "a86cc67233b273632dada48e3fcaa317d020dfef118189fb91ad55cd19c79ea4",
+    "Wall_straight_t10.png.meta": "5ca9dbcb7648a87a794f578a3fb745570dd58ef929556d9eaf24e9d3345d2bcf",
+    "Wall_straight_t2.png": "383dd431b98173bf474d7376cead70f1980247afb26f3d5903407d9ef1dd10b0",
+    "Wall_straight_t2.png.meta": "9b0f1cb8c2548e80fe49743ed633b37c6221a4b37ecaa5740bfba1da8a7bf086",
+    "Wall_straight_t3.png": "293303a724d1d7beddb1c73c4ec4702263d11c43f37c8f62eff36ded8a95cb31",
+    "Wall_straight_t3.png.meta": "1e62f9df7b9b0c63f4e6e5d2ad961b9c5fa967fc0cd5f02318842179179c843f",
+    "Wall_straight_t4.png": "95ade9b1134638bb97fe0a03742915b7b43328bb8fe93845e236b380d3f2ef00",
+    "Wall_straight_t4.png.meta": "15e19d4c5d23836c81ccd01285a70a90f7c846b84671199e892a38a52048d678",
+    "Wall_straight_t5.png": "c3bececadad0e046a0af5e64de170a729d7a99f1edfea56bc73c4b926e09fa30",
+    "Wall_straight_t5.png.meta": "a8355daa77fc02154d166dba47cc1405e2ecc49f05ab2acbed0cde2450ff9907",
+    "Wall_straight_t6.png": "3ace13a123aabe1429187e63330cf5369c1ac77e869662dbe7a97fa2a8a81780",
+    "Wall_straight_t6.png.meta": "f4baf623ee18c7aec6e140d787bbfbdc04197fa0f16b61488bc54cffeeeda8df",
+    "Wall_straight_t7.png": "b8569d92969692f560bc3a10ecb43076be850d43d07874f90d4bb2e4ec229886",
+    "Wall_straight_t7.png.meta": "366101ba02d181ada49c5ce1ef2f23fbf1845db6322e1abc1a1d566bb6171935",
+    "Wall_straight_t8.png": "05c9a1859a6bd7149402b8ecf758dc2eb1297de4062fd31d0c45c335ea96b294",
+    "Wall_straight_t8.png.meta": "16cbbc5ed02075d5668d2e39850b220ef9748bdfda7b30b60a5f10d1d0927e55",
+    "Wall_straight_t9.png": "bcd542ed6a90c53cb54ecda5352704a691b89e02604057d7b9126a2734eb586f",
+    "Wall_straight_t9.png.meta": "73fb1242602ba2cda0b631183850bb8f2868df761df7dd4f838fb436c6cdb8ae"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Wall_straight\\source\\build_native_r001.py": "8da64826c17e74e37480f3a93fb864780e275021657e3f113d8c3d8dd750905c",
+    "art\\production\\buildings-s-tier\\Wall_straight\\source\\native-r001-spec.json": "3c96937c3e33adcac859f5e78985ad13ad65c19321cfa386279c704668d8a4d3",
+    "art\\production\\buildings-s-tier\\Wall_straight\\source\\tier-spec-v1.json": "c3bc0bdbbfef0c418b0c7e66cd68e7db9703550e3298239bd137836687a140e6",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "A timber barricade with barbed wire and a plank walkway at 0.80 is established along the X axis.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.5,
+          1.0,
+          1.4500000476837158
+        ]
+      },
+      "objects": 27,
+      "image": "Wall_straight_t1_native.png",
+      "imageSha256": "18b41f4a0650ab9fedb4dc009d98f6d5ec3c07f69d10a7d976cd502914bd706a"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "Massive joint heads (0.5x0.9xH pillars at x=+-1.35) with caps and beacons complete the dockable fortress wall.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.5,
+          3.9600000381469727,
+          1.4500000476837158
+        ]
+      },
+      "objects": 127,
+      "image": "Wall_straight_t10_native.png",
+      "imageSha256": "435cb7b2a146c5d04be4bf2ce30ccf6a97eadd61c435e4bd974c326cb8e2004e"
+    }
+  ],
+  "source": "Wall_straight_anchors_r001.blend",
+  "sourceSha256": "518928fef18868525ae638723f723c42b9489d55ec6f8a67622ac32588b7506d"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "building": "Embassy",
+  "displayName": "Botschaft",
+  "revision": "r001",
+  "purpose": "native-composition-anchor",
+  "tiers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "resolution": [1024, 1024],
+  "colorMode": "RGBA",
+  "transparentFilm": true,
+  "pixelsPerWorldUnit": 112,
+  "pivot": [0.5, 0.25],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "autoFit": false,
+  "samples": 64,
+  "renderEngine": "BLENDER_EEVEE_NEXT",
+  "colorManagement": "AgX",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "sourceProgression": "tier-spec-v1.json",
+  "hierarchyGuards": {
+    "footprintWorld": [3, 3],
+    "maximumTier10HeightWorld": 4.20,
+    "forbiddenSilhouette": "palace residence, barracks fortress, factory hall or HQ command symbols",
+    "requiredSilhouette": "diplomatic embassy with negotiation pavilion, reception hall, council wing and protective ring"
+  },
+  "guardrails": [
+    "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+    "Tier 1 remains a modest negotiation outpost with much free footprint.",
+    "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+    "The open reception hall stays readable at every tier; human-scale tables and doors do not grow.",
+    "No generated concept bitmap may be installed as a runtime sprite.",
+    "Runtime assets remain unchanged until visual approval and import verification."
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "status": "native-wall_gate-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "schemaVersion": 1,
+    "building": "Wall_gate",
+    "displayName": "Torhaus",
+    "revision": "r001",
+    "purpose": "native-composition-anchor",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "resolution": [
+      1024,
+      1024
+    ],
+    "colorMode": "RGBA",
+    "transparentFilm": true,
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "autoFit": false,
+    "samples": 64,
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "colorManagement": "AgX",
+    "runtimeInstalled": false,
+    "artApproved": false,
+    "sourceProgression": "tier-spec-v1.json",
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 4.1,
+      "forbiddenSilhouette": "residential house facade, barracks copy, naked factory, hospital ward or hq command symbols",
+      "requiredSilhouette": "walled gatehouse with open gate leaves, raised portcullis, control chamber and gatehouse crown over an open drive-through"
+    },
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a narrow walled passage with much free footprint.",
+      "The 0.9 by 0.7 drive-through stays walkably open at every tier and is never built shut.",
+      "The side faces at x=+-1.50 hold the tier walkway height 0.80+0.22*(T-1); only the central gatehouse crown may rise above it, up to heightWorld.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ]
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "Wall_gate_t1.png": "b98d488f67b4a013c419093221782e8aadf5a4837f9cf9b24521906d3bca3feb",
+    "Wall_gate_t1.png.meta": "217ffaea26757416d24f1e63c2e4632eca9d565b9ea3cbc5f62c5ba5b805f179",
+    "Wall_gate_t10.png": "1000cb12784e949e79d1c3279c63cc387a7616766c66447d59a819da859305f2",
+    "Wall_gate_t10.png.meta": "f33219d13f0df45de0ca295a8578a0ea3728c52773ecfd4cf884b029dc6e4cbf",
+    "Wall_gate_t2.png": "8e714aad0f66f6711984f0d7fae8be4e88e9a8b34ac0ca70cbcc79b504615b94",
+    "Wall_gate_t2.png.meta": "d84df8903e54a53450e0f5d607ffca2a3886e211a742c992a4803d13cf376076",
+    "Wall_gate_t3.png": "5b378d376f77bbc88d2d8aedefa1fa8d3d0d3490bbcc62cc47363bf0783e970a",
+    "Wall_gate_t3.png.meta": "af0032695e8cd5391e2459b780b93b829a802c1f35a51462adf7b458fa50b84b",
+    "Wall_gate_t4.png": "7518ff9008ee8d56eb75af6a8e2c500d9498d943d06c0485e644da865726615c",
+    "Wall_gate_t4.png.meta": "df06934e1eb56498196905bb25c101b97b92d08a84ff7b936668542aeb433373",
+    "Wall_gate_t5.png": "5df233d7da89cd2080541630feb337456d81425ea0adcc4d63cd4c3f06ff6e11",
+    "Wall_gate_t5.png.meta": "8bc56642793f25d11a8119441321e101a0ac724250ef86e67a1175ea8bdc95fc",
+    "Wall_gate_t6.png": "e5bc78015308d37275a401340f895bd055043e6735c7ccab39a2479e5c125beb",
+    "Wall_gate_t6.png.meta": "b9b35e5df8a417cccf7c1e659db4111b4584a7895a79f53220b2f89c5efd5cfa",
+    "Wall_gate_t7.png": "520d741259f0c82b660ecf441df4551010bdead7aad2c0d43a3225902580d91e",
+    "Wall_gate_t7.png.meta": "adaae0bc7ce480479672e931102d58db0ddb93af33cb2345adece240486e3f0e",
+    "Wall_gate_t8.png": "24ee2a4b174f0112b8e93f1bd83e09b532c8df169febf71b2331058d44c3a59f",
+    "Wall_gate_t8.png.meta": "6c8ee249224e010569710bd90bc03b52ca2563003d754f5a78e6547ca0536767",
+    "Wall_gate_t9.png": "31eedcad0a014dc40aea1fda0968db3047e4724dd4962e7d2a315d2d3e97ab17",
+    "Wall_gate_t9.png.meta": "370aad93fcfdd121ee7eebcd69cbcc84a650fcb99dd8623157c7a6364070139a"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Wall_gate\\source\\build_native_r001.py": "d70f846483899fabdb2532a7ceae6da2aa74bc43340bcf740f2ba3bd2229c965",
+    "art\\production\\buildings-s-tier\\Wall_gate\\source\\native-r001-spec.json": "d957e0dc4a2ce0103d88bf2682ae4d0aa4efaab93dc922dab020bae25d77d0c3",
+    "art\\production\\buildings-s-tier\\Wall_gate\\source\\tier-spec-v1.json": "7c548e99d6d93a051c1f014854188639ea8f425eade14d837595177badde2a72",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "A narrow walled passage with two low gate cheeks and open timber leaves is established.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.5,
+          1.1349999904632568,
+          1.4700000286102295
+        ]
+      },
+      "objects": 34,
+      "image": "Wall_gate_t1_native.png",
+      "imageSha256": "5f86cb6a085ed3cd81fe3cb6b1d2f4c8dd426dba91f0d1fbb1fd837a0b85e6bd"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "A stepped gatehouse crown with a banner and a warning beacon completes the monumental gatehouse.",
+      "boundsUnity": {
+        "min": [
+          -1.5,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.5,
+          4.139999866485596,
+          1.4700000286102295
+        ]
+      },
+      "objects": 148,
+      "image": "Wall_gate_t10_native.png",
+      "imageSha256": "9c630a29041c0cda9bc20117fe175b29e636d589b701164a9f0a55c1552771b6"
+    }
+  ],
+  "source": "Wall_gate_anchors_r001.blend",
+  "sourceSha256": "cdce0350b9faf36403bcb820dcba13fd1246fcd2259961a1ae3de6682a01f895"
+}

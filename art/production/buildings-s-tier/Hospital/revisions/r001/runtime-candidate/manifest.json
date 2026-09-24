@@ -1,0 +1,70 @@
+{
+  "building": "Hospital",
+  "revision": "r001",
+  "status": "runtime-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "origin": "native/manifest.json",
+  "files": [
+    {
+      "tier": 1,
+      "file": "Hospital_t1.png",
+      "sha256": "9c9d04051f9fc09e9d9117e2bd655fd203d3bf5377a3e30e489e58a63301501f",
+      "bytes": 355938
+    },
+    {
+      "tier": 2,
+      "file": "Hospital_t2.png",
+      "sha256": "58d185ac37ac31e9b3e8270cc50f939fd38137cdd92bcf6e1e57c48040c8852d",
+      "bytes": 380543
+    },
+    {
+      "tier": 3,
+      "file": "Hospital_t3.png",
+      "sha256": "453108b48886de19bda6fff2752803bd470f5b91dfb2c9a7a8051dba3376e26f",
+      "bytes": 388913
+    },
+    {
+      "tier": 4,
+      "file": "Hospital_t4.png",
+      "sha256": "4c4573195ea0f5fe72ebfdd9485b835c4685b1f88ffd598ef6475eaf9535fdf1",
+      "bytes": 401520
+    },
+    {
+      "tier": 5,
+      "file": "Hospital_t5.png",
+      "sha256": "0d65bce6af639d70d65ce81d839850fdf8284cec725bfe0a604ee675d3e959d1",
+      "bytes": 411625
+    },
+    {
+      "tier": 6,
+      "file": "Hospital_t6.png",
+      "sha256": "0538a87ffed779d615df44ac5aa79b6f67c8651724359811379e1ba62d0b89df",
+      "bytes": 422476
+    },
+    {
+      "tier": 7,
+      "file": "Hospital_t7.png",
+      "sha256": "c891ac8d05ccb75448cfd01c6b0ae6ce3197dc51a07ffc216dd55ce74539c71c",
+      "bytes": 436913
+    },
+    {
+      "tier": 8,
+      "file": "Hospital_t8.png",
+      "sha256": "b11a652dfd4faebbaecd69851b4733b3def0fd786172ed44da4cbf8b6d804224",
+      "bytes": 456869
+    },
+    {
+      "tier": 9,
+      "file": "Hospital_t9.png",
+      "sha256": "acde48993430a7e7556a30edad2fd072d239bbb4ceed6864b60a2aa788cbf37f",
+      "bytes": 526317
+    },
+    {
+      "tier": 10,
+      "file": "Hospital_t10.png",
+      "sha256": "00f9f003dc1548047340da0d4a1411f4ca338cdc12b9f62375d977854eb563b5",
+      "bytes": 537391
+    }
+  ]
+}

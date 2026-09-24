@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "status": "native-warehouse-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "schemaVersion": 1,
+    "building": "Warehouse",
+    "displayName": "Lager",
+    "revision": "r001",
+    "purpose": "native-composition-anchor",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "resolution": [
+      1024,
+      1024
+    ],
+    "colorMode": "RGBA",
+    "transparentFilm": true,
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "autoFit": false,
+    "samples": 64,
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "colorManagement": "AgX",
+    "runtimeInstalled": false,
+    "artApproved": false,
+    "sourceProgression": "tier-spec-v1.json",
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 4.0,
+      "forbiddenSilhouette": "factory with chimneys, barracks copy, residential house facade or HQ command symbols",
+      "requiredSilhouette": "warehouse logistics centre with storage hall, loading ramps, crate stacks and transfer yard"
+    },
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a small roofed storage yard with much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "The storage hall with ramps and crate stacks stays readable at every tier; human-scale doors and crates do not grow.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ]
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "Warehouse_t1.png": "18a21b516040d503432ba0c244a86f72c220f943da6b1444c517069cc223c3ca",
+    "Warehouse_t1.png.meta": "86dd6de65e643d1a016e2651c2232debbff27898856228045fc60facdf021948",
+    "Warehouse_t10.png": "f0fbda4eb86910193fc129b27c43e28ee34dc0f74c32af47bebbed274b623e5f",
+    "Warehouse_t10.png.meta": "65b987d7ba00489fc51173ea24082fdbaf0d10b8ef2317d2be8724388b53d3d8",
+    "Warehouse_t2.png": "11e558434901a14c25d6e4adb4a3cf0adea5a46548fcfa7da80230c86772d2b9",
+    "Warehouse_t2.png.meta": "6cc12d56d86e3b1d9f10932fb2abb2942c10a112976cbf2f4f0874c9b58589a3",
+    "Warehouse_t3.png": "08c8bbc960813961e8ff3ce01a3e3728f7d7f80d441b5e3ad2ed23b2d8e7eda2",
+    "Warehouse_t3.png.meta": "a228bc7bda6a6c998c6956f36b3208811cfe3534cb1317359ac73ae49b83ded2",
+    "Warehouse_t4.png": "eeec8c7dbd2f6a8ce666df5dc68b523a129adb774fe0174f61806cdd28801baf",
+    "Warehouse_t4.png.meta": "eb01c56723d5ee5cb324edfdc99c22bd4bae226b574a795e0099c84c9ce62ef8",
+    "Warehouse_t5.png": "a73f72726ebddb7f14df7a2ba6e106d0a0a4886ca013b05f76a576e6e6871052",
+    "Warehouse_t5.png.meta": "4e7d8e30273f375017bf1b97c668005f86f06b0c8682b43bdda836cf0ea17207",
+    "Warehouse_t6.png": "b4be5685a7dbec3491f97d06b61502242fb7beda76cf8f41bc742d3e1fe92c81",
+    "Warehouse_t6.png.meta": "5f1b8927646637150dc6fd17255bbe254f8ea795414c0a810231fd3ec27949fe",
+    "Warehouse_t7.png": "2752719f3ae1aae4eaf432e04e6e803321089c69ac32ef27c4ad21a520b28c8a",
+    "Warehouse_t7.png.meta": "742e6fd3c98ccad21c0a9539f9f64b1c04de99c8cc9afa60e5046804dde70877",
+    "Warehouse_t8.png": "7899267021e06d45f6914609eca7816f5804ad6ed7e6245ee385e2903e0164c5",
+    "Warehouse_t8.png.meta": "1ce7cf68377c9e0be1674bd755990fcd87661b40d708cf0d361f5b3004b21684",
+    "Warehouse_t9.png": "9ef9f70257897a9838e87b7ed7743e61af52b919c2d38283c9d1fe71276e034e",
+    "Warehouse_t9.png.meta": "c9a553efe7cd878a8436d0b3de1226395504790a38c595e94eb70e5c737f8cfd"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Warehouse\\source\\build_native_r001.py": "887b6a9c83010dcb0e5d0685d9925752876ac54b9c59bd393e001e86458c007a",
+    "art\\production\\buildings-s-tier\\Warehouse\\source\\native-r001-spec.json": "1586e35263fedae1ab3720a701e34b33273445ebb9668b1a19ca90319530e4ae",
+    "art\\production\\buildings-s-tier\\Warehouse\\source\\tier-spec-v1.json": "acbf94efb997c95fa7e5a494f5301e4376a7222df670a70f4f5a0dd3e46d4c8f",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "A roofed open storage yard with a timber canopy, crate stacks and a transfer patch is established.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.1200000047683716,
+          1.4700000286102295
+        ]
+      },
+      "objects": 27,
+      "image": "Warehouse_t1_native.png",
+      "imageSha256": "8581fb944415b7f017e59c850b632508efd8b9490876675cbeb8703c915a29ea"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "A huge logistics centre with high-bay storage and a flat crane hall with overhead travelling crane bridge completes the facility.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          3.950000047683716,
+          1.4700000286102295
+        ]
+      },
+      "objects": 128,
+      "image": "Warehouse_t10_native.png",
+      "imageSha256": "6f4f754666ff75095fd8ae0b79daf00021ef91d1579eb4c60a0db1f816a55175"
+    }
+  ],
+  "source": "Warehouse_anchors_r001.blend",
+  "sourceSha256": "7b20a06f3c814140245c9c90dfb33054b3c8fa7c20b50b082eeb9a874e7f2000"
+}

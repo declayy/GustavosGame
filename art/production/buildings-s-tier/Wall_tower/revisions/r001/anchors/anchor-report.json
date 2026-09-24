@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "status": "native-wall_tower-candidate-not-installed",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "renderedTiers": [
+    1,
+    10
+  ],
+  "contract": {
+    "schemaVersion": 1,
+    "building": "Wall_tower",
+    "displayName": "Beobachtungsturm",
+    "revision": "r001",
+    "purpose": "native-composition-anchor",
+    "tiers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "resolution": [
+      1024,
+      1024
+    ],
+    "colorMode": "RGBA",
+    "transparentFilm": true,
+    "pixelsPerWorldUnit": 112,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "cameraProfile": "unity-ortho-30-minus45-v1",
+    "autoFit": false,
+    "samples": 64,
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "colorManagement": "AgX",
+    "runtimeInstalled": false,
+    "artApproved": false,
+    "sourceProgression": "tier-spec-v1.json",
+    "hierarchyGuards": {
+      "footprintWorld": [
+        3,
+        3
+      ],
+      "maximumTier10HeightWorld": 4.0,
+      "forbiddenSilhouette": "hq command symbols, house facade, barracks block or factory hall",
+      "requiredSilhouette": "slender wall tower with central shaft, bilateral walkway joints, platform, parapet with loops and crown canopy"
+    },
+    "guardrails": [
+      "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+      "Tier 1 remains a small tower shaft with a small platform and much free footprint.",
+      "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+      "Walkway joint top edge follows 0.80 + 0.22*(T-1), identical to Wall_straight; nominal joints at x=+-1.50, built to +-1.47.",
+      "The central 1.2m shaft stays readable at every tier; human-scale ladders and crates do not grow.",
+      "No generated concept bitmap may be installed as a runtime sprite.",
+      "Runtime assets remain unchanged until visual approval and import verification."
+    ]
+  },
+  "camera": {
+    "schemaVersion": 1,
+    "id": "unity-ortho-30-minus45-v1",
+    "status": "mathematical-reference-not-runtime-integrated",
+    "unityEulerDegrees": [
+      30,
+      -45,
+      0
+    ],
+    "orthographic": true,
+    "rollDegrees": 0,
+    "worldCoordinates": "Unity x,y,z; y up",
+    "screenCoordinates": "image x right, y down",
+    "cameraRight": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ],
+    "cameraUp": [
+      -0.3535533905932738,
+      0.8660254037844386,
+      0.3535533905932738
+    ],
+    "cameraForward": [
+      -0.6123724356957945,
+      -0.5,
+      0.6123724356957945
+    ],
+    "framePixels": [
+      1024,
+      1024
+    ],
+    "pixelsPerWorldUnit": 112,
+    "groundOriginPixelsFromTopLeft": [
+      512,
+      768
+    ],
+    "groundPivotNormalizedFromBottomLeft": [
+      0.5,
+      0.25
+    ],
+    "orthographicSize": 4.571428571428571,
+    "cameraCenterOffsetAlongUp": 2.2857142857142856,
+    "groundEdgeAngleDegrees": 26.56505117707799,
+    "autoFit": false,
+    "autoCrop": false,
+    "perBuildingZoom": false,
+    "uniformPixelScaleRequired": true,
+    "gameCameraRotationAllowed": false,
+    "frameFitsFutureTiers": "Must be validated before final baking; if frame changes, re-render the complete row, never auto-fit single images.",
+    "tolerances": {
+      "geometryNumericError": 1e-09,
+      "rasterLandmarkMaxDeviationPixels": 1,
+      "illustrativeImageAngleApproval": "Not inferred from prompt or visual resemblance; needs source geometry or measured reprojection."
+    },
+    "sources": [
+      "Codebereich/Client/Assets/Scripts/World/Base3D.cs: CamPitch, _yaw, UpdateCamera",
+      "Codebereich/Client/Packages/com.gustavos.assetforge/Editor/Core/CameraProfile.cs: Isometric"
+    ]
+  },
+  "maxProjectionErrorPixels": 0.00020142613414009247,
+  "blender": "4.5.10 LTS",
+  "activeRuntimeBaseline": {
+    "Wall_tower_t1.png": "578757034f2c7d23a7f7f4002678991dea50972854451abe7ba90aec1743fc85",
+    "Wall_tower_t1.png.meta": "790b55aa70700e77166ca3d5fa3c2636c11bde0d6c59b7a956b5e54de700e2f2",
+    "Wall_tower_t10.png": "cf1bb076ac29d900dfce4bb3bf52727df50586144ba6af33717edf6715237729",
+    "Wall_tower_t10.png.meta": "8d8cf362c78ff4b675f868fcfc1c9b29496ba009236750b994d3f75df0dbad52",
+    "Wall_tower_t2.png": "f653809994307c7ef91c0284634bc27f2f11c2c77296b40c3d43c974c4fc3e4a",
+    "Wall_tower_t2.png.meta": "20020135ea2ab8b63dd92a7a986c2d2adfb621fb1d3a1396fa40a6107987d7ed",
+    "Wall_tower_t3.png": "f5baaea5906127f5c177161bc6bf75a0397eaddcbde1f8960e52ee7d32044783",
+    "Wall_tower_t3.png.meta": "19e91c6e5e4f4d724f19e702e453c0c9ee748807222c9dd2ce572d4273447ccf",
+    "Wall_tower_t4.png": "c6a805f713265e4cb5022dfcb41e0b81a7d8c801f263af3fdc4577fe6c477f5e",
+    "Wall_tower_t4.png.meta": "e7a6f10124368190e2062209809919054b20f3dd94826dfd5d96948148a10333",
+    "Wall_tower_t5.png": "ec4d7401f2f74f597346b386f1be5f9a394c38b2563a8a2579fe02201e4b501d",
+    "Wall_tower_t5.png.meta": "96f22bab88ac14feb3449dd3106b2aa11df24add3f8e14fad5040cd56231c126",
+    "Wall_tower_t6.png": "ea0d42b353e73e16f0eb6b5d5102fc381232d9060d4403d8906570f35d099fc2",
+    "Wall_tower_t6.png.meta": "750d291d818bd81907c82863c548c3bde0e46350aab6f18937af2cbde28ffa06",
+    "Wall_tower_t7.png": "2cd2d815fa929dab1d6e59d4e8641f8973e335842a254a0408324b998e23d0ae",
+    "Wall_tower_t7.png.meta": "c3a0b6e5b121f2b48b2b89e2cae7f10f8ea7230e8d9255c0b775aaed28ff75ab",
+    "Wall_tower_t8.png": "7e6655aa84296795338c2817d167b371f94527ea858402f203c10f0de1d67604",
+    "Wall_tower_t8.png.meta": "ef7cad5356b2f918fce650ccd85181ed4d1a6078fc4b93a4a955a0af69b31ece",
+    "Wall_tower_t9.png": "2b496f3ac4e280a0fb8e1bf21d36c53c5f75dcf213657b351cce7766ddd9e488",
+    "Wall_tower_t9.png.meta": "15c21e7d018cc165b96f8ec246ccd551d253514e8ca12b7f4c2690415c4b31fc"
+  },
+  "dependencies": {
+    "art\\production\\buildings-s-tier\\Wall_tower\\source\\build_native_r001.py": "60922ac6497d11b6690ee0683f58f2f4e586718a5cc1ab939fa5fd736da1eee7",
+    "art\\production\\buildings-s-tier\\Wall_tower\\source\\native-r001-spec.json": "9f7a47c2fb468bdf47c847457d099bf93d905fdf742672bf885317276c43b280",
+    "art\\production\\buildings-s-tier\\Wall_tower\\source\\tier-spec-v1.json": "f06bcda434dc978ff5c495518e96edb0b2bb8c90e5c85a51e388a40eec8d7b39",
+    "art\\production\\buildings-s-tier\\Headquarters\\source\\build_native_r004.py": "f1f2555b1ce9ade357bef85ee3553006d1b35783a2a3b169bbba920b5cb30c3e",
+    "art\\production\\tier04-v1\\kit.py": "2d5fbd9ca5317fff4593f6d1a1546e93e8e0b8806d5d14ec67774a25d56bf39f",
+    "art\\production\\tier04-v1\\rig.py": "07f538ac155cbcbf896b7e7533c67b6fe541ee955672b1e3ff67167b18ccb736",
+    "art\\production\\tier04-v1\\render.py": "0bb0d10da4ccdbbedb1a1c30db4c3054d6deedcba464d89d0f64d2437417f7ef",
+    "art\\production\\tier04-v1\\projection.json": "0dd99e6e919c91840baa9fda07c821baf8c350688bf8ad521f6bc11725236188",
+    "art\\production\\buildings-s-tier\\native_builder.py": "3f717b347060314ff9f72608616a1438101ad5e45e4ec9e1a9d7055fa8085749"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "phase": "beginner-survival",
+      "visibleChange": "A low central tower shaft with a small platform and low parapet is established; walkway joints leave at walkway height 0.80.",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          1.2000000476837158,
+          1.4700000286102295
+        ]
+      },
+      "objects": 35,
+      "image": "Wall_tower_t1_native.png",
+      "imageSha256": "aff3e4c3bc49991d64e0dcead8a0fa77faf1a39294aa08866d0c94514db56df1"
+    },
+    {
+      "tier": 10,
+      "phase": "legendary-endgame",
+      "visibleChange": "A massive integrated tower crown with a stepped hood and beacon completes the observation tower (milestone: crown).",
+      "boundsUnity": {
+        "min": [
+          -1.4700000286102295,
+          0.0,
+          -1.4700000286102295
+        ],
+        "max": [
+          1.4700000286102295,
+          4.0,
+          1.4700000286102295
+        ]
+      },
+      "objects": 90,
+      "image": "Wall_tower_t10_native.png",
+      "imageSha256": "1e51b5db6f076a4277ab11df9cc97cec57b4333796af4fd845fb905de3df2220"
+    }
+  ],
+  "source": "Wall_tower_anchors_r001.blend",
+  "sourceSha256": "84c05b5d2f411365540c9e0e6d75ce57a75879a3d0195a8f66a5bb3fde198237"
+}

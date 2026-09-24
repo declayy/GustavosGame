@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "building": "Wall_corner",
+  "displayName": "Mauerecke",
+  "revision": "r001",
+  "purpose": "native-composition-anchor",
+  "tiers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "resolution": [1024, 1024],
+  "colorMode": "RGBA",
+  "transparentFilm": true,
+  "pixelsPerWorldUnit": 112,
+  "pivot": [0.5, 0.25],
+  "cameraProfile": "unity-ortho-30-minus45-v1",
+  "autoFit": false,
+  "samples": 64,
+  "renderEngine": "BLENDER_EEVEE_NEXT",
+  "colorManagement": "AgX",
+  "runtimeInstalled": false,
+  "artApproved": false,
+  "sourceProgression": "tier-spec-v1.json",
+  "hierarchyGuards": {
+    "footprintWorld": [3, 3],
+    "maximumTier10HeightWorld": 3.9,
+    "forbiddenSilhouette": "hq command symbols, gatehouse arch or freestanding tower",
+    "requiredSilhouette": "l-shaped wall corner node with walkway arms and corner pillar"
+  },
+  "guardrails": [
+    "Fixed camera, orthographic scale, world footprint and pivot for every tier.",
+    "Tier 1 remains a low braced timber corner with much free footprint.",
+    "Tier 10 is the unique maximum silhouette and stays below the same-tier HQ height.",
+    "Joint faces at x=-1.50 (X arm) and z=+1.50 (Z arm) end exactly at the tile edge with the walkway surface at 0.80 + 0.22*(T-1), coordinate-compatible with Wall_straight.",
+    "The L-shaped corner footprint (X arm x -1.50..0, Z arm z 0..+1.50, 0.6 thick, 0.9x0.9 pillar at origin) stays readable at every tier.",
+    "No generated concept bitmap may be installed as a runtime sprite.",
+    "Runtime assets remain unchanged until visual approval and import verification."
+  ]
+}
